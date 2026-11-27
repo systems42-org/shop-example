@@ -1,7 +1,7 @@
 ---
 id: GOAL-NNN
 type: goal
-title: <Name>           # Noun phrase, outcome-oriented (e.g. "Real-time transparency for families"), EN
+title: <Name>           # Outcome-oriented noun phrase in the project language
 status: draft           # draft | review | accepted | deprecated
 created: {{date}}
 updated: {{date}}
@@ -27,7 +27,7 @@ tile_claim:             # vision only: ONE short line (≤ ~90 chars) for the da
 <!-- One type, two stereotypes — mirrors the functional requirement (one type, notation-specific levels).
      Vision = the roof (exactly one GOAL per system); Objectives = sub-goals under
      the vision. Hierarchy via `parent:` wikilinks. Title grammar: noun phrase with
-     a clear outcome. English ubiquitous language. -->
+     a clear outcome. Use the project's ubiquitous language. -->
 
 ## Vision  — when `stereotype: vision`   > follows the Geoffrey Moore format (contrast clause optional)
 

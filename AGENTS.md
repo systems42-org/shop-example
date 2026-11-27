@@ -72,14 +72,12 @@ never block or silently rewrite. The human decides.
 ## Conventions
 
 - **Writing style**: Follow `_system/writing-style.md` for new and changed text.
-- **Language**: The ubiquitous language of this wiki is **English**
-  — a per-project choice, recorded as a Constraint. Every requirement page —
-  domain terms, goals, stakeholders, activity models, use cases, stories,
-  features, quality requirements, constraints, decision records, issues — is
-  written in English. You may
-  converse and ask clarifying questions in **any language** the human prefers,
-  but all captured requirement content stays EN. `_system/` machinery and
-  `_system/anchors/` (method, not domain) are English too.
+- **Language**: Write all wiki content in the project's ubiquitous language,
+  selected by `language:` in `_system/wiki.yaml` and recorded as a Constraint.
+  If an existing vault has no setting, follow its language Constraint or ask
+  the human if the language is unclear. Converse and ask clarifying questions
+  in any language the human prefers. Keep machine-readable fields and the
+  English method material in `_system/` and `_system/anchors/`.
 - **Grill before capture** (formerly "ingest"): Every capture is gated by a grilling pass. Before writing
   any page from a new source you **must** activate the `grill-requirements` skill
   to stress-test the material first. A second, different pass closes the capture:

@@ -20,11 +20,10 @@ Grilling resumes as normal from the first real `capture.md` run onward.
    refresh, no restart needed. (The shipped mark is Systems42's own and stays;
    only the wordmark changes. When the group has its own mark, put it in a
    brand folder and name it in `brand:` in `_system/wiki.yaml`.)
-2. **Confirm the ubiquitous language.** Ask whether the group will work in
-   English. If they want to capture requirements in their own domain language
-   instead, record their language as a Constraint (`CON-NNN`, organizational)
-   and change the **Language** convention in `AGENTS.md` to match. Otherwise
-   proceed — English stays default.
+2. **Confirm the ubiquitous language.** Ask which language the group wants
+   for its wiki. Set `language:` in `_system/wiki.yaml` to the chosen language
+   code (for example, `en` or `de`) and record it as an organizational
+   Constraint (`CON-NNN`). Use that language for the pages below.
 3. **Capture the vision as `GOAL-001`.** Use `_templates/goal.md` with
    `stereotype: vision`, following the Geoffrey Moore frame: *for [target group]
    who [need], [system] is a [category] that [key benefit]*. This is the one

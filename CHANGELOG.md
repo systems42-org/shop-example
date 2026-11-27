@@ -43,6 +43,9 @@ Unreleased changes sit at the top until the next Starter Kit release.
   checks that `new` leaves the source's `wiki.yaml` alone.
 
 ### Added
+- The `language:` setting in `_system/wiki.yaml` records the language of the
+  wiki's content. Bootstrap records it alongside the language Constraint, and
+  capture and grilling use it.
 - A short writing guide in `_system/writing-style.md` applies to new and
   changed text. New projects and method syncs receive the guide.
 - **Recover**, the fifth loop (alias archeology): `_system/workflows/recover.md`

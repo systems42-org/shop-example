@@ -5,9 +5,17 @@ every capture (`_system/workflows/capture.md`, step 7).
 
 ## Domain terms
 
+- [[DT-001-product]]
+- [[DT-002-cart]]
+- [[DT-003-order]]
+
 ## Goals
 
+- [[GOAL-001-buy-products-online]]
+
 ## Stakeholders
+
+- [[STK-001-shopper]]
 
 ## Context
 
@@ -20,6 +28,8 @@ every capture (`_system/workflows/capture.md`, step 7).
 ## Quality requirements
 
 ## Constraints
+
+- [[CON-001-english-requirements-language]]
 
 ## Building blocks
 

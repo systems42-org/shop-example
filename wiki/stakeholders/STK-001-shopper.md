@@ -1,7 +1,7 @@
 ---
 id: STK-001
 type: stakeholder
-title: Shopper
+title: Kundin oder Kunde
 status: draft
 created: 2026-11-27
 updated: 2026-11-27
@@ -9,7 +9,7 @@ sources: []
 related: ["[[GOAL-001-buy-products-online]]"]
 tags: [stakeholder]
 aliases: []
-role: Shopper
+role: Kundin oder Kunde
 influence: medium
 interest: high
 provides: []
@@ -18,7 +18,7 @@ nature: person
 context_role:
 ---
 
-# Shopper
+# Kundin oder Kunde
 
-> [!assumption] Workshop persona
-> A person who browses [[DT-001-product|products]] and wants to place an [[DT-003-order|order]] online. The initial influence and interest ratings are provisional.
+> [!assumption] Persona aus dem Workshop
+> Eine Person, die im Sortiment stöbert und eine [[DT-003-order|Bestellung]] aufgeben möchte. Die Einstufung von Einfluss und Interesse ist vorläufig.

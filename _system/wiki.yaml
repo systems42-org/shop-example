@@ -2,7 +2,8 @@
 #
 # The dashboard reads this file live; edit it and refresh the browser.
 system_name: "Shop Example"  # the system whose requirements this vault holds
-tagline: "A simple online shop specified in Systems42 with Cockburn use cases."
+tagline: "Ein einfacher Online-Shop als Systems42-Beispiel für Cockburn-Use-Cases."
+language: de  # ubiquitous language of the requirements wiki
 # about: docs/<folder>/README.md  # optional: a page under docs/ shown at /about (hero mark + link)
 # about_label: ""                  # optional: link text and page title; empty → "About <system_name>"
 default_notation: use-case  # applied to new functional requirements unless explicitly overridden

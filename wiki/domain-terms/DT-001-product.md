@@ -1,7 +1,7 @@
 ---
 id: DT-001
 type: domain-term
-title: Product
+title: Produkt
 status: draft
 created: 2026-11-27
 updated: 2026-11-27
@@ -9,7 +9,7 @@ sources: []
 related: []
 tags: [domain-term]
 aliases: []
-bounded-context: Online shop
+bounded-context: Online-Shop
 agreed: false
 stereotype:
 parent: []
@@ -18,7 +18,7 @@ attributes: []
 relationships: []
 ---
 
-# Product
+# Produkt
 
-> [!assumption] Workshop definition
-> An item the shop offers for sale.
+> [!assumption] Definition aus dem Workshop
+> Ein Artikel, den der Online-Shop zum Kauf anbietet.

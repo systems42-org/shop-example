@@ -1,7 +1,7 @@
 ---
 id: CON-001
 type: constraint
-title: English for requirements
+title: Deutsch als Fachsprache
 status: draft
 created: 2026-11-27
 updated: 2026-11-27
@@ -11,6 +11,6 @@ tags: [constraint]
 category: organizational
 ---
 
-# English for requirements
+# Deutsch als Fachsprache
 
-Write requirements and define domain terms in English, as specified in the [[AGENTS#Conventions|wiki language convention]].
+Anforderungen und Fachbegriffe werden auf Deutsch dokumentiert. Die Einstellung `language: de` in `_system/wiki.yaml` legt die [[AGENTS#Conventions|Fachsprache des Wikis]] fest.

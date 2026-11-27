@@ -1,7 +1,7 @@
 ---
 id: GOAL-001
 type: goal
-title: Buying products online
+title: Produkte online kaufen
 status: draft
 created: 2026-11-27
 updated: 2026-11-27
@@ -16,14 +16,14 @@ baseline:
 target:
 horizon:
 short_title:
-tile_claim: "Find products and place an order online."
+tile_claim: "Produkte finden und online bestellen."
 ---
 
-# Buying products online
+# Produkte online kaufen
 
 ## Vision
 
-> [!assumption] Workshop draft
-> For [[STK-001-shopper|shoppers]] who want to buy products online, Shop Example is a simple online shop that lets them find [[DT-001-product|products]] and place an [[DT-003-order|order]].
+> [!assumption] Entwurf aus dem Workshop
+> Für [[STK-001-shopper|Kundinnen und Kunden]], die Produkte online kaufen möchten, ist Shop Example ein einfacher Online-Shop, in dem sie [[DT-001-product|Produkte]] finden und eine [[DT-003-order|Bestellung]] aufgeben können.
 
-This wiki demonstrates how to specify a simple online shop in Systems42 using [[notation-use-case|Cockburn use cases]].
+Dieses Wiki zeigt, wie sich ein einfacher Online-Shop in Systems42 mit [[notation-use-case|Cockburn-Use-Cases]] beschreiben lässt.

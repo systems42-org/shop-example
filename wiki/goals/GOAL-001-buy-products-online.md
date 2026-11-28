@@ -1,12 +1,12 @@
 ---
 id: GOAL-001
 type: goal
-title: Produkte online kaufen
+title: "Bücher bei der Buchhandlung online bestellen"
 status: draft
 created: 2026-11-27
-updated: 2026-11-27
-sources: []
-related: []
+updated: 2026-11-28
+sources: ["[[SRC-001-bookseller-interview]]"]
+related: ["[[STK-002-bookseller]]"]
 tags: [goal]
 stereotype: vision
 parent: []
@@ -16,14 +16,13 @@ baseline:
 target:
 horizon:
 short_title:
-tile_claim: "Produkte finden und online bestellen."
+tile_claim: "Ein bekanntes Buch auch abends bestellen und sofort Rückmeldung erhalten."
 ---
 
-# Produkte online kaufen
+# Bücher bei der Buchhandlung online bestellen
 
 ## Vision
 
-> [!assumption] Entwurf aus dem Workshop
-> Für [[STK-001-shopper|Kundinnen und Kunden]], die Produkte online kaufen möchten, ist Shop Example ein einfacher Online-Shop, in dem sie [[DT-001-product|Produkte]] finden und eine [[DT-003-order|Bestellung]] aufgeben können.
+Für [[STK-001-shopper|Kundinnen und Kunden]], die ihr Buch bereits ausgewählt haben, ist Shop Example der Online-Shop ihrer Buchhandlung. Sie können auch abends [[DT-003-order|bestellen]] und erfahren unmittelbar, dass die Bestellung eingegangen ist und wie es weitergeht. Die Buchhandlung möchte auch weggezogenen Stammkundinnen und Stammkunden Bücher zuschicken. Im Laden soll Zeit für persönliche Beratung und zum Stöbern bleiben.
 
 Dieses Wiki zeigt, wie sich ein einfacher Online-Shop in Systems42 mit [[notation-use-case|Cockburn-Use-Cases]] beschreiben lässt.

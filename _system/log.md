@@ -21,3 +21,12 @@ greppable: `grep '^## \[' _system/log.md | tail -5`.
 ## [2026-11-27] language | Shop Example
 - Set the project language to German in `_system/wiki.yaml` and [[CON-001-english-requirements-language|the project's language constraint]].
 - Translated the existing vision, domain terms, stakeholder, and dashboard tagline.
+
+## [2026-11-28] capture | Interview mit dem Buchhändler
+- Quelle [[SRC-001-bookseller-interview]] aus dem Lab-Stand `354c1dc`. Deutscher Testklon ab `acf4c54`.
+- Grilling: Die Vision beschreibt den Online-Shop der Buchhandlung. „Produkt“ bleibt der Oberbegriff.
+- Aktualisiert: [[GOAL-001-buy-products-online]], [[STK-001-shopper]], [[DT-001-product]] und [[DT-003-order]].
+- Neu: [[GOAL-002-direct-website-orders]], [[GOAL-003-fewer-order-queries]], [[STK-002-bookseller]], [[STK-003-sales-staff]], [[STK-004-technical-support]] und [[ACT-001-handle-book-enquiry]].
+- Neu: [[QR-001-order-known-title-on-mobile]], [[QR-002-recover-confirmed-orders]], [[CON-002-shop-budget]], [[CON-003-time-for-training-and-maintenance]], [[CON-004-shop-account-ownership-and-handover]], [[CON-005-order-data-residency]], [[CON-006-customer-data-transparency]] und [[CON-007-fictional-test-orders]].
+- Abschlussrunde: Bestellziel anhand der letzten vier vollständigen Wochen messen. Den Anteil der Bestellungen mit Rückfragen vor und nach dem Start vergleichen und den Zielwert nach der ersten Stichprobe festlegen. Alle drei Personen müssen den Handytest bestehen. Bestelldaten und Sicherungen bleiben im Sitzland. Im Pilot ausschließlich erfundene Testbestellungen verwenden.
+- Alle fünf Fragen der Abschlussrunde wurden beantwortet. Es wurden keine Issues angelegt. Die MVP-Use-Cases folgen mit Quelle 02.

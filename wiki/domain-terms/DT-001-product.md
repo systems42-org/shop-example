@@ -4,8 +4,8 @@ type: domain-term
 title: Produkt
 status: draft
 created: 2026-11-27
-updated: 2026-11-27
-sources: []
+updated: 2026-11-28
+sources: ["[[SRC-001-bookseller-interview]]"]
 related: []
 tags: [domain-term]
 aliases: []
@@ -20,5 +20,4 @@ relationships: []
 
 # Produkt
 
-> [!assumption] Definition aus dem Workshop
-> Ein Artikel, den der Online-Shop zum Kauf anbietet.
+Ein Artikel, den der Online-Shop zum Kauf anbietet. Für die Buchhandlung sind das Bücher.

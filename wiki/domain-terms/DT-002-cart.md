@@ -4,8 +4,8 @@ type: domain-term
 title: Warenkorb
 status: draft
 created: 2026-11-27
-updated: 2026-11-27
-sources: []
+updated: 2026-11-28
+sources: ["[[SRC-002-mvp-brief]]"]
 related: ["[[DT-001-product]]", "[[DT-003-order]]"]
 tags: [domain-term]
 aliases: []
@@ -20,5 +20,6 @@ relationships: []
 
 # Warenkorb
 
-> [!assumption] Definition aus dem Workshop
-> Die [[DT-001-product|Produkte]] und Mengen, die [[STK-001-shopper|Kundinnen und Kunden]] vor einer [[DT-003-order|Bestellung]] auswählen.
+Die [[DT-001-product|Produkte]] und Mengen, die [[STK-001-shopper|Kundinnen und Kunden]] vor einer [[DT-003-order|Bestellung]] auswählen.
+
+Im Pilot bleiben Titel und Mengen für einen [[FR-003-checkout-as-guest|erneuten Zahlungsversuch]] erhalten, wenn die Testzahlung abgelehnt wurde.

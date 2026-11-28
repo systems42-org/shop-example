@@ -5,15 +5,15 @@ title: Kundin oder Kunde
 status: draft
 created: 2026-11-27
 updated: 2026-11-28
-sources: ["[[SRC-001-bookseller-interview]]"]
+sources: ["[[SRC-001-bookseller-interview]]", "[[SRC-002-mvp-brief]]"]
 related: ["[[GOAL-001-buy-products-online]]", "[[QR-001-order-known-title-on-mobile]]", "[[ACT-001-handle-book-enquiry]]"]
 tags: [stakeholder]
 aliases: []
 role: Kundin oder Kunde
 influence: medium
 interest: high
-provides: []
-receives: []
+provides: ["Titelauswahl, Mengen und Lieferadresse", "Start der Testzahlung"]
+receives: ["Freigegebene Titel und Warenkorb", "Gesamtbetrag und Zahlungsergebnis", "Bestellbestätigung mit Versandzusage"]
 nature: person
 context_role:
 ---
@@ -27,3 +27,5 @@ context_role:
 **Heutige Hürde.** Auf eine abendliche Anfrage folgt frühestens am nächsten Öffnungstag eine Antwort. Persönliche Empfehlungen bleiben für viele ein Grund, in den Laden zu kommen.
 
 > [!assumption] Die Einstufung von Einfluss und Interesse stammt aus dem Bootstrap.
+
+Im Pilot [[FR-001-order-book-for-delivery|bestellt die Kundin am Handy zur Lieferung]].

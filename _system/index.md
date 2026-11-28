@@ -24,13 +24,22 @@ every capture (`_system/workflows/capture.md`, step 7).
 
 ## Context
 
+- [[CTX-001-shop-example-pilot]]
+
 ## External interfaces
+
+- [[EIF-001-payperback]]
 
 ## Activity models
 
 - [[ACT-001-handle-book-enquiry]]
 
 ## Functional requirements
+
+- [[FR-001-order-book-for-delivery]]
+- [[FR-002-find-known-title]]
+- [[FR-003-checkout-as-guest]]
+- [[FR-004-view-confirmed-order]]
 
 ## Quality requirements
 
@@ -56,3 +65,4 @@ every capture (`_system/workflows/capture.md`, step 7).
 ## Sources
 
 - [[SRC-001-bookseller-interview]]
+- [[SRC-002-mvp-brief]]

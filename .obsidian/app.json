@@ -1,7 +1,7 @@
 {
   "userIgnoreFilters": [
     "_system/",
-    "_templates/",
+    "custom/",
     "docs/",
     "AGENTS.md",
     "CLAUDE.md",

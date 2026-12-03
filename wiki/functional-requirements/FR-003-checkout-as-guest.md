@@ -8,7 +8,7 @@ updated: "2026-11-28"
 sources: ["[[SRC-002-mvp-brief]]"]
 related: []
 tags: ["functional-requirement"]
-notation: "use-case"
+stereotype: "use-case"
 level: "sea"
 parent: ["[[FR-001-order-book-for-delivery]]"]
 building-blocks: []

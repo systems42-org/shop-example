@@ -12,10 +12,6 @@ aliases: []
 bounded-context: Online-Shop
 agreed: false
 stereotype:
-parent: []
-source-of-truth:
-attributes: []
-relationships: []
 ---
 
 # Bestellung

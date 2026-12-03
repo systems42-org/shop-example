@@ -18,7 +18,7 @@ You own the `wiki/` layer entirely. The human owns `raw/`. You write; they curat
    never silently edit a source file.
 2. **`wiki/`** — the structured, interlinked requirements knowledge you generate
    and maintain. Every page is a typed content unit (see below).
-3. **schema** — this file + `_templates/` + `_system/anchors/` + **`_system/metamodel/`**
+3. **schema** — this file + `_system/templates/` + `_system/anchors/` + **`_system/metamodel/`**
    (the explicit metamodel: one page per type, relation, framework block and
    projection, with machine-readable frontmatter; `_system/scripts/metamodel-lint.py`
    checks templates and the dashboard catalog against it). Co-evolved with the
@@ -27,24 +27,25 @@ You own the `wiki/` layer entirely. The human owns `raw/`. You write; they curat
 ## Content types
 
 Each lives in its own `wiki/<folder>/`, one file per unit, frontmatter per the
-matching `_templates/` file. Never invent fields not in the template without a
+matching `_system/templates/<language>/` file, created with
+`_system/scripts/new-page.py` (never by hand). Never invent fields not in the template without a
 `CHANGELOG.md` entry, and a decision record if the field changes a type's meaning
 or a projection built on it (see *Decisions* below). The seventeen types:
 
 | Type | Folder | Purpose |
 |------|--------|---------|
-| Domain term | `wiki/domain-terms/` | Ubiquitous language. Terms with a stereotype can carry attributes and typed UML relationships. The terminology graph (C5) and entity diagram (R4) are projections of these pages. |
+| Domain term | `wiki/domain-terms/` | Ubiquitous language. Terms with a stereotype can carry attributes and typed UML relationships. The terminology graph (C5) and entity diagram (R3) are projections of these pages. |
 | Goal | `wiki/goals/` | req42 section 01 "Business Goals". One type, `stereotype: vision \| objective`; Vision = the overarching narrative, Objective = a [[PAM]] sub-goal with `beneficiary`/`metric`/`baseline`/`target`/`horizon`; hierarchy via `parent:`. |
 | Stakeholder | `wiki/stakeholders/` | Simplified persona: goals, concerns, influence/interest. |
 | Context (scope) | `wiki/context/` | System boundary: context diagram (projected from edges, never stored), in/out-of-scope (explicit non-goals), user roles ([[STK-...]]), external interfaces. req42 section 03. |
 | External interface | `wiki/external-interfaces/` | Real external **systems** only, one neighbour per node: `partner` + a `flows:` list (data/direction/format/trigger). Human-actor channels live as `provides:`/`receives:` on the [[STK-...]] stakeholder, not as EIF. Referenced by the context node. |
-| Activity model | `wiki/activity-models/` | Actor-driven process/workflow: trigger → steps → outcome. |
-| Functional requirement | `wiki/functional-requirements/` | req42 section 04; one type with `notation:` and notation-specific `level:`. Agile is the default; use cases are FRs in Cockburn notation. Hierarchy via `parent:` wikilinks (graph-capable); Agile features and stories may also refine a use case. The story map is a projection over Agile FRs. Directly implementable FRs may carry optional `delivery` and `delivery-checked` fields. |
-| Quality requirement | `wiki/quality-requirements/` | ISO 25010 attribute + ATAM-style scenario (stimulus/response/measure). |
+| Diagram | `wiki/diagrams/` | req42 section 05: one diagram in a text syntax (`syntax: plantuml \| mermaid`, `diagram-type:`), exactly one fenced block in the body, so agents can update it. `shows:` links the pages it shows, and whoever changes one of them updates the diagram in the same commit. Never draws what a projection already shows. Other pages embed no diagram block: they get their diagram through its `shows:`, and the dashboard draws it there. Activity models became diagrams and kept their `ACT` IDs. |
+| Functional requirement | `wiki/functional-requirements/` | req42 section 04; one type with `stereotype:` and stereotype-specific `level:`. Agile is the default; use cases are FRs with the Cockburn stereotype `use-case`. Hierarchy via `parent:` wikilinks (graph-capable); Agile features and stories may also refine a use case. The story map is a projection over Agile FRs. Directly implementable FRs may carry optional `delivery` and `delivery-checked` fields. |
+| Quality requirement | `wiki/quality-requirements/` | One or more [[Q42]] dimensions (`dimensions:`) + a Q42 quality scenario (source/stimulus/environment/response/measure). |
 | Constraint | `wiki/constraints/` | Technical/organizational/legal limit on the solution space. |
 | Building block | `wiki/building-blocks/` | arc42 section 5 (A2): one page per block as a black box; levels via `parent:` (empty or [[CTX-...]] = level 1), `uses:` dependencies, `drivers:` (the requirements it answers), `decisions:`. The white box is projected from the children, never drawn. Every architecture page (BB, SOL, RS, DN, CC) carries `state: outdated \| current \| planned \| target` and `superseded-by:`, so current and target show in one diagram. |
 | Solution strategy | `wiki/solution-strategy/` | arc42 section 4 (A1): a short, motivated summary of the fundamental decisions; `decisions:` links the decision records, never restates them; `drivers:`. |
-| Runtime scenario | `wiki/runtime-scenarios/` | arc42 section 6 (A4): how the parts interact in one architecturally relevant scenario; structured `steps:` (`{from, to, message}`) from which the sequence diagram is projected, `realizes:` (the FR or activity model it carries out). |
+| Runtime scenario | `wiki/runtime-scenarios/` | arc42 section 6 (A4): how the parts interact in one architecturally relevant scenario; structured `steps:` (`{from, to, message}`) from which the sequence diagram is projected, `realizes:` (the FR it carries out). |
 | Deployment node | `wiki/deployment-nodes/` | arc42 section 7 (A3): one infrastructure element, `stereotype: environment \| host \| container \| service`; levels via `parent:`, `hosts:` (the blocks deployed on it), `connects:` (`{to, protocol}`), `technology:`. The deployment diagram is projected. |
 | Crosscutting concept | `wiki/crosscutting-concepts/` | arc42 section 8 (A5): a practice applied across blocks; `category:`, `applies-to:` (blocks and nodes; empty = all), `drivers:`, `decisions:`. Never just "concept" (that is a domain term); choices stay decision records, limits constraints. |
 | Decision record | `wiki/decisions/` | A choice among named alternatives that is cross-cutting and expensive to reverse; `kind: architecture \| business \| undefined`, shape per [[MADR]]; `drivers:` links the requirements it rests on. Not a home for standing rules (see *Decisions* below). |
@@ -71,13 +72,20 @@ never block or silently rewrite. The human decides.
 
 ## Conventions
 
+- **Project conventions**: if `custom/conventions.md` exists, read it before
+  any run. It holds this project's own rules, which a method sync never
+  overwrites. They add to this file. Where one contradicts this file, it
+  wins, and it names the decision record or constraint behind it.
 - **Writing style**: Follow `_system/writing-style.md` for new and changed text.
-- **Language**: Write all wiki content in the project's ubiquitous language,
-  selected by `language:` in `_system/wiki.yaml` and recorded as a Constraint.
-  If an existing vault has no setting, follow its language Constraint or ask
-  the human if the language is unclear. Converse and ask clarifying questions
-  in any language the human prefers. Keep machine-readable fields and the
-  English method material in `_system/` and `_system/anchors/`.
+- **Language**: The ubiquitous language of this wiki is **English**
+  — a per-project choice, recorded as a Constraint. A project that works in
+  another language says so in `custom/conventions.md`. Every requirement page —
+  domain terms, goals, stakeholders, diagrams, use cases, stories,
+  features, quality requirements, constraints, decision records, issues — is
+  written in English. You may
+  converse and ask clarifying questions in **any language** the human prefers,
+  but all captured requirement content stays EN. `_system/` machinery and
+  `_system/anchors/` (method, not domain) are English too.
 - **Grill before capture** (formerly "ingest"): Every capture is gated by a grilling pass. Before writing
   any page from a new source you **must** activate the `grill-requirements` skill
   to stress-test the material first. A second, different pass closes the capture:
@@ -113,7 +121,9 @@ never block or silently rewrite. The human decides.
   Inside wiki pages, Obsidian wikilinks stay the rule (see *Links* above).
 - **Frontmatter**: YAML, every page. `id, type, title, status, created, updated,
   sources, related, tags` are universal; `aliases` (other names, Obsidian
-  aliases) is optional on any page; type-specific fields per template.
+  aliases) and `translations` (the title in other languages, keyed by
+  language code, e.g. `{de: Schulungsanbieter}`) are optional on any page;
+  type-specific fields per template.
 - **Status lifecycle**: `draft → review → accepted → deprecated`. Issues use
   `open → in-progress → resolved → wontfix`.
 - **Provenance**: every claim derived from a source links that source in
@@ -147,8 +157,16 @@ never block or silently rewrite. The human decides.
 
 The `status` field carries a page's maturity, so a commit to `main` does not mean
 "agreed". Delivery follows the status the content is entering. Keep one commit per
-capture or inspect run, with a message naming it, so `git revert` stays clean; the
-`_system/log.md` entry is the review trail.
+run (capture, inspect, resolve, implement, …), so `git revert` stays clean. The
+commit message is the review trail. There is no operations log.
+
+- **Subject:** `<Operation>: <subject> (<main IDs>)`, e.g.
+  `Capture: the systems42 logo (SRC-040, CON-006)`. `git log --grep '^Capture:'`
+  lists every capture.
+- **Body:** optional and short. It never holds the only copy of a decision.
+  Grilling and closing-round answers go into the source record, an Issue's
+  decision into its **Resolution**, Implement results into the FR's delivery
+  fields and the PR.
 
 | Change | Delivery |
 |--------|----------|
@@ -157,7 +175,7 @@ capture or inspect run, with a message naming it, so `git revert` stays clean; t
 | Resolving an Issue (`resolved`, `wontfix`) | Commit to `main`; PR only if it also promotes content to `accepted` or changes the schema |
 | Promoting a page to `accepted`, or demoting to `deprecated` | **PR** — only the human promotes; you never merge your own promotion |
 | Substantive edit to an `accepted` page | Set it back to `review` and commit to `main`, or open a PR |
-| `AGENTS.md`, `CLAUDE.md`, `.agents/skills/`, `_templates/`, `_system/` (workflows, anchors, scripts, apps) | **PR** |
+| `AGENTS.md`, `CLAUDE.md`, `.agents/skills/`, `_system/` (templates, metamodel, workflows, anchors, scripts, apps) | **PR** |
 | `raw/` | Outside this policy — human-owned |
 
 Review of `draft` content happens in the grilling passes and by status promotion,
@@ -185,12 +203,10 @@ bootstrap hands off, proceed with `capture.md` as normal.
 - **`_system/index.md`** — content catalog, grouped by type, one line each. Update
   on every capture. Decision records are listed under **Decisions** like any other
   type.
-- **`_system/log.md`** — append-only. Every capture / inspect / report appends one
-  entry with the prefix `## [YYYY-MM-DD] <op> | <subject>` so it stays greppable.
 
 ## Operating principle
 
 The human curates sources, asks questions, and decides. You do the bookkeeping:
 summarizing, typing, cross-referencing, filing, flagging contradictions, keeping
-the index and log current. A single capture typically touches 8–15 pages.
+the index current. A single capture typically touches 8–15 pages.
 Stay disciplined; the value of this wiki is that the maintenance cost is near zero.

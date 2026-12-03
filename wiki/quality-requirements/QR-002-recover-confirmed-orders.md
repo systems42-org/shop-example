@@ -4,18 +4,18 @@ type: "quality-requirement"
 title: "Bestätigte Bestellungen nach einem Ausfall wiederfinden"
 status: "draft"
 created: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-12-03"
 sources: ["[[SRC-001-bookseller-interview]]"]
 related: ["[[STK-002-bookseller]]", "[[DT-003-order]]", "[[CON-005-order-data-residency]]"]
 tags: ["quality-requirement"]
-attribute: "reliability"
+dimensions: ["reliable"]
 priority: "must"
 testable: true
 ---
 
 # Bestätigte Bestellungen nach einem Ausfall wiederfinden
 
-**Qualitätsmerkmal.** Wiederherstellbarkeit.
+**Q42-Dimensionen.** Reliable (Wiederherstellbarkeit).
 
 **Szenario.**
 

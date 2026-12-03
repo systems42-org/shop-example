@@ -16,7 +16,6 @@ baseline:
 target:
 horizon:
 short_title:
-tile_claim:
 ---
 
 # Weniger Rückfragen vor einer Bestellung

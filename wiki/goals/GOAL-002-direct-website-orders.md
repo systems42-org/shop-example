@@ -16,7 +16,6 @@ baseline: "Heute gehen über die Website Anfragen ein"
 target: "10 Bestellungen pro Woche im Schnitt"
 horizon: "Drei Monate nach dem Start"
 short_title:
-tile_claim:
 ---
 
 # Bestellungen direkt über die Website

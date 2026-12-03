@@ -20,27 +20,30 @@ Grilling resumes as normal from the first real `capture.md` run onward.
    refresh, no restart needed. (The shipped mark is Systems42's own and stays;
    only the wordmark changes. When the group has its own mark, put it in a
    brand folder and name it in `brand:` in `_system/wiki.yaml`.)
-2. **Confirm the ubiquitous language.** Ask which language the group wants
-   for its wiki. Set `language:` in `_system/wiki.yaml` to the chosen language
-   code (for example, `en` or `de`) and record it as an organizational
-   Constraint (`CON-NNN`). Use that language for the pages below.
-3. **Capture the vision as `GOAL-001`.** Use `_templates/goal.md` with
-   `stereotype: vision`, following the Geoffrey Moore frame: *for [target group]
+2. **Confirm the ubiquitous language.** Ask whether the group will work in
+   English. If they want to capture requirements in their own domain language
+   instead, record their language as a Constraint (`CON-NNN`, organizational)
+   and write the rule into `custom/conventions.md` (create it if needed):
+   "The ubiquitous language of this wiki is <language>", linking the
+   Constraint. It overrides the **Language** convention in `AGENTS.md`, and a
+   method sync never overwrites it. Otherwise proceed: English stays the
+   default.
+3. **Capture the vision as `GOAL-001`.** Create it with
+   `python3 _system/scripts/new-page.py goal --stereotype vision --title "…"`, following the Geoffrey Moore frame: *for [target group]
    who [need], [system] is a [category] that [key benefit]*. This is the one
    goal page with no `parent:`; every objective captured later points at it.
    Also fill `tile_claim:` — one short line the dashboard shows on its Vision
    tile; leave it empty and the tile's claim line stays blank.
 4. **Capture the first domain terms.** Ask the group: "what's a word you've
-   already disagreed about?" Write a `GLO-NNN` page per term from
-   `_templates/domain-term.md`, even if `agreed: false` for now — a contested
+   already disagreed about?" Write a `DT-NNN` page per term with
+   `python3 _system/scripts/new-page.py domain-term --title "…"`, even if `agreed: false` for now — a contested
    definition captured is worth more than a polished one deferred.
-5. **Capture the first stakeholder.** At least one `STK-NNN` from
-   `_templates/stakeholder.md` — whoever is in the room, or whoever they most
+5. **Capture the first stakeholder.** At least one `STK-NNN`, created with
+   `python3 _system/scripts/new-page.py stakeholder --title "…"` — whoever is in the room, or whoever they most
    often argue on behalf of.
 6. **Update the bookkeeping.** Add every page created above to
-   `_system/index.md` under its type heading, and append one entry to
-   `_system/log.md`: `## [YYYY-MM-DD] bootstrap | <system name>` listing the
-   pages created.
+   `_system/index.md` under its type heading, and commit them as
+   `Bootstrap: <system name> (GOAL-001, …)`.
 7. **Hand off to `capture.md`.** Once the vault has a name, a vision, a handful
    of terms, and a stakeholder, bootstrap is done. Point the group at their
    first real source — a live interview, a dropped-in document, or, if nothing
@@ -51,6 +54,6 @@ Grilling resumes as normal from the first real `capture.md` run onward.
 Bootstrap is complete when `_system/wiki.yaml` names the group's own system
 (not the shipped `Systems42`), `GOAL-001` exists
 and reads as a vision (not yet as a SMART objective — that comes later),
-at least one domain term and one stakeholder exist, and `_system/index.md` /
-`_system/log.md` reflect all of it. If any of those five are still empty, the
+at least one domain term and one stakeholder exist, and `_system/index.md`
+lists all of it. If any of those five are still missing, the
 group is not ready to capture.

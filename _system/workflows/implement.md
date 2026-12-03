@@ -11,7 +11,7 @@ source of intent; the implementation PR records the plan and evidence.
    and every open Issue linked to the selected scope.
 2. **Check readiness.** List selected criteria, open Issues, and applicable
    quality requirements and constraints. Mark each blocking or non-blocking for
-   this slice. A blocking question goes to [[ACT-003-clarify|Clarify]]; do not
+   this slice. A blocking question goes to [[ACT-003-resolve|Resolve]]; do not
    implement around it. A maturity value (`draft`, `review`, `accepted`) is not
    a gate. The human's explicit approval of the concrete plan is the gate.
 3. **Plan.** Present a short summary first. For every selected criterion, name
@@ -22,7 +22,9 @@ source of intent; the implementation PR records the plan and evidence.
    `Implements: FR-NNN` (for a use-case slice, include the slice name). Ask for
    renewed approval if the outcome changes: selected criteria, behaviour,
    dependencies, or removed behaviour. A different file list alone does not
-   change the outcome; list the actual files in the PR.
+   change the outcome; list the actual files in the PR. When the build changes
+   a wiki page, update the diagrams that show it (`shows:`) in the same commit,
+   as in `capture.md` step 5.
 5. **Check.** Walk each selected criterion and record `pass`, `fail`, or
    `not verified`, with specific evidence (test, command, or code review).
    A code review names the place in the code that meets this criterion. An
@@ -30,11 +32,11 @@ source of intent; the implementation PR records the plan and evidence.
    alone does not prove each criterion. Check prose,
    templates, workflows and other deliverables as deliberately as code.
 6. **Record delivery.** Directly implementable pages may carry `delivery` and
-   `delivery-checked`: those whose `level:` is in their notation's
+   `delivery-checked`: those whose `level:` is in their stereotype's
    `implementable_levels` (Agile `story`, use-case `sea`/`fish`, EARS and prose
    `requirement`; the lint enforces it). Omit both fields on other levels, such
    as epics and features, and derive their progress from children. The values
-   allowed are the notation's `delivery_states`. An Agile story is
+   allowed are the stereotype's `delivery_states`. An Agile story is
    `implemented` when all acceptance criteria pass, or when none fails and the
    human explicitly accepts the `not verified` ones, for example criteria that
    are hard to measure. Name those criteria in the PR. A single `fail` rules
@@ -53,9 +55,8 @@ source of intent; the implementation PR records the plan and evidence.
    `outdated` transition does not replace that baseline. A human-confirmed
    recheck that keeps the same active state updates the timestamp and creates a
    new baseline commit.
-7. **Log and prepare one PR.** Append
-   `## [YYYY-MM-DD] implement | FR-NNN <title>` to `_system/log.md`. The PR title
-   names the requirement. Its description contains the approved plan and a
+7. **Prepare one PR.** Commit subjects start with
+   `Implement: FR-NNN <title>`. The PR title names the requirement. Its description contains the approved plan and a
    criterion-by-criterion table with result and evidence, including anything
    not verified. Keep the human's review and merge as the final gate; this repo
    does not have branch protection enforcing that gate.
@@ -75,11 +76,11 @@ Use-case slices always go through the normal loop, where `partial` is defined.
    them yourself. A story qualifies when it has acceptance criteria and no
    delivery record, or `delivery: outdated` while its code has not changed.
    Report a selected feature without stories and write no stories for it.
-   They come through [[ACT-001-capture|Capture]] or [[ACT-003-clarify|Clarify]]
+   They come through [[ACT-001-capture|Capture]] or [[ACT-003-resolve|Resolve]]
    first.
 2. **Check readiness.** As step 2 above: list open Issues, constraints and
    quality requirements that apply. A blocking question goes to
-   [[ACT-003-clarify|Clarify]], and that story gets no delivery in this run.
+   [[ACT-003-resolve|Resolve]], and that story gets no delivery in this run.
 3. **Check.** As step 5 above: every criterion `pass`, `fail` or
    `not verified`, with evidence. Note the commit you checked against. Show
    the result table per story.
@@ -98,11 +99,9 @@ Use-case slices always go through the normal loop, where `partial` is defined.
    commit message names the commit of the last confirmed check, each selected story
    with its outcome, and the result tables, including any accepted
    `not verified` criteria. This commit is the new baseline, also for a
-   recheck of an `outdated` story. In the same commit, append
-   `## [YYYY-MM-DD] implement | verify run: <IDs>` to `_system/log.md`, with
-   every selected story and its outcome. If no selected story receives
-   `delivery: implemented` in this run, create neither a commit nor a log
-   entry.
+   recheck of an `outdated` story. Its subject is
+   `Implement: verify run (<IDs>)`. If no selected story receives
+   `delivery: implemented` in this run, create no commit.
 
 ## Delivery fields and drift
 

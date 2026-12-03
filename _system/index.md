@@ -30,7 +30,7 @@ every capture (`_system/workflows/capture.md`, step 7).
 
 - [[EIF-001-payperback]]
 
-## Activity models
+## Diagrams
 
 - [[ACT-001-handle-book-enquiry]]
 

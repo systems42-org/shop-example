@@ -4,18 +4,18 @@ type: "quality-requirement"
 title: "Bekannten Buchtitel am Handy selbstständig bestellen"
 status: "draft"
 created: "2026-11-28"
-updated: "2026-11-28"
+updated: "2026-12-03"
 sources: ["[[SRC-001-bookseller-interview]]", "[[SRC-002-mvp-brief]]"]
 related: ["[[GOAL-001-buy-products-online]]", "[[STK-001-shopper]]", "[[STK-002-bookseller]]"]
 tags: ["quality-requirement"]
-attribute: "usability"
+dimensions: ["usable"]
 priority: "must"
 testable: true
 ---
 
 # Bekannten Buchtitel am Handy selbstständig bestellen
 
-**Qualitätsmerkmal.** Gebrauchstauglichkeit.
+**Q42-Dimensionen.** Usable (Gebrauchstauglichkeit).
 
 **Szenario.**
 

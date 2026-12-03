@@ -8,7 +8,7 @@ updated: "2026-11-28"
 sources: ["[[SRC-002-mvp-brief]]"]
 related: []
 tags: ["functional-requirement"]
-notation: "use-case"
+stereotype: "use-case"
 level: "kite"
 parent: []
 building-blocks: []

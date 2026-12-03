@@ -31,13 +31,14 @@ Ask the questions **one at a time**, waiting for feedback on each before continu
 If a question can be answered by exploring the wiki or the `raw/` sources, explore
 them instead of asking.
 
-**Language.** Use whichever language suits the human during grilling. Write
-wiki pages in the language selected by `language:` in `_system/wiki.yaml`,
-following the **Language** convention in `AGENTS.md`.
+**Language (the **Language** convention in `AGENTS.md`):** The ubiquitous
+language is English. You may grill and ask in **any language** — whatever flows
+best with the human — but anything you write into the wiki (terms, requirements,
+Issues, decision records) is captured **in English.**
 
 ## Orient first
 
-Find the vault root (`AGENTS.md`, `raw/`, `wiki/`, `_templates/`, `_system/`). Read
+Find the vault root (`AGENTS.md`, `raw/`, `wiki/`, `_system/`). Read
 `AGENTS.md` for the schema, skim `_system/index.md` for what already exists, and note the
 `_system/anchors/` standards in play (SMART, PAM, user-story-format, INVEST, MoSCoW).
 The wiki is your source of truth the way a codebase is for the original skill.
@@ -79,8 +80,9 @@ just said all-or-nothing — which is right?"
 
 ### Update the wiki inline
 When a term, requirement, or decision resolves, capture it right then in the proper
-typed page (per its template and anchors) — don't batch. Append the session's
-touches to `_system/log.md`. Keep pages free of implementation detail; record only what is
+typed page (per its template and anchors) — don't batch. Record each decision in
+the source record (**Decisions while grilling**) or, outside a capture, in the
+Issue's **Resolution**. Keep pages free of implementation detail; record only what is
 meaningful at the requirements level.
 
 Before editing a functional requirement with `delivery: implemented` or

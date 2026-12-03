@@ -9,4 +9,4 @@ language: de  # ubiquitous language of the requirements wiki
 default_stereotypes:  # the stereotype new pages get, per type
   functional-requirement: use-case
 brand: brand/  # Shop Example marks and favicon
-dashboard_version: "0.22.0"  # the dashboard release this wiki runs; `./dashboard.sh update` names the newest
+dashboard_version: "0.23.0"  # the dashboard release this wiki runs; `./dashboard.sh update` names the newest

@@ -15,7 +15,7 @@ metric: "Anteil gewöhnlicher Bestellungen mit mindestens einer Rückfrage zu Ti
 baseline:
 target:
 horizon:
-short_title:
+short-title:
 ---
 
 # Weniger Rückfragen vor einer Bestellung

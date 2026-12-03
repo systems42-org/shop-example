@@ -15,7 +15,7 @@ interest: "high"
 provides: []
 receives: ["Bestätigte Bestellungen mit Versandangaben"]
 nature: "person"
-context_role:
+context-role:
 ---
 
 # Buchhändler

@@ -15,7 +15,7 @@ interest: high
 provides: ["Titelauswahl, Mengen und Lieferadresse", "Start der Testzahlung"]
 receives: ["Freigegebene Titel und Warenkorb", "Gesamtbetrag und Zahlungsergebnis", "Bestellbestätigung mit Versandzusage"]
 nature: person
-context_role:
+context-role:
 ---
 
 # Kundin oder Kunde

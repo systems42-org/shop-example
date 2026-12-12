@@ -1,5 +1,5 @@
 # Thin wrapper around dashboard.sh, the launcher: `make dev` instead of
-# `./dashboard.sh up`. `./dashboard.sh logs|update` have no target here; call
+# `./sys42/dashboard.sh up`. `./sys42/dashboard.sh logs|update` have no target here; call
 # the script directly.
 #
 # This file ships to every project wiki. The targets that create and sync
@@ -15,12 +15,12 @@ help::
 	@echo "make clean    remove what can be rebuilt (container, caches); never content"
 
 dev:
-	./dashboard.sh up
+	./sys42/dashboard.sh up
 
 down:
-	./dashboard.sh down
+	./sys42/dashboard.sh down
 
 clean:
-	./dashboard.sh clean
+	./sys42/dashboard.sh clean
 
 -include meta.mk

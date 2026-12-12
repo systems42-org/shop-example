@@ -1,7 +1,7 @@
 # Index
 
 Content catalog, one line per page, grouped by type. The agent updates this on
-every capture (`_system/workflows/capture.md`, step 7).
+every capture (the `sys42-capture` skill, step 7).
 
 ## Domain terms
 
@@ -58,7 +58,7 @@ every capture (`_system/workflows/capture.md`, step 7).
 
 ## Roadmap
 
-- [RDM-001](wiki/roadmap/RDM-001-mvp.md) — Release "mvp".
+- [[RDM-001-mvp]] — Release "mvp".
 
 ## Building blocks
 

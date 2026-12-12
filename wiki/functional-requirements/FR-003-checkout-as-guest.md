@@ -13,7 +13,6 @@ level: "sea"
 parent: ["[[FR-001-order-book-for-delivery]]"]
 building-blocks: []
 priority: "Must"
-release: "mvp"
 lane: "backbone"
 order: null
 goal: ["[[GOAL-001-buy-products-online]]", "[[GOAL-002-direct-website-orders]]"]

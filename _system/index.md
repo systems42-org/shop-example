@@ -56,6 +56,10 @@ every capture (`_system/workflows/capture.md`, step 7).
 - [[CON-006-customer-data-transparency]]
 - [[CON-007-fictional-test-orders]]
 
+## Roadmap
+
+- [RDM-001](../wiki/roadmap/RDM-001-mvp.md) — Release "mvp".
+
 ## Building blocks
 
 ## Decisions

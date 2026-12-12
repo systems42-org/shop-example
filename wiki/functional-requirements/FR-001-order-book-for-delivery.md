@@ -13,7 +13,6 @@ level: "kite"
 parent: []
 building-blocks: []
 priority: "Must"
-release: "mvp"
 lane: "backbone"
 order: null
 goal: ["[[GOAL-001-buy-products-online]]", "[[GOAL-002-direct-website-orders]]"]

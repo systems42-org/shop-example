@@ -8,5 +8,5 @@ language: de  # ubiquitous language of the requirements wiki
 # about_label: ""                  # optional: link text and page title; empty → "About <system_name>"
 default_stereotypes:  # the stereotype new pages get, per type
   functional-requirement: use-case
-brand: brand/  # Shop Example marks and favicon
-dashboard_version: "0.23.0"  # the dashboard release this wiki runs; `./dashboard.sh update` names the newest
+brand: custom/brand/  # Shop Example marks and favicon
+dashboard_version: "0.26.0"  # the dashboard release this wiki runs; `./dashboard.sh update` names the newest

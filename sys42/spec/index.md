@@ -58,7 +58,7 @@ every capture (`_system/workflows/capture.md`, step 7).
 
 ## Roadmap
 
-- [RDM-001](../wiki/roadmap/RDM-001-mvp.md) — Release "mvp".
+- [RDM-001](wiki/roadmap/RDM-001-mvp.md) — Release "mvp".
 
 ## Building blocks
 

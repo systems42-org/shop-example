@@ -15,7 +15,7 @@ metric: "Durchschnittliche Zahl der direkt über die Website eingehenden Bestell
 baseline: "Heute gehen über die Website Anfragen ein"
 target: "10 Bestellungen pro Woche im Schnitt"
 horizon: "Drei Monate nach dem Start"
-short_title:
+short-title:
 ---
 
 # Bestellungen direkt über die Website

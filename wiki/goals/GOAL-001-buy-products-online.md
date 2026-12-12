@@ -10,8 +10,7 @@ related: ["[[STK-002-bookseller]]"]
 tags: [goal]
 stereotype: vision
 beneficiary: ["[[STK-001-shopper]]"]
-short_title:
-tile_claim: "Ein bekanntes Buch auch abends bestellen und sofort Rückmeldung erhalten."
+short-title:
 ---
 
 # Bücher bei der Buchhandlung online bestellen

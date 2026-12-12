@@ -10,7 +10,7 @@ related: ["[[CTX-001-shop-example-pilot]]"]
 tags: ["external-interface"]
 partner: "Payperback"
 tier: null
-short_title: null
+short-title: null
 flows: [{"data": "Gesamtbetrag einschließlich Versandpauschale", "direction": "outbound", "trigger": "Der Shop startet die Testzahlung", "label": "Gesamtbetrag"}, {"data": "Erfolg oder Ablehnung der Testzahlung", "direction": "inbound", "trigger": "Payperback hat die Zahlung simuliert", "label": "Zahlungsergebnis"}]
 ---
 

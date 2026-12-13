@@ -6,13 +6,14 @@ status: draft
 created: 2026-12-13
 updated: 2026-12-13
 sources: []
-related: []
+related:
+  - "[[DT-004-buch]]"
 tags: [domain-term]
 aliases: []
 translations: {}
 bounded-context:
 agreed: false
-stereotype:
+stereotype: sum-type
 ---
 
 # Produkt

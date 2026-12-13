@@ -15,6 +15,7 @@ every capture (the `sys42-capture` skill, step 7).
 - [[GOAL-001]] Shop Example Vision
 - [[GOAL-002]] Mehr Bestellungen über die Website
 - [[GOAL-003]] Weniger Rückfragen vor einer Bestellung
+- [[GOAL-004]] MVP-Pilot bestanden
 
 ## Stakeholders
 
@@ -23,13 +24,22 @@ every capture (the `sys42-capture` skill, step 7).
 
 ## Context
 
+- [[CTX-001]] Shop Example Kontext
+
 ## External interfaces
+
+- [[EIF-001]] Payperback Zahlungsdienst
 
 ## Diagrams
 
 - [[DIA-001]] Buchanfrage heute (as-is)
 
 ## Functional requirements
+
+- [[FR-001]] Buch bestellen
+- [[FR-002]] Bestellübersicht einsehen
+- [[FR-003]] Sortiment freigeben
+- [[FR-004]] Bestellung stornieren
 
 ## Quality requirements
 
@@ -48,12 +58,19 @@ every capture (the `sys42-capture` skill, step 7).
 
 ## Roadmap
 
+- [[RDM-001]] MVP-Pilot
+- [[RDM-002]] Stornofunktion im Shop
+
 ## Building blocks
 
 ## Decisions
 
 ## Issues
 
+- [[ISS-001]] Ungültige Lieferadresse im Bestellprozess
+- [[ISS-002]] Leerer Warenkorb beim Bestellprozess
+
 ## Sources
 
 - [[SRC-001]] Interview mit dem Inhaber einer kleinen Buchhandlung
+- [[SRC-002]] MVP-Briefing für Shop Example

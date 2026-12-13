@@ -50,5 +50,5 @@ wofür Geld ausgegeben wird, und bearbeitet die Bestellungen am Laptop im Laden.
 - Zeit: Für technische Pflege im laufenden Betrieb höchstens eine Stunde pro
   Woche; eine feste Ansprechperson für den Shop ist gewünscht.
 
-**Interactions.** Heutiger Ablauf einer Buchanfrage siehe [[DIA-001]]. Use-Cases
-folgen mit dem MVP-Briefing.
+**Interactions.** Heutiger Ablauf einer Buchanfrage siehe [[DIA-001]]. Use-Cases aus dem
+MVP-Briefing: [[FR-003-sortiment-freigeben]] und [[FR-002-bestellubersicht-einsehen]].

@@ -7,6 +7,7 @@ created: 2026-12-13
 updated: 2026-12-13
 sources:
   - "[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"
+  - "[[SRC-002-mvp-briefing-fur-shop-example]]"
 related:
   - "[[STK-002-buchhandler-in]]"
   - "[[CON-002-kundendaten-und-sicherungen-bleiben-im-inland]]"

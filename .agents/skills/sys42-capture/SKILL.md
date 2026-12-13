@@ -147,6 +147,13 @@ guidance at the step it concerns.
    **Delivery drift** convention in `AGENTS.md`.
    **Mark your own additions.** A statement that neither the source nor an
    answer supports goes into a `> [!assumption]` block, or is left out.
+   **Walk the main flow for extensions.** For every use case you write or
+   change, go through its main flow step by step and ask what can go wrong at
+   that step: rejected, missing, empty, too late, no response, abandoned. Also
+   ask which data must survive a failure. Write the cases the source or an
+   answer settles into the extensions. Put every other one to the human in the
+   closing round, naming the use case and the step. Do not write "none" for a
+   use case whose steps you have not asked about.
 6. **Ask first, then flag.** Every contradiction with existing content, gap,
    ambiguity, untestable quality goal or missing stakeholder is a **question
    before it is an Issue.** Collect them all and put them to the human in a

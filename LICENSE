@@ -4,7 +4,7 @@ This repository is the Shop Example, a Systems42 specification wiki. It is
 licensed in two parts.
 
 Code, under the MIT License (LICENSE-MIT):
-- sys42/method/scripts/, sys42/dashboard.sh, Makefile
+- sys42/method/scripts/, sys42/dashboard.sh
 
 Everything else, under the Creative Commons Attribution-ShareAlike 4.0
 International License (LICENSE-CC-BY-SA-4.0,

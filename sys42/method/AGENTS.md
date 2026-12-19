@@ -7,6 +7,11 @@ wiki is, how it is structured, and the conventions you must follow. The detailed
 skill before running it.
 
 You own the `sys42/spec/wiki/` layer entirely. The human owns `sys42/spec/raw/`. You write; they curate.
+You add a file to the inbox only when the human asks for it, and only after
+they have approved its text in the chat. If they ask only for the file, commit it
+and stop; Capture runs later. Never put an unapproved file there (the
+`sys42-capture` skill). For now the report of
+a Recover run is an exception: Recover writes it into the inbox itself.
 
 ## The three layers (Karpathy LLM-wiki pattern)
 
@@ -192,7 +197,8 @@ commit message is the review trail. There is no operations log.
 | Promoting a page to `accepted`, or demoting to `deprecated` | **PR** — only the human promotes; you never merge your own promotion |
 | Substantive edit to an `accepted` page | Set it back to `review` and commit to `main`, or open a PR |
 | `AGENTS.md`, `CLAUDE.md`, `.agents/skills/`, `sys42/method/` (templates, metamodel, anchors, scripts, apps) | **PR** |
-| `sys42/spec/raw/` | Outside this policy — human-owned |
+| A raw file you created from a text the human approved | Commit to `main` on its own, subject `Source: <title>` |
+| Anything else in `sys42/spec/raw/` | Outside this policy — human-owned |
 
 Review of `draft` content happens in Capture's opening and closing rounds and by status promotion,
 not in a PR. Anything that reads `main` (reports, exports) must filter on `status`.
@@ -201,9 +207,12 @@ not in a PR. Anything that reads `main` (reports, exports) must filter on `statu
 
 This wiki runs in any agentic harness that reads the open conventions. This
 file, `AGENTS.md`, is the schema; `CLAUDE.md` only imports it, for Claude Code.
-Skills live once, in `.agents/skills/<name>/SKILL.md`; `.claude/skills/<name>`
-is a symlink to each, because Claude Code reads only that folder. A new skill
-gets both. Each loop has its own skill: `sys42-bootstrap`, `sys42-capture`,
+Author skills in `.agents/skills/<name>/SKILL.md`. Claude Code reads the generated
+copies in `.claude/skills/<name>/`. Regenerate the copies after changing a
+canonical skill. On Windows, use `py -3` or `python` for `python3` commands when
+that is the available Python 3 interpreter.
+
+Each loop has its own skill: `sys42-bootstrap`, `sys42-capture`,
 `sys42-implement`, `sys42-inspect`, `sys42-recover`, `sys42-report`,
 `sys42-resolve`, plus `sys42-new-project`. A long procedure keeps parts in
 reference files in its skill folder, which the `SKILL.md` links. When a task

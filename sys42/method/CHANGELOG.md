@@ -12,6 +12,36 @@ Unreleased changes sit at the top until the next Starter Kit release.
 
 ## [Unreleased]
 
+### Changed
+- **`SHA256SUMS` lists the setup skill too.** A release's checksum file now
+  covers `sys42-install.zip` next to `install.py` and the Starter Kit ZIP, so
+  all three downloads can be checked.
+- **The installer explains a bad target.** A truncated path is now refused for
+  every route (`--zip` and `--release` too, not only `--source`), and a target
+  that is not a Git repository says to run `git init` or add `--init` instead
+  of showing a raw `git rev-parse` error. The Getting Started guide now says
+  that the installer installs but does not update, so a second run after
+  Bootstrap stops with `Installation conflict: sys42/sys42.yaml`.
+- **A `related:` link may be one-sided.** Inspect no longer adds the missing
+  back-link, and the metamodel rule `related-reciprocal` is gone. Only pages
+  about the same concept, such as a domain term and the building block of the
+  same name, still link each other (`same-slug-same-concept`). The dashboard
+  shows the reverse side under "Linked from". Back-links already in a
+  wiki can stay
+  ([#217](https://github.com/systems42-org/systems42/issues/217)).
+- **New projects start on dashboard 0.27.2.** This wiki, and so every project
+  created or synced from it, names `dashboard_version: "0.27.2"` instead of
+  0.26.0. The newer releases make every link readable in dark mode and leave
+  no dead link on the About page. Run
+  `./sys42/dashboard.sh update` in an existing project to move to it.
+- **Capture takes a source from outside the inbox.** "Capture GitHub issue #1",
+  a pull request, a URL, pasted text or a conversation is shown to you in the
+  chat as the raw file it would be. Only once you approve it is the file
+  created, committed as `Source: <title>`, before the opening round. For
+  comments Capture asks whether they go in. You can also ask only for the file
+  ("put a proposal for X into `raw/`") and capture it later. The Systems42
+  block in a project's root `AGENTS.md` now states the approval rule too.
+
 ### Removed
 - **The migrations from before metamodel 0.7.** `new-project.sh` no longer
   has `migrate-decisions`, `migrate-requirements`, `migrate-domain-terms`,
@@ -25,6 +55,19 @@ Unreleased changes sit at the top until the next Starter Kit release.
   the log, and the loops are skills. `migrate-layout.py` deletes them.
 
 ### Added
+- **Install Systems42 as a Starter Kit on Windows, macOS and Linux.** Use a
+  source checkout, a release ZIP, the `sys42-install` setup skill, or the Python
+  installer. Each route installs the same method for a given release, including
+  generated Claude skill copies and an install manifest. New projects start
+  with an empty wiki. Legacy sync refuses projects with that manifest. See
+  [Getting Started](docs/GETTING-STARTED.md#installing-a-starter-kit-release).
+- **Sync says when the project names another dashboard release.** At its end
+  `new-project.sh sync` compares the project's `dashboard_version:` with the
+  one of the repository it syncs from. If the project's is older or missing,
+  it says which one to set.
+- **Implement starts from a roadmap entry or a building block.** It proposes
+  the open requirements behind it, from the new script `candidates.py`, and
+  builds what you confirm in one pull request.
 - **`migrate-layout.py` lists files that still name old paths.** Among the
   steps left to do by hand it names the tracked files outside the method and
   the raw sources that still mention `_system/`, `raw/ingested/` or

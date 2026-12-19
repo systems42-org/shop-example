@@ -8,4 +8,4 @@ tagline: "Ein einfacher Online-Shop als Systems42-Beispiel für Cockburn-Use-Cas
 default_stereotypes: {functional-requirement: use-case}  # optional: the stereotype new pages get, per type (FR-004)
 language: "de"  # the project language (ISO 639-1): pages are captured in it; templates come from method/templates/<language>/, else en
 brand: custom/brand/  # Shop Example marks and favicon; a folder in sys42/custom/ with this wiki's marks, favicon and intro; empty → systems42
-dashboard_version: "0.26.0"  # the dashboard release this wiki runs; `./sys42/dashboard.sh update` names the newest
+dashboard_version: "0.27.2"  # the dashboard release this wiki runs; `./sys42/dashboard.sh update` names the newest

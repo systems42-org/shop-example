@@ -4,11 +4,11 @@ Das Beispiel-Wiki zu [Systems42](https://github.com/systems42-org/systems42): di
 
 **Ansehen, ohne zu installieren:** [dashboard.systems42.org/demo-shop/](https://dashboard.systems42.org/demo-shop/)
 
-**Lokal starten:** `./sys42/dashboard.sh` (Docker) oder `./sys42/dashboard.sh uv`
+**Lokal starten:** `./sys42/dashboard.sh` (Docker oder Podman) oder `./sys42/dashboard.sh uv`
 
 ## Aufbau
 
-- `sys42/spec/raw/`: die Quellen (Interview, MVP-Briefing)
+- `sys42/spec/archive/`: die erfassten Quellen (Interview, MVP-Briefing)
 - `sys42/spec/wiki/`: die daraus erstellte Spezifikation
 - `sys42/method/`: die Systems42-Methode
 

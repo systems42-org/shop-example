@@ -7,7 +7,7 @@ created: 2026-12-13
 updated: 2026-12-13
 tags: [source]
 source-type: document
-origin: sys42/spec/raw/captured/01-bookseller-interview.md
+origin: sys42/spec/archive/captured/01-bookseller-interview.md
 captured: 2026-12-13
 sha256: c60ac507f878c372928c61c4d3a3b86d4f945a6129b417ca9c99427f6b0217fc
 captured-pages:

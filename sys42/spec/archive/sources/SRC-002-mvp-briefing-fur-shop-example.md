@@ -7,7 +7,7 @@ created: 2026-12-13
 updated: 2026-12-13
 tags: [source]
 source-type: document
-origin: sys42/spec/raw/captured/02-mvp-brief.md
+origin: sys42/spec/archive/captured/02-mvp-brief.md
 captured: 2026-12-13
 sha256: 4b289f38e71a29f6d0eca0a14be71637d87db008132e43025e9ec3832c02aa9a
 captured-pages:

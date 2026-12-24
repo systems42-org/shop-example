@@ -5,7 +5,7 @@ title: MVP-Pilot
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [roadmap-entry]
 kind: release
@@ -18,7 +18,7 @@ uses: []
 
 # MVP-Pilot
 
-Der Pilot erprobt Bestellungen zur Lieferung mit erfundenen Bestellungen und Payperback im Testbetrieb. Der beschriebene Umfang einschließlich Qualitätsanforderungen gehört zum MVP. Ein Termin ist nicht festgelegt.
+Der Pilot erprobt Bestellungen zur Lieferung mit erfundenen Bestellungen und Payperback im Testbetrieb. Der beschriebene Umfang einschließlich Qualitätsanforderungen gehört zum MVP. Der Payperback-Testdienst ist kein Teil des Shops; im Pilot werden keine echten Zahlungen durchgeführt. Ein Termin ist nicht festgelegt.
 
 ## Abnahme
 
@@ -30,4 +30,4 @@ Alle drei Kriterien sind erforderlich:
 
 ## Ausblick
 
-Danach sind Großhändleranbindung, Go-live mit echter Zahlung, E-Mail-Bestätigung und Storno sowie später Abholung und Bestellbearbeitung vorgesehen. Diese Releases werden in eigenen Quellen ausgearbeitet; Termine stehen nicht fest.
+Die Großhändleranbindung ist für Release 2 ohne festen Termin vorgesehen. Außerdem sind Go-live mit echter Zahlung, E-Mail-Bestätigung und Storno sowie später Abholung und Bestellbearbeitung vorgesehen. Diese Releases werden in eigenen Quellen ausgearbeitet; Termine stehen nicht fest.

@@ -76,17 +76,38 @@
 
 ## Building blocks
 
+- [[BB-001-titelliste]]
+- [[BB-002-zahlungsanbindung]]
+- [[BB-003-warenkorb-und-bestellung]]
+- [[BB-004-anmeldung]]
+- [[BB-005-bestellubersicht]]
+
 ## Solution strategy
 
 ## Runtime scenarios
 
 ## Deployment nodes
 
+- [[DN-001-server-in-wien]]
+- [[DN-002-sicherungsspeicher]]
+
 ## Crosscutting concepts
+
+- [[CC-001-sicherung-und-wiederherstellung]]
+- [[CC-002-protokollierung-und-fehlermeldungen]]
+- [[CC-003-automatische-prufung]]
 
 ## Decisions
 
+- [[DR-001-shop-und-bestellubersicht-in-einer-webanwendung-betreiben]]
+- [[DR-002-seiten-auf-dem-server-rendern]]
+- [[DR-003-sqlite-als-datenbank-verwenden]]
+
 ## Issues
+
+- [[ISS-010-standort-des-sicherungsspeichers]]
+- [[ISS-011-verlust-bestatigter-bestellungen-bei-ausfall]]
+- [[ISS-012-schwelle-und-dauer-der-anmeldesperre]]
 
 - [[ISS-008-offene-fragen-zum-mvp-bestellablauf]]
 - [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]]
@@ -105,6 +126,8 @@
 - [[ISS-007-zeitpunkt-des-ausfalls-beim-wiederherstellungstest]]
 
 ## Sources
+
+- [[SRC-004-technisches-konzept-fur-shop-example]]
 
 - [[SRC-003-mvp-briefing-fur-shop-example]]
 

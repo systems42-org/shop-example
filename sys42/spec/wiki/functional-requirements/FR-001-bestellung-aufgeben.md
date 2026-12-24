@@ -5,13 +5,13 @@ title: Bestellung aufgeben
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: []
-building-blocks: []
+building-blocks: ["[[BB-001-titelliste]]", "[[BB-002-zahlungsanbindung]]", "[[BB-003-warenkorb-und-bestellung]]"]
 priority: Should
 lane: backbone
 order:
@@ -43,8 +43,8 @@ Die [[STK-001-kaufer-in|Kundin]] möchte einen bekannten Titel bestellen.
 2. Die Kundin legt ein Buch in den Warenkorb und prüft Titel und Mengen.
 3. Die Kundin gibt als Gast Empfängername, Straße und Hausnummer, Postleitzahl und Ort ein.
 4. Der Shop zeigt den Gesamtbetrag aus Buchpreisen und 5 EUR Versandpauschale je Bestellung.
-5. Die Kundin startet die Zahlung; der Shop übergibt den Gesamtbetrag an [[EIF-001-payperback|Payperback]].
-6. Payperback meldet Erfolg. Der Shop legt die Bestellung an und zeigt sofort Bestellnummer und Versandzusage ohne Frist.
+5. Die Kundin startet die Zahlung. Der Shop berechnet den Gesamtbetrag auf dem Server, speichert Warenkorb und Anschrift als Bezahlvorgang und legt bei [[EIF-001-payperback|Payperback]] eine Zahlung an. Die Kundin wird zur Bezahlseite geleitet.
+6. Payperback leitet die Kundin zum Shop zurück. Der Shop fragt das Ergebnis direkt bei Payperback ab. Bei Erfolg legt er die Bestellung an und zeigt sofort Bestellnummer und Versandzusage ohne Frist.
 
 ## Erweiterungen
 
@@ -55,7 +55,7 @@ Die [[STK-001-kaufer-in|Kundin]] möchte einen bekannten Titel bestellen.
 
 ## Erfolgsgarantie
 
-Eine Bestellung entsteht erst nach erfolgreicher Zahlung. Sie enthält Bestellnummer, Zeitpunkt, Titel, Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift. Spätere Preisänderungen ändern sie nicht.
+Eine Bestellung entsteht erst nach erfolgreicher Zahlung. Pro Bezahlvorgang ist höchstens eine Zahlung offen und es entsteht höchstens eine Bestellung, auch beim Neuladen oder bei mehrfachen Erfolgsmeldungen. Siehe [[SRC-004-technisches-konzept-fur-shop-example#Decisions in the opening round]]. Sie enthält Bestellnummer, Zeitpunkt, Titel, Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift. Spätere Preisänderungen ändern sie nicht.
 
 ## Besondere Anforderungen
 

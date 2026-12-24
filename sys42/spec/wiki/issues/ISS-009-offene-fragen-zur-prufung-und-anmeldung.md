@@ -19,8 +19,10 @@ resolved: null
 
 # Offene fragen zur prufung und anmeldung
 
-**Offen.** Ob Georg und Emre eigene Zugänge erhalten, wie die Meldung bei fehlgeschlagener Anmeldung aussieht und welches Gerät und welche 4G-Bedingungen für den Geschwindigkeitstest gelten, bleibt offen.
+**Offen.** Wie die Meldung bei fehlgeschlagener Anmeldung aussieht und welches Gerät und welche 4G-Bedingungen für den Geschwindigkeitstest gelten, bleibt offen.
 
 **Betrifft.** [[FR-002-bestellung-im-laden-einsehen]]
 
 **Grundlage.** [[SRC-003-mvp-briefing-fur-shop-example#Closing round]]
+
+**Geklärt.** Georg und Emre erhalten je ein eigenes Konto mit Passwort. Siehe [[SRC-004-technisches-konzept-fur-shop-example#Closing round]].

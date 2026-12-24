@@ -19,8 +19,10 @@ resolved: null
 
 # Offene fragen zum mvp bestellablauf
 
-**Offen.** Ob gezielte Suche, Mengenänderung und Entfernen von Büchern unterstützt werden, welches Liefergebiet gilt und wie mehrfach eintreffende Erfolgsmeldungen behandelt werden, bleibt offen.
+**Offen.** Ob gezielte Suche, Mengenänderung und Entfernen von Büchern unterstützt werden, welches Liefergebiet gilt, bleibt offen.
 
 **Betrifft.** [[FR-001-bestellung-aufgeben]]
 
 **Grundlage.** [[SRC-003-mvp-briefing-fur-shop-example#Closing round]]
+
+**Geklärt.** Pro Bezahlvorgang entsteht auch bei mehrfach eintreffenden Erfolgsmeldungen höchstens eine Bestellung. Siehe [[SRC-004-technisches-konzept-fur-shop-example#Closing round]].

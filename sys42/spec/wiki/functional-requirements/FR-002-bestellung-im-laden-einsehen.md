@@ -5,13 +5,13 @@ title: Bestellung im Laden einsehen
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: []
-building-blocks: []
+building-blocks: ["[[BB-004-anmeldung]]", "[[BB-005-bestellubersicht]]"]
 priority: Should
 lane: backbone
 order:
@@ -31,7 +31,7 @@ Der Buchhändler findet die Angaben für den Versand einer bestätigten Bestellu
 
 ## Voraussetzungen
 
-Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen.
+Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen. Beide haben jeweils ein eigenes Konto mit Passwort; ein gemeinsames Konto gibt es nicht. Nach mehreren Fehlversuchen wird die Anmeldung vorübergehend gesperrt; Schwelle und Dauer sind offen: [[ISS-012-schwelle-und-dauer-der-anmeldesperre]].
 
 ## Hauptablauf
 
@@ -48,4 +48,4 @@ Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die 
 Die Angaben für den Versand sind einsehbar. Änderungen an Bestellungen sind im MVP nicht vorgesehen.
 
 > [!note] Offene Punkte
-> Ob die beiden berechtigten Personen getrennte Zugänge erhalten und wie die Meldung bei Anmeldefehlern aussieht, ist offen: [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].
+> Wie die Meldung bei Anmeldefehlern aussieht, ist offen: [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].

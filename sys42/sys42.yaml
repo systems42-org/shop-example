@@ -1,4 +1,6 @@
-system_name: "Systems42"
-tagline: ""
-language: "en"
-dashboard_version: "0.33.0"
+system_name: Shop Example
+tagline: Ein einfacher Online-Shop als Systems42-Beispiel für Cockburn-Use-Cases.
+language: de
+dashboard_version: 0.33.0
+default_stereotypes:
+  functional-requirement: use-case

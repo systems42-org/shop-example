@@ -1,0 +1,1155 @@
+{
+  "dashboard": {
+    "launcher_sha256": "71d0acb4be7904f6c017bef9884b94beca46592f50b87c8b8f5b8cc26471339d",
+    "version": "0.33.0"
+  },
+  "files": {
+    ".agents/skills/sys42-bootstrap/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c92697c1813d1ab7714b7f3ae45094bcf1234bd00b124bd71ed37b5540c8afb9"
+    },
+    ".agents/skills/sys42-capture/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "27fd45a3c048748e8af1402b809b1367007bebb91a837007fc9c2ebe406958f5"
+    },
+    ".agents/skills/sys42-capture/opening-round.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "671d39ae7273a7d578f77c36d5b89bb099c06b1783a99e28003967be4b0cc52c"
+    },
+    ".agents/skills/sys42-capture/outside-the-inbox.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8f47ab30bd8bb0429372f59aabed9d45e183bdf3b26cbf654fa2a1fd54146ceb"
+    },
+    ".agents/skills/sys42-implement/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "3db1e61f403e6736aab4997402be819d9ef4f75f922e4422a83beb854d2001a6"
+    },
+    ".agents/skills/sys42-implement/from-roadmap-or-block.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "89930ebc9a094e3154c3038fbc6e945b92f325b1f4e035a0951f172c45242941"
+    },
+    ".agents/skills/sys42-inspect/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d4bcd836422ab2ba94a0ff14414e0dc9b02cba5d56d7e7ab88efde483455cdd2"
+    },
+    ".agents/skills/sys42-inspect/relations.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "431160ecd46d2f32e9d03a8936f052a7c4ff339d9e85cc98d94a059eba8cd7f1"
+    },
+    ".agents/skills/sys42-new-project/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "ab4c2710e2e35d221e02c2e10e71a650cdc5dcd25115d0fea3985c6cc05d2526"
+    },
+    ".agents/skills/sys42-recover/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "86c5587950231b5c375c3526c471d94fde6aff78c5d9132202f7ce3acce3f419"
+    },
+    ".agents/skills/sys42-report/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5f6d38dcf00e87d945159768f3f704a7d4652dd02e7c0c27d8b6215dc3d2832b"
+    },
+    ".agents/skills/sys42-resolve/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f0863fcc334edf4ee3c827eb508ae896368b2c99090d81de01ca78983931a748"
+    },
+    ".claude/skills/sys42-bootstrap/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c92697c1813d1ab7714b7f3ae45094bcf1234bd00b124bd71ed37b5540c8afb9"
+    },
+    ".claude/skills/sys42-capture/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "27fd45a3c048748e8af1402b809b1367007bebb91a837007fc9c2ebe406958f5"
+    },
+    ".claude/skills/sys42-capture/opening-round.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "671d39ae7273a7d578f77c36d5b89bb099c06b1783a99e28003967be4b0cc52c"
+    },
+    ".claude/skills/sys42-capture/outside-the-inbox.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8f47ab30bd8bb0429372f59aabed9d45e183bdf3b26cbf654fa2a1fd54146ceb"
+    },
+    ".claude/skills/sys42-implement/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "3db1e61f403e6736aab4997402be819d9ef4f75f922e4422a83beb854d2001a6"
+    },
+    ".claude/skills/sys42-implement/from-roadmap-or-block.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "89930ebc9a094e3154c3038fbc6e945b92f325b1f4e035a0951f172c45242941"
+    },
+    ".claude/skills/sys42-inspect/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d4bcd836422ab2ba94a0ff14414e0dc9b02cba5d56d7e7ab88efde483455cdd2"
+    },
+    ".claude/skills/sys42-inspect/relations.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "431160ecd46d2f32e9d03a8936f052a7c4ff339d9e85cc98d94a059eba8cd7f1"
+    },
+    ".claude/skills/sys42-new-project/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "ab4c2710e2e35d221e02c2e10e71a650cdc5dcd25115d0fea3985c6cc05d2526"
+    },
+    ".claude/skills/sys42-recover/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "86c5587950231b5c375c3526c471d94fde6aff78c5d9132202f7ce3acce3f419"
+    },
+    ".claude/skills/sys42-report/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5f6d38dcf00e87d945159768f3f704a7d4652dd02e7c0c27d8b6215dc3d2832b"
+    },
+    ".claude/skills/sys42-resolve/SKILL.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f0863fcc334edf4ee3c827eb508ae896368b2c99090d81de01ca78983931a748"
+    },
+    ".gitignore": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "ba1f7985775ebf7ca4d50ca4f2ee6728808788ddf821e4f0f485397b25e75792"
+    },
+    "AGENTS.md": {
+      "mode": 420,
+      "owner": "shared",
+      "sha256": "d059eb9fcb1fa6745aff9884b20c2338a7cb90af7e9519c8d23b241d90f95e66"
+    },
+    "CLAUDE.md": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "336cc4fbf19beaada7ccf9986414fa91851a8d7a07dfb3ccbe800a69eed0ab49"
+    },
+    "sys42/.obsidian/app.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "c8ef5b882b3447b012eb814c639f626af942d9aeb4fe075c009c25c25266918e"
+    },
+    "sys42/.obsidian/appearance.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "ae5a457e1c2bf7338dc30ef9d1b71ace2c21cec5247485bfe191cc4a18a8e612"
+    },
+    "sys42/.obsidian/community-plugins.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "5829aba292de2084381025fdd55b90f541c14ae7d312a99c34082ad23dce9e95"
+    },
+    "sys42/.obsidian/core-plugins.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "fab586eeb26c42ca1dfd945e5a78da4d5769fce8eb50193b9f082537b2858760"
+    },
+    "sys42/.obsidian/graph.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "2139670b87c2f8836d855c17f677d4acda383f4a1b52da94519e0ffcba2f6d1d"
+    },
+    "sys42/.obsidian/plugins/terminal/data.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "76b1b363acae0ec2eb3a90090fb8ea873348fefded7c4672aec60d044be4c55f"
+    },
+    "sys42/.obsidian/plugins/terminal/main.js": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e39b86a41b153cc1761820082199e3cf007dafe43c2c2f94bbdadbfbe458e653"
+    },
+    "sys42/.obsidian/plugins/terminal/manifest.json": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "01aae391be0037b4b978967b6ccdccc11de59628771c3b594878bf7480415a4c"
+    },
+    "sys42/.obsidian/plugins/terminal/styles.css": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "39ab74656d85ed316e92d94b891eb9800a6244bb2a4375916065e51703f572bb"
+    },
+    "sys42/custom/stereotypes/README.md": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "28919d5aefd8760cd7ac0b1fa05f7bbdf0e81682a96db4592f3eef8ff36b02f7"
+    },
+    "sys42/custom/templates/README.md": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "d0970468168d42b431c024706839250ccdea34cce370b21eebb66f40ed1c0cca"
+    },
+    "sys42/dashboard.sh": {
+      "mode": 493,
+      "owner": "systems42",
+      "sha256": "71d0acb4be7904f6c017bef9884b94beca46592f50b87c8b8f5b8cc26471339d"
+    },
+    "sys42/method/ABOUT-SYSTEMS42.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "46a83fba14ea948c820091ec820afafa91781c6a7c0007aa84727a2e2bd5c1f2"
+    },
+    "sys42/method/AGENTS.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "9135bfcf927c26da25f9f84f45bcd4894004f61917c8e831e2911f36a3cb0c16"
+    },
+    "sys42/method/CHANGELOG.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "acbcee81434160fe26c38d517f68468b84bf1dff91daa9f14a8fb2bc1a2128b4"
+    },
+    "sys42/method/LICENSE": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4dd7ca6f7fcf7799c323cd4f605d35b5fbbd783185664885132cb0593e5a21d7"
+    },
+    "sys42/method/README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5d45f0e97e689ce4ed91c521376106ad38f2f9bc856f245fe57c3113d7699ac0"
+    },
+    "sys42/method/anchors/README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "1b00228f831cebdaed4a3c7be2fc6becf619c31ea19fc5d382f4884f9604125b"
+    },
+    "sys42/method/anchors/acceptance-criteria.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "47cad44a8dbd26edb2175b866fafad911e95aa355857e7aa7c7e6488195676c6"
+    },
+    "sys42/method/anchors/arc42.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "509b4eb7ebea2b1582a57ee9c22ee4f25914e8101a6a9c25b21452cd90e5db4e"
+    },
+    "sys42/method/anchors/invest.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8da0aab335f604e06281cbc4134144aafbfeb9b6b5934ab3615f181a4b4f6c2e"
+    },
+    "sys42/method/anchors/madr.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "121dad0532fd432c7bf1a7f924f72750f5e131e7b08bc92f23c8bb4666b6cdd8"
+    },
+    "sys42/method/anchors/moscow.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "51fc6c947c93e234aa294ea0f10fd6dbf91b00ab657fcac8f8a3000685bda94e"
+    },
+    "sys42/method/anchors/pam.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "fd8b2efe3cbe591424d99359b3f2e1281517342c6abf74f230609631f533704e"
+    },
+    "sys42/method/anchors/q42.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c9905e04d933b9dc93327debc225904e0eef590e187d697a9795d4cf88544a79"
+    },
+    "sys42/method/anchors/req42.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "15f347e77eab38949d27d3cde2e0b27b596f61c8026cec89222ae308215b7200"
+    },
+    "sys42/method/anchors/smart.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "9d03a3c5cbf4c989eb9aa3c3e55a0a2de330a771cec7440e883cc62a1647b515"
+    },
+    "sys42/method/anchors/story-mapping.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c5dc0a0fad1d9f0bbdfdfb8411dd72d03b99030d98d2f1abf0cd74ca42eee17d"
+    },
+    "sys42/method/anchors/user-story-format.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "aee2e19ae9f4c96494bfdf40f808f238c12d3aa4ecd94bf0242898792fff0f1d"
+    },
+    "sys42/method/brand/favicon.svg": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c6ba25908e5d9035af1e94b44f2454cee7a90238e55afa28b2d52abeccfbb5eb"
+    },
+    "sys42/method/brand/intro.html": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5a4fd79cbc30ae5503b715d098bd3d1dfe8f3ae96f2fb9881096db26e1ec9327"
+    },
+    "sys42/method/brand/mark-dark.svg": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "fc0d691fc941baf98b545889a0208b2c600867da2cd42a2de8e6c211092c93a7"
+    },
+    "sys42/method/brand/mark-light.svg": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "85d65170b4b20757fb926227db030d68c9c5fd6f3c739c19cab7db24aebeddf1"
+    },
+    "sys42/method/dashboard-release.json": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c48c004ec2d023e03477980d34c9cae36adbf36da7f19e9d768a1067b192a024"
+    },
+    "sys42/method/docs/FIRST-STEPS.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "66183bb6e1f8409eb76313be24705105339323be7878fe5f57ead1817a9af6c4"
+    },
+    "sys42/method/docs/GETTING-STARTED.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b03d3fa0778f46d4106b086365a65c869c2e0044c4641442114f81fe893c533d"
+    },
+    "sys42/method/docs/STARTER-README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b5b9166869f8fbb8a505f1a3e9b744ca911da4e782fd566ea162d6bdffea0c79"
+    },
+    "sys42/method/docs/methods/story-mapping.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "925a9e07bd47d0ab5f0cef047a11e0bb4a2fc2584345d677482e23fab273d99c"
+    },
+    "sys42/method/docs/patterns/README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "696efb9f19c9b11459d4c33c98dcb037c199f313d1fab57ce93e0eb0f4d23334"
+    },
+    "sys42/method/docs/patterns/code-archaeology.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b82e681535238fd211037307739f5e3eb5d0ba0d04808b149e1193d315414565"
+    },
+    "sys42/method/docs/patterns/conversation.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d579ab856f4c392bf38504718e698f7ea3c465fa46c36b92480b74415a96810a"
+    },
+    "sys42/method/docs/patterns/dictation.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2349788e1f7dc3fb8749a6fc6a4ceb6b59e2bbf776689ed2a52e492299c32af8"
+    },
+    "sys42/method/docs/patterns/interview-or-transcript.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "686e2d4a20512e9b652e6e360d68b29eb71a293df557bd2e57ce98723e50c039"
+    },
+    "sys42/method/docs/patterns/issue-discussion.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c409fb798525d3c078b23ef5f1e28435488ec3ec9f1b7695b99d889eb54ae743"
+    },
+    "sys42/method/docs/patterns/workshop.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a27a58abd842dae313d64bbf9237ef096495aac5a3afb1ed8a118828df15ee3b"
+    },
+    "sys42/method/docs/sections/README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "50f2766f1c4e3698cfe54712006f83bb58190baf8b3472b6b2a9eae5dac4bd07"
+    },
+    "sys42/method/docs/sections/generate.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "97e62557775f1e9a1fd8d53b44b5c73780c4f86d7e0c31677766305edc824625"
+    },
+    "sys42/method/docs/sections/systems42-sections-wide.png": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f8fdf82a4a07889ebf3ffbb3965fa13053a829f7e2a5c4a5f63dba46c0c847b0"
+    },
+    "sys42/method/docs/sections/systems42-sections-wide.svg": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f3cd760fba0698c63c31c8335bdc431f017a81463966b27752d3dd06e563e795"
+    },
+    "sys42/method/docs/sections/systems42-sections.png": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "87c447f58341177e8bdb56c92a0a125ee552a0791979a03522b283f148c7ccc3"
+    },
+    "sys42/method/docs/sections/systems42-sections.svg": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "6fde4dc6ff6e031ac8eb77c15bbbcc07a3c2de8f7d7cbb6c23b5204cf5b2492d"
+    },
+    "sys42/method/metamodel/README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d1d3e51241138278fb104fee48952e2c62fcba324976c417606718f79c97a0fa"
+    },
+    "sys42/method/metamodel/frameworks/framework.arc42.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2a6b0f77d272f8d261965af42546a88a9cafbb9de82a392afc970b1c41bd5123"
+    },
+    "sys42/method/metamodel/frameworks/framework.commons.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "778196c1e4e88d2502e4b24acae3e03e39837688d444b2ac9e8465e6c67a0efe"
+    },
+    "sys42/method/metamodel/frameworks/framework.req42.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "23c7044185c0b5c7f88c1277b1832609b3d0ca851b89b5b29c0a7cb276d8e5b7"
+    },
+    "sys42/method/metamodel/meta-metamodel.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "df114ad0a26ace6ad28dff31183dbcfeb7d0a3742b47e5d770c57e9e89536045"
+    },
+    "sys42/method/metamodel/metamodel-version.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4be2fe2ccf6a91506428042eaf718de838c727a23010fafa11337319a3d9cfd5"
+    },
+    "sys42/method/metamodel/projections/projection.addressed-by.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "544dafbd55c77124b225337511a0f1df9d8d105ebd3f0284fc62bd925a5345b4"
+    },
+    "sys42/method/metamodel/projections/projection.backlog-ranking.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "65435e1743a0a206be51bba4e5d9c06e21ef701672ef2f1d75f4e778c7859e58"
+    },
+    "sys42/method/metamodel/projections/projection.bb-tree.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4809c5c8515e59f7af53118c9de2b1a1577df91c4205cde0fbfd5561855421bf"
+    },
+    "sys42/method/metamodel/projections/projection.concepts-applied.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "e4ec58469bbf8716f1b50de5148e7bade6e7e3690dcf885c7f9cfae44a46a1bc"
+    },
+    "sys42/method/metamodel/projections/projection.context-diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "03b13517d28ba70beb37d17f5f88f5d1ea6f804e49778ad24fed664269debe87"
+    },
+    "sys42/method/metamodel/projections/projection.deployment-diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "98b111cdc79ed2ec5063aab1c01fc8ada2a28dbf857058af925462c4bf4e294f"
+    },
+    "sys42/method/metamodel/projections/projection.entity-diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2746ab655c513b62ab06a8e25b46abbebb1f7d5242f83e16feb0beaa1a17a2f1"
+    },
+    "sys42/method/metamodel/projections/projection.goal-coverage.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "e926f28779cce4c37307893998cde75916d5bcfe9150e8d2d52247eecf3fcda0"
+    },
+    "sys42/method/metamodel/projections/projection.goal-tree.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "35b65e36c85d5455f6e0a26f9011167218d2d769e5e2b293bff58aa193d7167c"
+    },
+    "sys42/method/metamodel/projections/projection.sequence-diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "43021134c6e5b8ee41486dbbb80831e49b3aeb69d9462300056c719e38d65265"
+    },
+    "sys42/method/metamodel/projections/projection.story-map.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "3257c6441ba7de706f249d76e9919170577a6790b3e351a28031acf829774eb6"
+    },
+    "sys42/method/metamodel/projections/projection.terminology-graph.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "476ad6a818626863a1a51364c2f49aeee6d5512dc75abfc1d0c4a35daa1c8e67"
+    },
+    "sys42/method/metamodel/projections/projection.use-case-diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2067f13dd2997a7b859c8574bd469e9dafc4990ca6f20126174fb49c0f373127"
+    },
+    "sys42/method/metamodel/projections/projection.whitebox.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8273cd30caee916e13bb7526eb8bd65a55a68cd31573fa26d30ca4029840b5de"
+    },
+    "sys42/method/metamodel/relations/relation.amends.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "6105aa566c3773abe27dc320c5a755c4109cdab611085251c7cd4f1a7bd95d0b"
+    },
+    "sys42/method/metamodel/relations/relation.applies-to.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d00baa768162970be26125113724a64b44c80150077b01f37e066f332972865a"
+    },
+    "sys42/method/metamodel/relations/relation.beneficiary.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d616ce135cf092e3789eff481e601b649be642f06b7986d3d1cc41d5fd8d320e"
+    },
+    "sys42/method/metamodel/relations/relation.captured-pages.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8c82a6cdd28e3661dccde4b802c7ab8c14494f984401e94fde89c6c99ec9aa91"
+    },
+    "sys42/method/metamodel/relations/relation.concerns.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "01a235f35ba353fcad3eee2e568dcc68c329769b8ee86901814b99f4ad9086a5"
+    },
+    "sys42/method/metamodel/relations/relation.connects.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4e3fd03153d90d1cbea20d16331c1fc4c88e86cb54b12f1493b13f8b2f3983f4"
+    },
+    "sys42/method/metamodel/relations/relation.drivers.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c21989a6d36d3df9b9f2b3acb11072d64e95ed0454432594b9768ac8fcf0bfa7"
+    },
+    "sys42/method/metamodel/relations/relation.goal.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "0e3ed15e53a839f17e6148b0fbbb40ca60d6b1d0dbccab23b29d0790c2708c87"
+    },
+    "sys42/method/metamodel/relations/relation.hosts.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2944e4087bd656fd64dc75e3d87439a45a23b1615a0e50fe7e252427e04896d8"
+    },
+    "sys42/method/metamodel/relations/relation.members.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "772bb0a5d23b975c4ee7fd0e9288c3482db05cdd47d404bf36fe5369c000a6db"
+    },
+    "sys42/method/metamodel/relations/relation.owner.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "1ca6931f3ac2c4d5d24e9d9b097bdefc9e658fb8ab66d1d5210597a5c3ac4e1e"
+    },
+    "sys42/method/metamodel/relations/relation.parent.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c128b7745a82cd4582b93d8643ac950f333d2429154caf76f9daeadfe9573d5f"
+    },
+    "sys42/method/metamodel/relations/relation.primary-actor.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f4f4eacc82d39f9f3da64a032a73c19f677f3874003031f6ac64f458cda212ac"
+    },
+    "sys42/method/metamodel/relations/relation.raised-by.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c0a33bf725620192dd58f77dd2aa7fd6578ab264420cfe079059fcb8607cc119"
+    },
+    "sys42/method/metamodel/relations/relation.realizes.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "66db0fd13bb6bfe18ab7f3761b9214d32d0562c3538b2cb7e256af82922f7bd7"
+    },
+    "sys42/method/metamodel/relations/relation.related.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "59ad9f60a40d596454da9f4519d017141f4b8aca65f6f878092fb2bc5ed5a8c2"
+    },
+    "sys42/method/metamodel/relations/relation.relationships.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8bdb9bad421db1c42fbe1d2b62906597cf3685515a3d79dd2bb598e1182760f9"
+    },
+    "sys42/method/metamodel/relations/relation.responsible.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "fa29daccc22bf03682d1d9f2cf21acd18444397e9f59a598fcc22a0e78dbe28e"
+    },
+    "sys42/method/metamodel/relations/relation.roadmap-targets.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "dd075d4f0cf321c6d554c7b242141312b2c92ca81069aecd72d8c37e1f20c8f9"
+    },
+    "sys42/method/metamodel/relations/relation.shaped-by.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "fa5103147db2710e3db9e5ed6a4d05d1fef7adfab519c4c95f12f2aa89356772"
+    },
+    "sys42/method/metamodel/relations/relation.shows.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f94db624791610154abb30fd9587111d2108532345ed1864d9c7113240761f96"
+    },
+    "sys42/method/metamodel/relations/relation.sources.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f4993a99b5ea751f8532674bb648534a9db90631f904a7a59cbddc8f7000c6dd"
+    },
+    "sys42/method/metamodel/relations/relation.steps.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "db8c97259a0ab0e2d318823df0a1f807df4b3c54a61928cfb7b7562a5e63d9bb"
+    },
+    "sys42/method/metamodel/relations/relation.superseded-by.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "44338d2e83e5a5d5481e29783080566de4900abab9d0307f6b86256d0b057b95"
+    },
+    "sys42/method/metamodel/relations/relation.supporting-actors.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "0280f2ce5b1947251c3bc9b729b3fe69893461f6298177ed89e90028a7f1f44a"
+    },
+    "sys42/method/metamodel/relations/relation.use-case-scope.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "cbeb1cfa2622f345d77be20220668741f2606279bae97c097885fde7caa50475"
+    },
+    "sys42/method/metamodel/relations/relation.uses.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b226eca1cc993999e685625435bca3c84c2fa89c9f989ced631255ab6f993ec7"
+    },
+    "sys42/method/metamodel/rules/rule.fr-traces-to-goal.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "088f386b8ad3700d033fd2733d56dc34a16419989bb2c5ca69cf6c226df76415"
+    },
+    "sys42/method/metamodel/rules/rule.one-term-per-meaning.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b1379fc21312db69f9b56e14652ea3800c2ae9704cab285f59af24ae74719459"
+    },
+    "sys42/method/metamodel/rules/rule.runtime-matches-uses.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "975060a125294423c762440e0402cc4f0feb5a4e8944b4098e05757e4defb315"
+    },
+    "sys42/method/metamodel/rules/rule.same-slug-same-concept.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "264f8516448b4a92c46ff6faef1db501400565035346a5941b0f25c8f0904929"
+    },
+    "sys42/method/metamodel/rules/rule.structure-needs-stereotype.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "0f52b7f89477a94c7cb88579e32e44d8a521d4ad4a3dc2b24374d9c5c280b803"
+    },
+    "sys42/method/metamodel/rules/rule.use-case-actor-outside-scope.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "9c18858d1030ceaf9b04da3839fb6e52ec329f9dfa2aaf2f944937b34d626fe7"
+    },
+    "sys42/method/metamodel/rules/rule.use-case-child-below-parent.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a653f738d2539679e0cddb35496f6b134a6857d3f12fc417b9e20dac63d601c5"
+    },
+    "sys42/method/metamodel/rules/rule.use-case-step-actor-in-field.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "8b0359da6a80c5d6cc425f2d9b67851d985bde4a42b63790c571aaf1a4a7bebb"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.domain-term.entity.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "7d8cbcfae848c4842bfb4035c0222192658ecd52141d9703c10420f320f8cd19"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.domain-term.sum-type.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4b9589d627f01d0a4a343619754631ba2aac3888c37fc82093f829ebad63f4a8"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.domain-term.value-object.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a14e3a5fb33cbf3455e31ef70bb93b6b86bf9fc2805781e2f3f1e09579c4acc6"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.functional-requirement.agile.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "6966ccbc4b30286888211e42f24ca768deed7b63c3f2c7471c252fde12090ea3"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.functional-requirement.ears.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5faed09f50cdabaf80c1f760d34d27603e792eaa8f116be12d7855d9c2163ebe"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.functional-requirement.prose.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "06559eca7d40383299f7421f97eff441411c7274796d79e22ecb1b2488accd46"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.functional-requirement.use-case.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4be6cbf368e8e31d17eb04d3078b511bb66d0fba42ffda0c398160773c57493e"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.goal.objective.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "138e29af82aa9afea3de60f921c1e57b75daf7a105e12eeaa666cfc64c9b04c9"
+    },
+    "sys42/method/metamodel/stereotypes/stereotype.goal.vision.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "095dd259cfa7cc818bc198eacb7a1b123954e9d749199ce269771f835ea4a3f5"
+    },
+    "sys42/method/metamodel/types/type.building-block.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "1a519885f7d68e8cc27d7de505ba7b00b639cf0702f0ce3fb598b5020c530fda"
+    },
+    "sys42/method/metamodel/types/type.constraint.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4b8294b4ed1db787e3bd2d5ff1bfb4719240a4d3432b6e9ae9de72abe5d489eb"
+    },
+    "sys42/method/metamodel/types/type.context.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f5ffd3416a2ba8aa97cd1404432d3fba470c59c3989a30b293405111afa4fac2"
+    },
+    "sys42/method/metamodel/types/type.crosscutting-concept.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "899fdb121cc24fe467cb8e8cbe8ea9d9eb74552d3ad81a3956e8343933122e64"
+    },
+    "sys42/method/metamodel/types/type.decision-record.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a47a3445602b6cfe079f53e82f4011141cbfdef93c2c36021c7236960a49118e"
+    },
+    "sys42/method/metamodel/types/type.deployment-node.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5e1b225503686cbc2fb1e36f1ddd7882342fa74407f8ed1127ea64caff1588ce"
+    },
+    "sys42/method/metamodel/types/type.diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "18ee3739105a50984d889ab0d7fc840741431602daf5e9aa546c2c9c4c52c007"
+    },
+    "sys42/method/metamodel/types/type.domain-term.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "00ff8efbb5ca7a02f678c19972d07782fc77acd46f0eed91782f6981e840d484"
+    },
+    "sys42/method/metamodel/types/type.external-interface.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "0dc2bc76dd885b626818c301eb40567f862630b30ebdaf15da213e06b6fd3994"
+    },
+    "sys42/method/metamodel/types/type.functional-requirement.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f7fe13779af1f18d6ecb11b4bf5127a2b1dbff91024d946e990667e942cd595f"
+    },
+    "sys42/method/metamodel/types/type.goal.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "570a4edd80bf89a31b0d4bdfaceb05bf7dec38217c30db6a649d9378ea4edfd4"
+    },
+    "sys42/method/metamodel/types/type.issue.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "9fe9a83cc5408838d8ba8e2123f45be6bf965f764e439a95e2ef035770c78070"
+    },
+    "sys42/method/metamodel/types/type.quality-requirement.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "3433dc9261af6b1e3e2430ca9326dc9294365c4ba5821ffa7248ccd2570adf77"
+    },
+    "sys42/method/metamodel/types/type.resource.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "ee751ba02472a5e063fba2e6b14256e480f2d98cfbcf238b6857ff28ce1d6660"
+    },
+    "sys42/method/metamodel/types/type.roadmap-entry.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "d8baaf707bfaabb61996e13b6cfdbb84f9c784b1eaa302d38af69414cba83425"
+    },
+    "sys42/method/metamodel/types/type.runtime-scenario.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "bcfbcbe70b217cd9df9364e9a3690a8d9e7ad08e0e4bcb77a59e425e2027280c"
+    },
+    "sys42/method/metamodel/types/type.solution-strategy.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b981273b151a5aa630af81a49a0fc9352779c70b44e809b3b5f727e4efd8cb2e"
+    },
+    "sys42/method/metamodel/types/type.source.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "27b004c1abbbd256ce7e9d7479f7be6c189166c92a71df52885092780480f0dd"
+    },
+    "sys42/method/metamodel/types/type.stakeholder.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "e511c1523be26fa3c5054a733d7fff6dbce86b8e406d5d8360b9ac7735e6fb38"
+    },
+    "sys42/method/migrations/0.8-to-9.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "e5d601357e605bf9620515b3dae7bbea4fa0c96fa5900aaf81761896f2431a6a"
+    },
+    "sys42/method/migrations/9-to-10.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "5468332929b11112b7827ca1a6866ff38a61cda645884cd83456fa4b5930d6b9"
+    },
+    "sys42/method/migrations/README.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a16a1776fa45f2e60449819f12776a3a704d377f406a02ac30df6247ad8a1b53"
+    },
+    "sys42/method/scripts/candidates.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "59d3830ce726cdaf65e89104a178c06a5f216a037b0f92cfb3e61ee2d49d9ee5"
+    },
+    "sys42/method/scripts/concept-cluster-audit.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "84ff6c18042ca76484a25782c25c7f8db51d11ad4457a3dee544c151443e0225"
+    },
+    "sys42/method/scripts/delivery.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "1cdcf94074ec911c12b03ea19e5574f914c7f9c7b529594d20eb88bb9c59a906"
+    },
+    "sys42/method/scripts/fr_hierarchy.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "80346eb4a26da34eb294b71d9f716c7554d07cbcc0dd8484540e887e01e2fb8a"
+    },
+    "sys42/method/scripts/install.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f4f71937d46f90c71535ffd163212cf3f29a0068b803178f7ed1fde793e7352d"
+    },
+    "sys42/method/scripts/layout.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "63c1c759d715f64fe09b5d6b5e8b8a03edcbaf2fd41d661af8495d3ed072500a"
+    },
+    "sys42/method/scripts/metamodel-lint.py": {
+      "mode": 493,
+      "owner": "systems42",
+      "sha256": "dc76cb54339c19be7b4ed56a44c97159a3a846cc88a6a16add6414a36f1ed545"
+    },
+    "sys42/method/scripts/metamodel.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f6fd2868cbdfab5831709909e30165d972c46fc29bdd58f77f32b23c6d10efbc"
+    },
+    "sys42/method/scripts/migrate-layout.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "3c4fc46ef4a417cb22afdec9176c0c549a9216850978d91b9f0885fc09947819"
+    },
+    "sys42/method/scripts/new-page.py": {
+      "mode": 493,
+      "owner": "systems42",
+      "sha256": "1ac19df65f421f8c23e36e5e83e4b16a8b8cbd0ef845c519df2ccf2bda208290"
+    },
+    "sys42/method/scripts/new-project.sh": {
+      "mode": 493,
+      "owner": "systems42",
+      "sha256": "b88e83c7e3b1c6750085ceb2848becfcf47c4b5583b77078a85c2900db60e423"
+    },
+    "sys42/method/scripts/roadmap.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4ec8953fe4ce1a6962bb67b7ef8fb040cad8931a924243621d32f95415279f3a"
+    },
+    "sys42/method/scripts/stereotype_migration.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "fec900f2cc4d3b33d891d7d8af88c48a60f0d6272d1d9c50841287a436acd7cb"
+    },
+    "sys42/method/templates/en/template.building-block.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "287971bafdca4b2a1f91244dab1b6d97ba76dabfb761d3f0f9f6b1805363b2af"
+    },
+    "sys42/method/templates/en/template.constraint.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "b4ea2c19a176c20774ed472c363ba264ae71cac369bcd4e03b6bf3dc79f96109"
+    },
+    "sys42/method/templates/en/template.context.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4ea0ece772e3467f42c84731dc846e58a18a1b86f4b64b1897c6170438203da7"
+    },
+    "sys42/method/templates/en/template.crosscutting-concept.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "825469b6a04472380459d4996f77d23b3620c6237e274182790835e5c4dd5b71"
+    },
+    "sys42/method/templates/en/template.decision-record.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "414961b0423f5ba0c422dae71e4e81c923c255578d384ec3cdda128ca3c155ed"
+    },
+    "sys42/method/templates/en/template.deployment-node.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "adc2795dd1fecaefe5aa780baccb9d39dfb7e878e240b00b0b744483e7fc064b"
+    },
+    "sys42/method/templates/en/template.diagram.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2ca9e8e086b2a3a8d08007a68227e5e6f783385194265c54b94d6c37f494efb7"
+    },
+    "sys42/method/templates/en/template.domain-term.entity.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c2c6c02f11cc4c4975a8cb9c74c823cac9587f65fa2d56618478798fac710a35"
+    },
+    "sys42/method/templates/en/template.domain-term.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "51dab102bba8548e2d1d14ec134456c266700a1ce71b0ff515e88de8677f52d4"
+    },
+    "sys42/method/templates/en/template.domain-term.sum-type.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "52de91005e5252e6688e7c369f2438d2eadf1d43f423a23d82ee8806f54a8249"
+    },
+    "sys42/method/templates/en/template.domain-term.value-object.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "52de91005e5252e6688e7c369f2438d2eadf1d43f423a23d82ee8806f54a8249"
+    },
+    "sys42/method/templates/en/template.external-interface.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "3b373ee0da86067d0ce4bf31241aaa5d28f8359d0239c4925d49ff95725d3cee"
+    },
+    "sys42/method/templates/en/template.functional-requirement.agile.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a5ad23d498eee36ea8b247a9d601714b93018424dbc5791bdd272beb8c63d8c9"
+    },
+    "sys42/method/templates/en/template.functional-requirement.ears.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "aa0c99ef6a74c1d35000b4fd6319e44def7fddc4e0e0f26ecde347315b724c82"
+    },
+    "sys42/method/templates/en/template.functional-requirement.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4bb80bf9f957e0f60917e934fed3362cc1fa6aa895847bcc23d9b991d2c5b6be"
+    },
+    "sys42/method/templates/en/template.functional-requirement.prose.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "4be8ef28688189b2f0099a311dd463a2506d53ba0b5aa02d382ed3d4090c94fb"
+    },
+    "sys42/method/templates/en/template.functional-requirement.use-case.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f6cab16ae6e19bc1d356b642939120bf3e5ea016a056293641d55e372c2c2f78"
+    },
+    "sys42/method/templates/en/template.goal.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "93bf28c78b6e8f5c42ff313ba6dd289af56c2cf3262c12f5de2ece1a3ccc7d2d"
+    },
+    "sys42/method/templates/en/template.goal.objective.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "a72f06cffd7b7e5291297ca1ce2def5c0827feddba8bc444dd6dc8ee81f5931a"
+    },
+    "sys42/method/templates/en/template.goal.vision.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "edbddfa44cd64fbf541f507a181818b12b763df8f1c3b073895fdbc79436b1b4"
+    },
+    "sys42/method/templates/en/template.issue.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "767f2cdb91edf7ced4ca5a611a77843878541d26b49f68d5d8038cc0206a081b"
+    },
+    "sys42/method/templates/en/template.quality-requirement.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "63d3d8c79b9fbcfc0424167158783fa434418c8645752fb6d10cb8dbf520427e"
+    },
+    "sys42/method/templates/en/template.resource.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "acf3208bec970d3caf3fb453437a33841b465dd8d7d12780737e7e00d0ceb4f1"
+    },
+    "sys42/method/templates/en/template.roadmap-entry.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "c5f5591d2e2f31e38ba3ea875428e4bda30a513b62b51bb72a916fae51b66628"
+    },
+    "sys42/method/templates/en/template.runtime-scenario.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "1ad15fb19f1f018b736c89d70f845531e35c3e6682d44794b3b999dc0b8a48da"
+    },
+    "sys42/method/templates/en/template.solution-strategy.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "da2ff251775ab6ff037fb88caf648a6c74c5d635a26668e8bb568b38e3d2c917"
+    },
+    "sys42/method/templates/en/template.source.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "ca66ab044df8a5c26c5f3dc2e74e9a198d30da72b49ffc4ffd5ed19cb35c5112"
+    },
+    "sys42/method/templates/en/template.stakeholder.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "f42b9e4d1c3de1880c496e7c77a91363376d3cc2077e1d7a5046e919e8a354a7"
+    },
+    "sys42/method/writing-style.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "51b2d469b6ec3057ecee1d22f323852eb6bc01e3ddb4cf90a6c11fbd1c48be3c"
+    },
+    "sys42/spec/archive/captured/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/archive/sources/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/inbox/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/index.md": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "fd49d0e22acb2d7385b984593920226be7be41473e62c9b73c2ec39a10ccf8ad"
+    },
+    "sys42/spec/wiki/building-blocks/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/constraints/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/context/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/crosscutting-concepts/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/decisions/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/deployment-nodes/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/diagrams/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/domain-terms/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/external-interfaces/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/functional-requirements/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/goals/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/issues/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/quality-requirements/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/resources/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/roadmap/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/runtime-scenarios/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/solution-strategy/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/spec/wiki/stakeholders/.gitkeep": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "sys42/sys42.yaml": {
+      "mode": 420,
+      "owner": "project",
+      "sha256": "d119999f8c9cc6c83bf8f1c958a963fa097ea00fe109f06dd22cc746a41c5b01"
+    }
+  },
+  "format": 1,
+  "release": "dev-b6051d6a94f63fa0dcba0a820303ede4112435c5"
+}

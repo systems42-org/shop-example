@@ -5,7 +5,7 @@ title: Datenstandort Inland und DSGVO
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
 related: [STK-002, CON-005]
 tags: [constraint]
 category: legal
@@ -13,7 +13,7 @@ category: legal
 
 # Datenstandort Inland und DSGVO
 
-**Constraint.** Bestelldaten und ihre Sicherungen müssen im Inland bleiben. Die DSGVO ist einzuhalten. Zum Entwickeln und Testen werden ausschließlich erfundene Bestellungen verwendet, auch wenn KI zum Einsatz kommt.
+**Constraint.** Bestelldaten und ihre Sicherungen müssen im Inland bleiben — mit „Inland" ist Österreich gemeint, auch bei den Sicherungen. Die DSGVO ist einzuhalten. Zum Entwickeln und Testen werden ausschließlich erfundene Bestellungen verwendet, auch wenn KI zum Einsatz kommt.
 
 **Rationale / origin.** Vorgabe des Inhabers ([[STK-002-inhaber-der-buchhandlung]]) aus dem Interview ([[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]); die DSGVO-Compliance ist ihm ausdrücklich wichtig.
 

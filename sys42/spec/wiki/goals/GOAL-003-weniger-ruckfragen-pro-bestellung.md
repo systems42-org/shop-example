@@ -5,7 +5,7 @@ title: Weniger Rückfragen pro Bestellung
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
 related: [STK-002, STK-003]
 tags: [goal]
 stereotype: objective
@@ -13,7 +13,7 @@ beneficiary: [STK-002]
 short-title:
 parent: [GOAL-001]
 metric: Anzahl Rückfragen des Ladenteams pro Bestellung (wegen Titel, Adresse oder Abholung)
-baseline:
+baseline: nicht gemessen (nie gezählt)
 target:
 horizon:
 ---
@@ -34,4 +34,4 @@ horizon:
 - **Served by:** projected from the FRs that name this goal.
 
 > [!note] Open points
-> Ausgangswert und Zielzahl sind nicht festgelegt; die Messgröße bleibt offen.
+> Die Zielzahl ist nicht festgelegt; die Baseline wurde nie gemessen.

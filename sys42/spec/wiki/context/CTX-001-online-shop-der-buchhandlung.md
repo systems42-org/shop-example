@@ -5,7 +5,7 @@ title: Online-Shop der Buchhandlung
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
 related: [STK-001, STK-002, STK-004]
 tags: [context]
 kind: business
@@ -17,7 +17,7 @@ diagram: generated
 **Diagram.** _Projected_ — generated from the external interfaces (`EIF.flows`) and the
 user roles' `provides:`/`receives:` edges; not hand-maintained here.
 
-**In scope.** Der Online-Shop der Buchhandlung Wiederkehr: Kundinnen und Kunden können Produkte (Bücher) online bestellen, erhalten eine Eingangsbestätigung und können Bestellungen zum Versand an eine Adresse aufgeben.
+**In scope.** Der Online-Shop der Buchhandlung Wiederkehr: Der Shop ist unter dem Namen der **Buchhandlung Wiederkehr** sichtbar und erreichbar. Kundinnen und Kunden können Bücher online bestellen, erhalten eine Eingangsbestätigung und können Bestellungen zum Versand an eine Adresse aufgeben.
 
 **Out of scope.**
 - Der Ladenbetrieb selbst (Verkauf, Kasse, Zurücklage, persönliche Beratung) gehört zum Umfeld, nicht zum System.

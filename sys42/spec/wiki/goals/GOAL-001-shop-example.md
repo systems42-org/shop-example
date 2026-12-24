@@ -5,7 +5,7 @@ title: Shop Example
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
 related: [STK-002]
 tags: [goal]
 stereotype: vision
@@ -17,7 +17,7 @@ short-title:
 
 ## Vision
 
-Für **Kundinnen und Kunden**, die **Produkte online kaufen möchten**, ist **Shop Example** ein **einfacher Online-Shop**, in dem sie **Produkte finden und bestellen können** — auch abends, mit sofortiger Eingangsbestätigung und bedienbar am Handy. Im Ladengeschäft bleibt dadurch Zeit für persönliche Beratung und Stöbern.
+Für **Kundinnen und Kunden**, die **Bücher online kaufen möchten**, ist **Shop Example** ein **einfacher Online-Shop**, in dem sie **Bücher finden und bestellen können** — auch abends, mit sofortiger Eingangsbestätigung und bedienbar am Handy. Der Shop tritt als **Buchhandlung Wiederkehr** auf und macht die Buchhandlung für Kundinnen und Kunden erreichbar, die ihr Buch schon ausgesucht haben, auch am Abend und nach einem Wegzug. Im Ladengeschäft bleibt dadurch genug Zeit für persönliche Beratung und Stöbern (siehe [[GOAL-004-genug-zeit-fur-beratung-im-laden]]).
 
 **Objectives.** see `parent:` backlinks.
 

@@ -14,6 +14,7 @@
 - [GOAL-001 Shop Example](wiki/goals/GOAL-001-shop-example.md)
 - [GOAL-002 Zehn Bestellungen pro Woche](wiki/goals/GOAL-002-zehn-bestellungen-pro-woche.md)
 - [GOAL-003 Weniger Rückfragen pro Bestellung](wiki/goals/GOAL-003-weniger-ruckfragen-pro-bestellung.md)
+- [GOAL-004 Genug Zeit für Beratung im Laden](wiki/goals/GOAL-004-genug-zeit-fur-beratung-im-laden.md)
 
 ## Stakeholders
 
@@ -30,12 +31,15 @@
 
 ## Diagrams
 
+- [DIA-001 Anfrage und Bestellung im Ist-Zustand (Laden)](wiki/diagrams/DIA-001-anfrage-und-bestellung-im-ist-zustand-laden.md)
+
 ## Functional requirements
 
 ## Quality requirements
 
 - [QR-001 Wiederherstellbarkeit bestätigter Bestellungen](wiki/quality-requirements/QR-001-wiederherstellbarkeit-bestatigter-bestellungen.md)
 - [QR-002 Abnahme durch den Betreiber vor Start](wiki/quality-requirements/QR-002-abnahme-durch-den-betreiber-vor-start.md)
+- [QR-003 Bestellung am Handy ohne Hilfe](wiki/quality-requirements/QR-003-bestellung-am-handy-ohne-hilfe.md)
 
 ## Constraints
 
@@ -72,3 +76,4 @@
 ## Sources
 
 - [SRC-001 Interview mit dem Inhaber einer kleinen Buchhandlung](archive/sources/SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung.md)
+- [SRC-002 Feedback des Buchhändlers per E-Mail](archive/sources/SRC-002-feedback-des-buchhandlers-per-e-mail.md)

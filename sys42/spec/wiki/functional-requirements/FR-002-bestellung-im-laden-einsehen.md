@@ -1,0 +1,51 @@
+---
+id: FR-002
+type: functional-requirement
+title: Bestellung im Laden einsehen
+status: draft
+created: 2026-12-24
+updated: 2026-12-24
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: []
+tags: [functional-requirement]
+stereotype: use-case
+level: sea
+parent: []
+building-blocks: []
+priority: Should
+lane: backbone
+order:
+goal: []
+delivery:
+delivery-checked:
+primary-actor: "[[STK-002-inhaber-der-buchhandlung]]"
+supporting-actors: []
+use-case-scope: "[[CTX-001-shop-der-buchhandlung-wiederkehr]]"
+---
+
+# Bestellung im Laden einsehen
+
+## Ziel
+
+Der Buchhändler findet die Angaben für den Versand einer bestätigten Bestellung.
+
+## Voraussetzungen
+
+Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen.
+
+## Hauptablauf
+
+1. Der [[STK-002-inhaber-der-buchhandlung|Buchhändler]] meldet sich am Ladencomputer an.
+2. Der Buchhändler öffnet die Bestellübersicht.
+3. Der Shop zeigt die bestätigte Bestellung mit Bestellnummer, Zeitpunkt, Titeln, Mengen, Einzelpreisen, Versandpauschale, Gesamtbetrag und Lieferanschrift.
+
+## Erweiterungen
+
+- *1a.* Die Anmeldung schlägt fehl: Der Zugang wird verweigert. Siehe [[SRC-003-mvp-briefing-fur-shop-example#Closing round]].
+
+## Erfolgsgarantie
+
+Die Angaben für den Versand sind einsehbar. Änderungen an Bestellungen sind im MVP nicht vorgesehen.
+
+> [!note] Offene Punkte
+> Ob die beiden berechtigten Personen getrennte Zugänge erhalten und wie die Meldung bei Anmeldefehlern aussieht, ist offen: [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].

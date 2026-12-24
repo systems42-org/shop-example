@@ -5,7 +5,7 @@ title: Bestätigte Bestellungen nach Ausfall wiederfinden
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ["[[SRC-002-feedback-des-buchhandlers]]", "[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+sources: ["[[SRC-002-feedback-des-buchhandlers]]", "[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
 related: []
 tags: [quality-requirement]
 dimensions: [reliable]
@@ -21,6 +21,6 @@ testable: false
 - **Stimulus:** Der Shop fällt aus.
 - **Umgebung:** Im laufenden Betrieb.
 - **Reaktion:** Bereits bestätigte Bestellungen können danach wiedergefunden werden.
-- **Maß:** Bestätigte Bestellungen dürfen nicht verloren gehen; die Wiederherstellungszeit ist offen. Eine Testbestellung wird vor dem Start aus einer Sicherung zurückgeholt.
+- **Maß:** Keine bestätigte Bestellung geht verloren; spätestens am nächsten Öffnungstag sind alle wieder in der Bestellübersicht. Eine Testbestellung wird vor dem Start aus einer Sicherung zurückgeholt.
 
 

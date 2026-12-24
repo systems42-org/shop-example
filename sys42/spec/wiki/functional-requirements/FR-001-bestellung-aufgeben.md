@@ -1,0 +1,65 @@
+---
+id: FR-001
+type: functional-requirement
+title: Bestellung aufgeben
+status: draft
+created: 2026-12-24
+updated: 2026-12-24
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: []
+tags: [functional-requirement]
+stereotype: use-case
+level: sea
+parent: []
+building-blocks: []
+priority: Should
+lane: backbone
+order:
+goal: []
+delivery:
+delivery-checked:
+primary-actor: "[[STK-001-kaufer-in]]"
+supporting-actors: ["[[EIF-001-payperback]]"]
+use-case-scope: "[[CTX-001-shop-der-buchhandlung-wiederkehr]]"
+---
+
+# Bestellung aufgeben
+
+## Ziel
+
+Die Kundin bestellt ein bekanntes Buch zur Lieferung.
+
+## Voraussetzungen
+
+Der Buchhändler legt die angebotenen Titel fest. Die technische Ansprechperson spielt sie mit Preisen ein; der Shop bietet hierfür im MVP keine eigene Funktion. Alle angebotenen Titel gelten als lieferbar. Ein Buch umfasst Titel, Autor, ISBN und Preis inklusive Mehrwertsteuer.
+
+## Auslöser
+
+Die [[STK-001-kaufer-in|Kundin]] möchte einen bekannten Titel bestellen.
+
+## Hauptablauf
+
+1. Die Kundin öffnet das Sortiment am Handy. Der Shop zeigt Titel, Autor und Preis.
+2. Die Kundin legt ein Buch in den Warenkorb und prüft Titel und Mengen.
+3. Die Kundin gibt als Gast Empfängername, Straße und Hausnummer, Postleitzahl und Ort ein.
+4. Der Shop zeigt den Gesamtbetrag aus Buchpreisen und 5 EUR Versandpauschale je Bestellung.
+5. Die Kundin startet die Zahlung; der Shop übergibt den Gesamtbetrag an [[EIF-001-payperback|Payperback]].
+6. Payperback meldet Erfolg. Der Shop legt die Bestellung an und zeigt sofort Bestellnummer und Versandzusage ohne Frist.
+
+## Erweiterungen
+
+- *1a.* Der Titel wird im Pilot nicht angeboten: Der Shop weist darauf hin; der Warenkorb bleibt unverändert.
+- *3a.* Der Warenkorb ist leer: Der Shop weist darauf hin und lässt keine Bestellung zu.
+- *3b.* Die Anschrift ist unvollständig: Der Shop nennt fehlende Angaben und lässt die Zahlung erst nach Ergänzung zu. Die tatsächliche Existenz der Adresse prüft er nicht.
+- *6a.* Payperback lehnt ab: Der Shop zeigt die Ablehnung und behält Warenkorb und Anschrift; die Kundin kann erneut zahlen. Nach anschließender erfolgreicher Zahlung liegt genau eine Bestellung vor.
+
+## Erfolgsgarantie
+
+Eine Bestellung entsteht erst nach erfolgreicher Zahlung. Sie enthält Bestellnummer, Zeitpunkt, Titel, Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift. Spätere Preisänderungen ändern sie nicht.
+
+## Besondere Anforderungen
+
+[[QR-003-sortiment-am-handy-schnell-anzeigen]], [[QR-002-bestatigte-bestellungen-nach-ausfall-wiederfinden]]
+
+> [!note] Offene Punkte
+> Suche nach fehlenden Titeln, Änderung des Warenkorbs, Liefergebiet und mehrfach eintreffende Erfolgsmeldungen sind offen: [[ISS-008-offene-fragen-zum-mvp-bestellablauf]].

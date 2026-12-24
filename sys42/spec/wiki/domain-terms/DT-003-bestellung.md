@@ -5,7 +5,7 @@ title: Bestellung
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: []
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
 related: []
 tags: [domain-term]
 aliases: []
@@ -17,7 +17,7 @@ stereotype:
 
 # Bestellung
 
-**Definition.** Eine Bestellung ist die Aufzeichnung einer abgeschickten Kaufanfrage.
+**Definition.** Eine Bestellung ist die Aufzeichnung einer Kaufanfrage, die nach erfolgreicher Zahlung entsteht.
 
 > [!note] Offene Punkte
-> Die Definition ist noch nicht abgestimmt.
+> Die Definition gilt für den MVP.

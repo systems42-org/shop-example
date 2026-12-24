@@ -1,0 +1,24 @@
+---
+id: DT-003
+type: domain-term
+title: Bestellung
+status: draft
+created: 2026-12-24
+updated: 2026-12-24
+sources: []
+related: []
+tags: [domain-term]
+aliases: []
+translations: {}
+bounded-context:
+agreed: false
+stereotype:
+---
+
+# Bestellung
+
+**Definition.** Die Aufzeichnung einer abgeschickten Kaufanfrage.
+
+**In context.** Nach dem Abschluss des Bestellvorgangs in Shop Example.
+
+**Distinguish from.** Der [[DT-002-warenkorb]] ist die Auswahl vor dem Absenden, die Bestellung ist deren abgeschlossene Aufzeichnung.

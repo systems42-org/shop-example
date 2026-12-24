@@ -5,8 +5,8 @@ title: Inhaber der Buchhandlung
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [STK-003, STK-004]
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
+related: [STK-003, STK-004, FR-002]
 tags: [stakeholder]
 aliases: [Georg Navratil, Betreiber]
 translations: {}
@@ -33,4 +33,4 @@ context-role:
 - Begrenzte eigene Zeit für Technik: höchstens eine Stunde pro Woche laufende Pflege, ein Nachmittag Einschulung (siehe [[RES-001-zeitbudget-betreiber]]).
 
 **Interactions.**
-- Noch keine funktionalen Anforderungen erfasst; Use Cases folgen mit dem MVP-Briefing.
+- [[FR-002-bestellung-im-laden-einsehen]] — sieht bestätigte Bestellungen mit allen Versandangaben in der Bestellübersicht ein (nach Anmeldung, nur diese Rolle und [[STK-003-verkaufskraft-im-laden]]).

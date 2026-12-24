@@ -5,10 +5,10 @@ title: Technische Betreuung
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [STK-002]
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
+related: [STK-002, CTX-001]
 tags: [stakeholder]
-aliases: [Ansprechperson, Dienstleister]
+aliases: [Ansprechperson, Dienstleister, Amina Hodžić]
 translations: {}
 role: Feste Ansprechperson für Aufbau und technische Betreuung des Online-Shops
 influence: medium

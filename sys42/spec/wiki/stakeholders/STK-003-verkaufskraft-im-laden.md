@@ -5,8 +5,8 @@ title: Verkaufskraft im Laden
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [STK-002]
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
+related: [STK-002, FR-002]
 tags: [stakeholder]
 aliases: [Emre Aksoy]
 translations: {}
@@ -30,4 +30,4 @@ context-role:
 - Offen.
 
 **Interactions.**
-- Noch keine funktionalen Anforderungen erfasst.
+- [[FR-002-bestellung-im-laden-einsehen]] — darf die Bestellübersicht nach Anmeldung ebenfalls öffnen (neben [[STK-002-inhaber-der-buchhandlung]]).

@@ -5,8 +5,8 @@ title: Käufer:in
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
-related: []
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
+related: [FR-001]
 tags: [stakeholder]
 aliases: []
 translations: {}
@@ -32,4 +32,4 @@ context-role:
 - Möchte am Handy allein ein bekanntes Buch bestellen können — zwei Stammkunden und eine neu zugezogene Person sollen das ohne Hilfe schaffen und erkennen, dass die Bestellung angekommen ist (siehe [[QR-003-bestellung-am-handy-ohne-hilfe]]).
 
 **Interactions.**
-- Noch keine funktionalen Anforderungen erfasst.
+- [[FR-001-bestellung-aufgeben]] — bestellt als Gast am Handy einen bekannten Titel zur Lieferung.

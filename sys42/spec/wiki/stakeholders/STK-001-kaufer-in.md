@@ -5,7 +5,7 @@ title: Käufer:in
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: []
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
 related: []
 tags: [stakeholder]
 aliases: []
@@ -21,13 +21,15 @@ context-role:
 
 # Käufer:in
 
-**Snapshot.** Eine Person, die Produkte ansieht und online bestellen möchte.
+**Snapshot.** Eine Person, die Produkte ansieht und online bestellen möchte. Manche bestellen abends, wenn sie den Titel schon kennen; gerade Jüngere bestellen am Handy.
 
 **Goals.**
 - Produkte finden und bestellen können (siehe [[GOAL-001-shop-example]]).
 
 **Concerns / pains.**
-- Offen.
+- Möchte auch abends bestellen können, wenn der Titel schon feststeht.
+- Möchte sofort wissen, dass die Bestellung eingegangen ist und wie es weitergeht.
+- Möchte am Handy allein ein bekanntes Buch bestellen können.
 
 **Interactions.**
 - Noch keine funktionalen Anforderungen erfasst.

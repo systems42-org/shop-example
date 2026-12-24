@@ -1,0 +1,31 @@
+---
+id: QR-001
+type: quality-requirement
+title: Wiederherstellbarkeit bestätigter Bestellungen
+status: draft
+created: 2026-12-24
+updated: 2026-12-24
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
+related: [DT-003, CON-003]
+tags: [quality-requirement]
+dimensions: [reliable]
+priority: must
+testable: true
+---
+
+# Wiederherstellbarkeit bestätigter Bestellungen
+
+**Q42 dimensions.** Reliable (Zuverlässigkeit), Security (Sicherheit der Daten).
+
+**Scenario (Q42 quality scenario).**
+
+> follows [[Q42]]
+
+- **Source.** Der Betreiber ([[STK-002-inhaber-der-buchhandlung]]) oder ein automatischer Sicherungslauf.
+- **Stimulus.** Der Shop fällt aus oder eine Sicherung muss zurückgespielt werden.
+- **Environment.** Laufender Betrieb nach öffentlichem Start; Sicherungen liegen im Inland ([[CON-003-datenstandort-inland-und-dsgvo]]).
+- **Response.** Bereits bestätigte Bestellungen ([[DT-003-bestellung]]) sind nach dem Ausfall aus der Sicherung wiederherstellbar und wiederfindbar.
+- **Measure.** Vor dem Start wird einmal eine Testbestellung aus einer Sicherung zurückgeholt; nach einem Ausfall sind 100 % der bestätigten Bestellungen wiederherstellbar.
+
+**Applies to.** [[CTX-001-online-shop-der-buchhandlung]]
+**Tensions.** [[CON-003-datenstandort-inland-und-dsgvo]]

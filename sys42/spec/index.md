@@ -2,7 +2,7 @@
 
 ## Domain terms
 
-- [[DT-001-produkt]]
+- [[DT-001-buch]]
 - [[DT-002-warenkorb]]
 - [[DT-003-bestellung]]
 
@@ -11,6 +11,8 @@
 - [[GOAL-002-regelmaige-website-bestellungen]]
 
 - [[GOAL-001-shop-example]]
+
+- [[GOAL-003-weniger-ruckfragen-vor-bestellungen]]
 
 ## Stakeholders
 
@@ -28,6 +30,8 @@
 
 ## Diagrams
 
+- [[DIA-001-heutiger-ablauf-einer-buchanfrage]]
+
 ## Functional requirements
 
 
@@ -44,11 +48,17 @@
 
 - [[CON-001-projektsprache]]
 
+- [[CON-005-ubersicht-uber-dienstleister-mit-kundendaten]]
+- [[CON-006-ubergabe-bei-wechsel-der-betreuung]]
+
 ## Resources
 
 - [[RES-001-budget-fur-einrichtung-und-einschulung]]
 - [[RES-002-budget-fur-hosting-und-software]]
 - [[RES-003-budget-fur-technische-betreuung]]
+
+- [[RES-004-zeit-fur-einschulung]]
+- [[RES-005-zeit-fur-technische-pflege]]
 
 ## Roadmap
 
@@ -69,7 +79,19 @@
 - [[ISS-001-offene-entscheidungen-zum-bestellablauf]]
 - [[ISS-002-sicherungsabstand-und-wiederherstellungszeit]]
 
+- [[ISS-003-messgroe-fur-weniger-ruckfragen]]
+
+- [[ISS-004-umfang-der-dienstleisterubersicht]]
+
+- [[ISS-005-ubergabe-ohne-bisherige-betreuung]]
+
+- [[ISS-006-zeitaufwand-bei-storungen]]
+
+- [[ISS-007-zeitpunkt-des-ausfalls-beim-wiederherstellungstest]]
+
 ## Sources
+
+- [[SRC-002-feedback-des-buchhandlers]]
 
 - [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]
 

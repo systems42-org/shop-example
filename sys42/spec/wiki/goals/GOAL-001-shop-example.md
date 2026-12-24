@@ -5,7 +5,7 @@ title: Shop Example
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: []
+sources: ["[[SRC-002-feedback-des-buchhandlers]]"]
 related: []
 tags: [goal]
 stereotype: vision
@@ -17,4 +17,4 @@ short-title:
 
 ## Vision
 
-Für Kundinnen und Kunden, die Produkte online kaufen möchten, ist Shop Example ein einfacher Online-Shop, in dem sie Produkte finden und bestellen können.
+Shop Example macht die Buchhandlung Wiederkehr für Kundinnen und Kunden erreichbar, die ein bereits ausgesuchtes Buch bestellen möchten, auch abends oder nach einem Wegzug.

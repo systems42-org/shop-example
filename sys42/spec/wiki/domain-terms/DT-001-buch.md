@@ -1,23 +1,23 @@
 ---
 id: DT-001
 type: domain-term
-title: Produkt
+title: Buch
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: []
+sources: ["[[SRC-002-feedback-des-buchhandlers]]"]
 related: []
 tags: [domain-term]
-aliases: []
+aliases: [Produkt]
 translations: {}
 bounded-context:
 agreed: false
 stereotype:
 ---
 
-# Produkt
+# Buch
 
-**Definition.** Ein Produkt ist ein Artikel, den der Shop zum Verkauf anbietet.
+**Definition.** Ein Buch ist ein Artikel, den die Buchhandlung im Shop zum Verkauf anbietet.
 
 > [!note] Offene Punkte
 > Die Definition ist noch nicht abgestimmt.

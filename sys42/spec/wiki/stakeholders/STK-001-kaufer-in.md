@@ -5,7 +5,7 @@ title: Käufer:in
 status: draft
 created: 2026-12-24
 updated: 2026-12-24
-sources: []
+sources: ["[[SRC-002-feedback-des-buchhandlers]]"]
 related: []
 tags: [stakeholder]
 aliases: []
@@ -21,7 +21,7 @@ context-role:
 
 # Käufer:in
 
-Eine Person, die Produkte ansieht und online bestellen möchte.
+Eine Person, die Bücher ansieht und online bestellen möchte.
 
 > [!note] Offene Punkte
 > Weitere Ziele und Anliegen sind offen.

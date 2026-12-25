@@ -5,8 +5,8 @@ title: Enquiry
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[DT-003-order]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
+related: ["[[DT-003-order]]", "[[DIA-001-how-a-book-enquiry-is-handled-today]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

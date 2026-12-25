@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-001-ordering-a-known-book-without-help]]"]
+related: ["[[ISS-012-when-does-the-phone-trial-take-place]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-001-ordering-a-known-book-without-help]]"]
 tags: [constraint]
 category: organizational
 ---

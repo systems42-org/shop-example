@@ -5,7 +5,7 @@ title: Time of the shop owner for training
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[STK-002-shop-owner]]"]
 tags: [resource]
 kind: time

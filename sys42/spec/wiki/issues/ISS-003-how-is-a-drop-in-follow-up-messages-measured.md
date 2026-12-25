@@ -5,7 +5,7 @@ title: How is a drop in follow-up messages measured?
 status: open
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[GOAL-003-fewer-follow-up-messages-per-order]]"]
 tags: [issue]
 severity: minor
@@ -22,7 +22,7 @@ resolved: null
 
 **Affects.** [[GOAL-003-fewer-follow-up-messages-per-order]]
 
-**Context / evidence.** The owner would like to "write back and forth less often about title, address or collection before an ordinary order" and names no number. Source: [[SRC-001-interview-with-the-owner-of-a-small-bookshop]].
+**Context / evidence.** The owner would like to "write back and forth less often about title, address or collection before an ordinary order" and names no number. The messages have never been counted, so there is no baseline. Sources: [[SRC-001-interview-with-the-owner-of-a-small-bookshop]], [[SRC-002-have-you-understood-me-correctly]].
 
 **Options.**
 1. Share of ordinary orders without a follow-up question, for example 9 out of 10 three months after launch. The number is a suggestion and has no source.

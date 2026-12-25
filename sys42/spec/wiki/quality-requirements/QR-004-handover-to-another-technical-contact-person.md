@@ -5,7 +5,7 @@ title: Handover to another technical contact person
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[STK-002-shop-owner]]", "[[STK-004-technical-contact-person]]", "[[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]"]
 tags: [quality-requirement]
 dimensions: [maintainable, flexible]

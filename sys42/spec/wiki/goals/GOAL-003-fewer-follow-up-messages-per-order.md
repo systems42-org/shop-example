@@ -5,13 +5,13 @@ title: Fewer follow-up messages per order
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[DT-003-order]]", "[[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
+related: ["[[DT-003-order]]", "[[GOAL-002-regular-orders-through-the-website]]", "[[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]"]
 tags: [goal]
 stereotype: objective
 beneficiary: ["[[STK-002-shop-owner]]"]
 short-title:
-parent: ["[[GOAL-001-a-simple-online-shop-for-finding-and-ordering-products]]"]
+parent: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]"]
 metric:
 baseline:
 target:
@@ -25,8 +25,8 @@ horizon:
 > follows [[PAM]]
 
 - **Purpose.** An ordinary order arrives complete, with title, address or collection settled.
-- **Advantage.** The [[STK-002-shop-owner]] writes back and forth less often, which leaves more time for personal advice in the shop.
-- **Metric.** Not set yet, see [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]].
+- **Advantage.** The [[STK-002-shop-owner]] writes back and forth less often, which leaves more time for personal advice in the shop. This matters to the shop owner as much as [[GOAL-002-regular-orders-through-the-website]].
+- **Metric.** Not set yet, and the follow-up messages have never been counted, see [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]].
 
 **Parent.** see `parent:`.
 

@@ -5,8 +5,8 @@ title: Basket
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
-related: ["[[DT-001-product]]", "[[DT-003-order]]"]
+sources: ["[[SRC-002-have-you-understood-me-correctly]]"]
+related: ["[[DT-001-book]]", "[[DT-003-order]]"]
 tags: [domain-term]
 aliases: []
 translations: {}
@@ -17,6 +17,6 @@ stereotype:
 
 # Basket
 
-**Definition.** The products and quantities that someone selects before ordering.
+**Definition.** The books and quantities that someone selects before ordering.
 
 **Distinguish from.** [[DT-003-order]]: a basket is a selection made before ordering, an order has been submitted.

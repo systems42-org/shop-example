@@ -11,7 +11,7 @@ tags: [goal]
 stereotype: objective
 beneficiary: ["[[STK-002-shop-owner]]"]
 short-title:
-parent: ["[[GOAL-001-a-simple-online-shop-for-finding-and-ordering-products]]"]
+parent: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]"]
 metric: Average number of orders per week received directly through the website, over the last four complete weeks before the cut-off date
 baseline: 0 (the website brings in enquiries only)
 target: 10 per week

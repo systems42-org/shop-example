@@ -5,7 +5,7 @@ title: Confirmed orders survive an outage
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[STK-002-shop-owner]]", "[[DT-003-order]]", "[[CON-006-launch-only-after-a-test-by-the-shop-owner]]", "[[CON-002-order-data-and-backups-stay-in-austria]]", "[[ISS-001-what-does-the-shop-promise-straight-after-ordering]]", "[[ISS-005-how-long-may-recovery-after-an-outage-take]]"]
 tags: [quality-requirement]
 dimensions: [reliable, operable]

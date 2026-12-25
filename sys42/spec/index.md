@@ -2,14 +2,14 @@
 
 ## Domain terms
 
-- [[DT-001-product]]: an article that the shop offers for sale
-- [[DT-002-basket]]: products and quantities selected before ordering
+- [[DT-001-book]]: a title that the bookshop offers for sale
+- [[DT-002-basket]]: books and quantities selected before ordering
 - [[DT-003-order]]: the record of a submitted purchase request
 - [[DT-004-enquiry]]: a question to the bookshop about a book, before any order
 
 ## Goals
 
-- [[GOAL-001-a-simple-online-shop-for-finding-and-ordering-products]]: the vision
+- [[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]: the vision
 - [[GOAL-002-regular-orders-through-the-website]]: an average of 10 orders a week, three months after launch
 - [[GOAL-003-fewer-follow-up-messages-per-order]]: ordinary orders arrive complete
 
@@ -26,6 +26,8 @@
 
 ## Diagrams
 
+- [[DIA-001-how-a-book-enquiry-is-handled-today]]: from the enquiry to telling the customer, before the online shop
+
 ## Functional requirements
 
 ## Quality requirements
@@ -39,7 +41,7 @@
 
 - [[CON-001-project-language-is-british-english]]: all pages use British spelling
 - [[CON-002-order-data-and-backups-stay-in-austria]]: no storage of order data outside Austria
-- [[CON-003-customer-data-is-handled-under-the-gdpr]]: the shop owner knows which providers get customer data and what for
+- [[CON-003-customer-data-is-handled-under-the-gdpr]]: the shop owner has an overview of which providers get customer data and what for
 - [[CON-004-development-and-testing-use-made-up-orders]]: no real order data in development or testing
 - [[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]: no accounts in the name of a maintainer
 - [[CON-006-launch-only-after-a-test-by-the-shop-owner]]: includes a test order and a restore from a backup
@@ -79,7 +81,10 @@
 - [[ISS-008-does-the-online-shop-replace-the-current-website]]: who looks after opening hours and contact form
 - [[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]: only stock or also titles to order in
 - [[ISS-010-may-service-providers-process-customer-data-outside-austria]]: providers other than those storing order data
+- [[ISS-011-who-keeps-the-overview-of-service-providers]]: and when it must be ready
+- [[ISS-012-when-does-the-phone-trial-take-place]]: before or after the launch
 
 ## Sources
 
 - [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]: interview with Georg Navratil, owner of Buchhandlung Wiederkehr
+- [[SRC-002-have-you-understood-me-correctly]]: feedback by email from Georg Navratil on the first draft

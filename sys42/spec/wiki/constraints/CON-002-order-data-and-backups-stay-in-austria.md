@@ -5,7 +5,7 @@ title: Order data and backups stay in Austria
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[CON-003-customer-data-is-handled-under-the-gdpr]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[ISS-010-may-service-providers-process-customer-data-outside-austria]]"]
 tags: [constraint]
 category: organizational

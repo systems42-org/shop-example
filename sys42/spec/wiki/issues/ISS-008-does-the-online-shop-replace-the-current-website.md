@@ -6,7 +6,7 @@ status: open
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[GOAL-001-a-simple-online-shop-for-finding-and-ordering-products]]", "[[STK-004-technical-contact-person]]", "[[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]"]
+related: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[STK-004-technical-contact-person]]", "[[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]"]
 tags: [issue]
 severity: major
 kind: question
@@ -20,7 +20,7 @@ resolved: null
 
 **What's unresolved.** Whether opening hours, contact form and other content move to the online shop, and who looks after them.
 
-**Affects.** [[GOAL-001-a-simple-online-shop-for-finding-and-ordering-products]], [[STK-004-technical-contact-person]], [[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]
+**Affects.** [[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]], [[STK-004-technical-contact-person]], [[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]
 
 **Context / evidence.** An acquaintance of the owner looks after the current website, which has opening hours and a contact form. The owner wants one fixed contact person. Source: [[SRC-001-interview-with-the-owner-of-a-small-bookshop]].
 

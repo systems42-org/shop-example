@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[STK-002-shop-owner]]", "[[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]", "[[QR-004-handover-to-another-technical-contact-person]]", "[[RES-003-monthly-budget-for-technical-support]]", "[[ISS-008-does-the-online-shop-replace-the-current-website]]"]
+related: ["[[ISS-011-who-keeps-the-overview-of-service-providers]]", "[[STK-002-shop-owner]]", "[[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]", "[[QR-004-handover-to-another-technical-contact-person]]", "[[RES-003-monthly-budget-for-technical-support]]", "[[ISS-008-does-the-online-shop-replace-the-current-website]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}

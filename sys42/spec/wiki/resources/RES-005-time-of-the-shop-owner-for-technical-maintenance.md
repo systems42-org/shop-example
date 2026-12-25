@@ -5,7 +5,7 @@ title: Time of the shop owner for technical maintenance
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[STK-002-shop-owner]]", "[[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]"]
 tags: [resource]
 kind: time

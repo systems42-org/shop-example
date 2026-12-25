@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
@@ -35,4 +35,5 @@ superseded-by:
 ## Offene Punkte
 
 - Wie viele Sekunden darf die Verzögerung höchstens betragen? [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
+- Wer gleicht die Zahlungen ab und zahlt zurück, und bis wann? [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]
 - Vor welchem Start wird geübt? [[ISS-013-welcher-start-ist-gemeint]]

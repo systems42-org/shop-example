@@ -156,6 +156,7 @@
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: Obergrenze im Warenkorb
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: Obergrenze in Sekunden für QR-002
+- [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: Zuständigkeit und Frist für Abgleich und Rückzahlung
 
 ## Sources
 

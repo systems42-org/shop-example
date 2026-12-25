@@ -6,7 +6,7 @@ status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[CC-005-sicherung-und-wiederherstellung]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RDM-003-go-live]]", "[[DT-009-eingangsbestatigung]]", "[[DT-010-bestellannahme]]", "[[ISS-033-wie-lauft-die-bestellannahme-ab]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]"]
+related: ["[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[CC-005-sicherung-und-wiederherstellung]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RDM-003-go-live]]", "[[DT-009-eingangsbestatigung]]", "[[DT-010-bestellannahme]]", "[[ISS-033-wie-lauft-die-bestellannahme-ab]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[DT-008-bezahlvorgang]]"]
 tags: [issue]
 severity: major
 kind: contradiction
@@ -33,4 +33,4 @@ resolved: 2026-12-25
 - **[[DT-009-eingangsbestatigung]]:** Der Shop zeigt sofort nur den Eingang. Das ersetzt die Versandzusage aus [[SRC-003-mvp-briefing-fur-shop-example]].
 - **[[DT-010-bestellannahme]]:** Erst sie sagt die Lieferung verbindlich zu. Im MVP gibt es sie nicht. Der Ablauf ist offen: [[ISS-033-wie-lauft-die-bestellannahme-ab]]
 
-Fehlen darf nur eine Bestellung, die in den wenigen Sekunden der Übertragung vor dem Ausfall eingegangen ist. Eine angenommene Bestellung geht nie verloren. Eine fehlende Bestellung fällt beim Abgleich mit den Zahlungen bei [[EIF-001-payperback]] auf, und die Zahlung wird zurückgezahlt. Die Sicherung bleibt sonst wie in [[SRC-004-technisches-konzept-fur-shop-example]], eine zusätzliche E-Mail gibt es nicht. Die höchste Dauer der Lücke ist offen: [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
+Fehlen darf nur eine Bestellung, die in den wenigen Sekunden der Übertragung vor dem Ausfall eingegangen ist. Eine angenommene Bestellung geht nie verloren. Eine fehlende Bestellung fällt beim Abgleich mit den Zahlungen bei [[EIF-001-payperback]] auf, und die Zahlung wird zurückgezahlt. Das gilt auch, wenn der [[DT-008-bezahlvorgang]] mit Warenkorb und Anschrift in der Sicherung erhalten ist. Wer abgleicht und bis wann, ist offen: [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]] Die Sicherung bleibt sonst wie in [[SRC-004-technisches-konzept-fur-shop-example]], eine zusätzliche E-Mail gibt es dafür nicht. Die Bestellbestätigung per E-Mail ab [[RDM-003-go-live]] bleibt geplant. Die höchste Dauer der Lücke ist offen: [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]

@@ -2,9 +2,17 @@
 
 ## Domain terms
 
+- [[DT-001-product]]
+- [[DT-002-basket]]
+- [[DT-003-order]]
+
 ## Goals
 
+- [[GOAL-001-shop-example-vision]]
+
 ## Stakeholders
+
+- [[STK-001-buyer]]
 
 ## Context
 
@@ -17,6 +25,8 @@
 ## Quality requirements
 
 ## Constraints
+
+- [[CON-001-project-language]]
 
 ## Resources
 

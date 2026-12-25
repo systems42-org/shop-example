@@ -1,0 +1,31 @@
+---
+id: DN-006
+type: deployment-node
+title: Payperback-Testdienst
+status: draft
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[EIF-001-payperback]]", "[[BB-003-zahlungsanbindung]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]"]
+tags: [deployment-node]
+stereotype: container
+parent: "[[DN-004-testumgebung]]"
+hosts: []
+connects: []
+technology:
+decisions: []
+state: planned
+superseded-by:
+---
+
+# Payperback-Testdienst
+
+> follows [[arc42]] (section 7)
+
+## Zweck
+
+Kleiner, selbst betriebener Dienst, der in Entwicklung und Pilot die Rolle von [[EIF-001-payperback]] übernimmt. Er ist kein Teil des Shops. Auf seiner Bezahlseite wählt man „erfolgreich“ oder „abgelehnt“ und gibt keine Zahlungsdaten ein.
+
+## Offene Punkte
+
+In welcher Umgebung läuft der Pilot? [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]

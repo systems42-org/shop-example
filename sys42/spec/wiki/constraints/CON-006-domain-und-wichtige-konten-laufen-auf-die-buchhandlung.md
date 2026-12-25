@@ -5,8 +5,8 @@ title: Domain und wichtige Konten laufen auf die Buchhandlung
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[QR-003-betreuung-an-eine-andere-person-ubergeben]]", "[[STK-004-technische-ansprechperson]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[QR-003-betreuung-an-eine-andere-person-ubergeben]]", "[[STK-004-technische-ansprechperson]]", "[[DN-001-server]]", "[[DN-007-sicherungsspeicher]]", "[[DN-008-uberwachung]]"]
 tags: [constraint]
 category: organizational
 ---

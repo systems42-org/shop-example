@@ -5,13 +5,13 @@ title: Eingegangene Bestellung einsehen
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-003-bestellung]]", "[[DT-007-bestellubersicht]]", "[[STK-003-verkaufsmitarbeiter-in]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-001-ausgesuchtes-buch-online-kaufen]]"]
-building-blocks: []
+building-blocks: ["[[BB-002-warenkorb-und-bestellung]]", "[[BB-004-bestellubersicht]]", "[[BB-005-anmeldung]]"]
 priority: Must
 lane: backbone
 order:
@@ -60,6 +60,7 @@ Die Buchhandlung kann ein Buch nur ohne Rückfrage verschicken, wenn die Bestell
 ## Extensions
 
 - *1a.* Die Anmeldung ist falsch → Der Shop verweigert den Zugang ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 5]]). Der Ablauf endet ohne Einsicht in Bestellungen.
+- *1b.* Die Anmeldung war mehrmals falsch → Der Shop sperrt die Anmeldung vorübergehend. Der Ablauf endet ohne Einsicht in Bestellungen.
 
 ## Mindestgarantie
 
@@ -80,3 +81,4 @@ Die Bestellung bleibt unverändert. Ohne Anmeldung zeigt der Shop keine Kundenda
 
 > [!note] Offene Punkte
 > Welche Meldungen zeigt der Shop bei falscher Anmeldung (Schritt 1) und ohne Bestellungen (Schritt 3)? [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]
+> Nach wie vielen Fehlversuchen und wie lange sperrt die Anmeldung (Schritt 1b)? [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]

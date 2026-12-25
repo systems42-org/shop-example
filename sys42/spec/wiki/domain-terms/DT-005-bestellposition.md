@@ -5,8 +5,8 @@ title: Bestellposition
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-008-bezahlvorgang]]"]
 tags: [domain-term]
 aliases: []
 translations: {}
@@ -30,4 +30,4 @@ relationships:
 **Attribute.** Der Einzelpreis enthält die Mehrwertsteuer.
 
 **Regeln.**
-- Der Einzelpreis ist der Preis zum Zeitpunkt der Bestellung. Spätere Preisänderungen ändern ihn nicht.
+- Der Einzelpreis ist der Preis beim Start der Zahlung ([[SRC-004-technisches-konzept-fur-shop-example#Closing round|Antwort 1]]). Spätere Preisänderungen ändern ihn nicht.

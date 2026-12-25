@@ -5,13 +5,13 @@ title: Buch zur Lieferung bestellen
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-001-ausgesuchtes-buch-online-kaufen]]"]
-building-blocks: []
+building-blocks: ["[[BB-001-titelliste]]", "[[BB-002-warenkorb-und-bestellung]]", "[[BB-003-zahlungsanbindung]]"]
 priority: Must
 lane: backbone
 order:
@@ -72,7 +72,7 @@ Ohne erfolgreiche Zahlung entsteht keine Bestellung. Nach einer abgelehnten Zahl
 
 ## Erfolgsgarantie
 
-Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden. Sie ist bestätigt und erscheint in der [[DT-007-bestellubersicht]].
+Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder die Seite neu geladen wird. Sie ist bestätigt und erscheint in der [[DT-007-bestellubersicht]].
 
 ## Besondere Anforderungen
 
@@ -88,3 +88,4 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden. Sie 
 > Was geschieht bei einem Abbruch der Zahlung (Schritt 8)? [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]
 > Lässt sich der Warenkorb ändern (Schritt 3)? [[ISS-010-lasst-sich-der-warenkorb-andern]]
 > In welches Gebiet wird geliefert? [[ISS-007-wohin-versendet-der-shop]]
+> Was geschieht bei Änderungen nach einer abgelehnten Zahlung (Schritt 8a)? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]

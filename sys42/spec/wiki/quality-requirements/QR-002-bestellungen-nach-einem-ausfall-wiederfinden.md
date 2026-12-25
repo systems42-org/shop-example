@@ -5,8 +5,8 @@ title: Bestellungen nach einem Ausfall wiederfinden
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[STK-002-inhaber-in]]", "[[FR-003-eingegangene-bestellung-einsehen]]", "[[DT-007-bestellubersicht]]", "[[RDM-001-mvp]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]", "[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[STK-002-inhaber-in]]", "[[FR-003-eingegangene-bestellung-einsehen]]", "[[DT-007-bestellubersicht]]", "[[RDM-001-mvp]]", "[[CC-005-sicherung-und-wiederherstellung]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]"]
 tags: [quality-requirement]
 dimensions: [reliable, operable]
 priority: must
@@ -32,3 +32,4 @@ testable: true
 
 > [!note] Offene Punkte
 > Welcher Start ist gemeint? [[ISS-013-welcher-start-ist-gemeint]]
+> Darf die letzte Bestellung vor einem Ausfall fehlen? [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]

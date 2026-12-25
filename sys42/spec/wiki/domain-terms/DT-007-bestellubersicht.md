@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[DT-003-bestellung]]", "[[FR-003-eingegangene-bestellung-einsehen]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]"]
+related: ["[[DT-003-bestellung]]", "[[FR-003-eingegangene-bestellung-einsehen]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]", "[[BB-004-bestellubersicht]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

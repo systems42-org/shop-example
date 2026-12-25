@@ -1,0 +1,42 @@
+---
+id: RS-001
+type: runtime-scenario
+title: Warenkorb bezahlen
+status: draft
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]"]
+tags: [runtime-scenario]
+steps:
+  - {from: "[[STK-001-kaufer-in]]", to: "[[BB-002-warenkorb-und-bestellung]]", message: "Zahlung starten", note: "Der Baustein berechnet den Gesamtbetrag auf dem Server und speichert den Bezahlvorgang"}
+  - {from: "[[BB-002-warenkorb-und-bestellung]]", to: "[[BB-003-zahlungsanbindung]]", message: "Zahlung über den Gesamtbetrag anfordern"}
+  - {from: "[[BB-003-zahlungsanbindung]]", to: "[[EIF-001-payperback]]", message: "Zahlung anlegen"}
+  - {from: "[[EIF-001-payperback]]", to: "[[BB-003-zahlungsanbindung]]", message: "Adresse der Bezahlseite"}
+  - {from: "[[BB-003-zahlungsanbindung]]", to: "[[STK-001-kaufer-in]]", message: "Zur Bezahlseite weiterleiten"}
+  - {from: "[[STK-001-kaufer-in]]", to: "[[EIF-001-payperback]]", message: "Zahlung bestätigen", note: "Im Testbetrieb erfolgreich oder abgelehnt wählen, ohne Zahlungsdaten"}
+  - {from: "[[EIF-001-payperback]]", to: "[[STK-001-kaufer-in]]", message: "Zum Shop zurückleiten"}
+  - {from: "[[STK-001-kaufer-in]]", to: "[[BB-002-warenkorb-und-bestellung]]", message: "Zum Shop zurückkehren"}
+  - {from: "[[BB-002-warenkorb-und-bestellung]]", to: "[[BB-003-zahlungsanbindung]]", message: "Ergebnis der Zahlung anfordern"}
+  - {from: "[[BB-003-zahlungsanbindung]]", to: "[[EIF-001-payperback]]", message: "Ergebnis direkt abfragen"}
+  - {from: "[[EIF-001-payperback]]", to: "[[BB-003-zahlungsanbindung]]", message: "Zahlung erfolgreich"}
+  - {from: "[[BB-002-warenkorb-und-bestellung]]", to: "[[STK-001-kaufer-in]]", message: "Bestätigung zeigen", note: "Vorher speichert der Baustein die Bestellung"}
+realizes: ["[[FR-002-buch-zur-lieferung-bestellen]]"]
+decisions: ["[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]"]
+state: planned
+superseded-by:
+---
+
+# Warenkorb bezahlen
+
+> follows [[arc42]] (section 6)
+
+## Hinweise
+
+**Ablehnung.** Lehnt [[EIF-001-payperback]] die Zahlung ab, bleibt der [[DT-008-bezahlvorgang]] offen. [[STK-001-kaufer-in]] kann eine neue Zahlung starten, und der Ablauf beginnt wieder mit der Anforderung der Zahlung.
+
+**Neu geladene Seite.** Lädt [[STK-001-kaufer-in]] die Seite neu, bleibt es bei einer Bestellung.
+
+**Testbetrieb.** In Entwicklung und Pilot antwortet [[DN-006-payperback-testdienst]] anstelle von Payperback.
+
+**Offene Punkte.** Der Abbruch auf der Bezahlseite ist nicht geregelt ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]).

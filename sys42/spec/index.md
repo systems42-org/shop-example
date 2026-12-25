@@ -9,6 +9,7 @@
 - [[DT-005-bestellposition]]: Titel in einer Bestellung mit Menge und Einzelpreis
 - [[DT-006-sortiment]]: alle Bücher, die der Shop anbietet
 - [[DT-007-bestellubersicht]]: Ansicht der Buchhandlung auf bestätigte Bestellungen
+- [[DT-008-bezahlvorgang]]: Versuch, einen Warenkorb zu bezahlen, führt zu höchstens einer Bestellung
 
 ## Goals
 
@@ -76,15 +77,46 @@
 
 ## Building blocks
 
+- [[BB-001-titelliste]]: angebotene Bücher, als CSV-Datei eingespielt
+- [[BB-002-warenkorb-und-bestellung]]: Warenkorb, Bezahlvorgang und Bestellung
+- [[BB-003-zahlungsanbindung]]: einzige Verbindung zu Payperback
+- [[BB-004-bestellubersicht]]: Bestellungen für das Ladenteam
+- [[BB-005-anmeldung]]: prüft den Zugang zur Bestellübersicht
+- [[BB-006-grohandler-katalog]]: ersetzt später die Titelliste
+
 ## Solution strategy
+
+- [[SOL-001-shop-example]]: wenige Teile, leicht zu übergeben
 
 ## Runtime scenarios
 
+- [[RS-001-warenkorb-bezahlen]]: vom Start der Zahlung bis zur Bestätigung
+
 ## Deployment nodes
+
+- [[DN-001-server]]: virtueller Server in Wien
+- [[DN-002-webserver]]: verschlüsselte Verbindung
+- [[DN-003-shop-anwendung]]: Shop mit allen Bausteinen und SQLite-Datei
+- [[DN-004-testumgebung]]: getrennt vom Shop, mit eigener Datenbank
+- [[DN-005-testanwendung]]: dieselben Bausteine in der Testumgebung
+- [[DN-006-payperback-testdienst]]: ersetzt Payperback in Entwicklung und Pilot
+- [[DN-007-sicherungsspeicher]]: Objektspeicher, Standort offen
+- [[DN-008-uberwachung]]: Nachricht bei einem Ausfall
 
 ## Crosscutting concepts
 
+- [[CC-001-geldbetrage]]: in ganzen Cent
+- [[CC-002-protokolle]]: ohne Namen, Anschriften und Passwörter
+- [[CC-003-fehlermeldungen]]: verständlich und mit nächstem Schritt
+- [[CC-004-automatische-prufungen]]: ein Test je Ablauf vor jeder Version
+- [[CC-005-sicherung-und-wiederherstellung]]: Litestream, tägliche Kopien und Übungen
+
 ## Decisions
+
+- [[DR-001-den-shop-selbst-bauen]]: statt einer fertigen Shop-Plattform
+- [[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]: statt getrennter Dienste
+- [[DR-003-html-seiten-auf-dem-server-erzeugen]]: statt einer reinen Browser-Anwendung
+- [[DR-004-sqlite-als-datenbank]]: statt PostgreSQL, mit Bedingungen für einen Wechsel
 
 ## Issues
 
@@ -101,9 +133,16 @@
 - [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: falsche Anmeldung und leere Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: Gerät und Bedingungen für QR-004
 - [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
+- [[ISS-014-wo-liegen-die-sicherungen]]: Österreich oder Finnland, Widerspruch zu CON-002
+- [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: Verzögerung der Sicherung, Widerspruch zu QR-002
+- [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: Testumgebung oder spätere Umgebung
+- [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: neuer oder angepasster Bezahlvorgang
+- [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: Löschfrist für Name und Anschrift
+- [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: Zahl der Fehlversuche und Dauer für QR-006
 
 ## Sources
 
 - [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]: Ziele, Rahmen und Sorgen des Inhabers
 - [[SRC-002-haben-sie-mich-richtig-verstanden]]: Rückmeldung des Inhabers zum ersten Entwurf
 - [[SRC-003-mvp-briefing-fur-shop-example]]: Umfang, Qualität, Abnahme und Releases des MVP
+- [[SRC-004-technisches-konzept-fur-shop-example]]: Architektur, Betrieb und Sicherung des Shops

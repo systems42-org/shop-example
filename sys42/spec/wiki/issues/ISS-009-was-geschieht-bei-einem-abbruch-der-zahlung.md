@@ -5,8 +5,8 @@ title: Was geschieht bei einem Abbruch der Zahlung?
 status: open
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[EIF-001-payperback]]", "[[RDM-003-go-live]]"]
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[EIF-001-payperback]]", "[[RDM-003-go-live]]", "[[RS-001-warenkorb-bezahlen]]"]
 tags: [issue]
 severity: major
 kind: gap
@@ -22,7 +22,7 @@ resolved: null
 
 **Betrifft.** [[FR-002-buch-zur-lieferung-bestellen]], [[EIF-001-payperback]], [[RDM-003-go-live]]
 
-**Kontext / Belege.** [[SRC-003-mvp-briefing-fur-shop-example]] regelt Erfolg und Ablehnung. Ausbleibende Rückmeldungen behandelt der Shop erst ab [[RDM-003-go-live]]. Einen Abbruch nennt die Quelle nicht.
+**Kontext / Belege.** [[SRC-003-mvp-briefing-fur-shop-example]] regelt Erfolg und Ablehnung. Ausbleibende Rückmeldungen behandelt der Shop erst ab [[RDM-003-go-live]]. Einen Abbruch nennt die Quelle nicht. Auch [[SRC-004-technisches-konzept-fur-shop-example]] kennt nur „erfolgreich“ und „abgelehnt“.
 
 **Optionen.**
 1. Ein von Payperback gemeldeter Abbruch wirkt wie eine Ablehnung: Warenkorb und Lieferanschrift bleiben, es entsteht keine Bestellung.

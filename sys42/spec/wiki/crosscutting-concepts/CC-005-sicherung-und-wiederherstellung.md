@@ -1,0 +1,37 @@
+---
+id: CC-005
+type: crosscutting-concept
+title: Sicherung und Wiederherstellung
+status: draft
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-014-wo-liegen-die-sicherungen]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[STK-004-technische-ansprechperson]]"]
+tags: [crosscutting-concept]
+category: operations
+applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
+drivers: ["[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]"]
+decisions: ["[[DR-004-sqlite-als-datenbank]]"]
+state: planned
+superseded-by:
+---
+
+# Sicherung und Wiederherstellung
+
+> follows [[arc42]] (section 8)
+
+## Konzept
+
+**Sicherung.**
+- Litestream überträgt Änderungen an der Datenbank laufend in [[DN-007-sicherungsspeicher]], mit wenigen Sekunden Verzögerung.
+- Zusätzlich bleibt 30 Tage lang eine tägliche Kopie erhalten.
+
+**Wiederherstellung.** Fällt der Server aus, wird ein neuer eingerichtet und der letzte Stand zurückgespielt.
+
+**Übung.** Die Wiederherstellung wird vor dem Start mit einer Testbestellung geübt, danach einmal im Quartal.
+
+## Offene Punkte
+
+- Wo liegen die Sicherungen? [[ISS-014-wo-liegen-die-sicherungen]]
+- Fällt der Server während der Verzögerung aus, kann die letzte Bestellung fehlen. Ist das zulässig? [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]
+- Vor welchem Start wird geübt? [[ISS-013-welcher-start-ist-gemeint]]

@@ -149,6 +149,7 @@
 - [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]: permanent or for now, and where customers see it
 - [[ISS-029-how-does-order-acceptance-work]]: to be settled before the go-live, legally too
 - [[ISS-030-how-many-seconds-may-the-backup-lag-behind]]: the maximum gap after an outage
+- [[ISS-031-who-checks-orders-against-payments-after-an-outage]]: and who makes the refund, and whether Payperback can do it
 
 ## Sources
 

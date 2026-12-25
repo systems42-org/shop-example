@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[ISS-017-where-are-the-backups-stored]]", "[[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]", "[[EIF-001-payperback]]", "[[ISS-030-how-many-seconds-may-the-backup-lag-behind]]"]
+related: ["[[ISS-017-where-are-the-backups-stored]]", "[[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]", "[[EIF-001-payperback]]", "[[ISS-030-how-many-seconds-may-the-backup-lag-behind]]", "[[ISS-031-who-checks-orders-against-payments-after-an-outage]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-001-virtual-server]]", "[[DN-002-online-shop-application]]", "[[DN-004-backup-storage]]"]
@@ -26,7 +26,7 @@ superseded-by:
 - Litestream continuously transfers changes in the database to the [[DN-004-backup-storage]].
 - A daily copy is kept for 30 days.
 
-**Recovery.** If the server goes down, a new one is set up and the latest state is restored. The orders are then checked against the payments at [[EIF-001-payperback]]. If an order is missing, its payment is refunded.
+**Recovery.** If the server goes down, a new one is set up and the latest state is restored. The orders are then checked against the payments at [[EIF-001-payperback]]. If an order is missing, its payment is refunded. Who does this is open, see [[ISS-031-who-checks-orders-against-payments-after-an-outage]].
 
 **Practice.** Recovery is practised with a test order before the launch ([[CON-006-launch-only-after-a-test-by-the-bookshop-owner]]) and once a quarter after that.
 

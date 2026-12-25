@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[CTX-001-shop-example-context]]", "[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[STK-001-customer]]", "[[RDM-001-mvp]]", "[[RDM-003-go-live]]", "[[CON-003-customer-data-is-handled-under-the-gdpr]]", "[[ISS-010-may-service-providers-process-customer-data-outside-austria]]", "[[BB-003-payment-integration]]", "[[RS-001-pay-for-an-order]]", "[[ISS-019-what-does-the-pilot-use-for-test-payments]]"]
+related: ["[[CTX-001-shop-example-context]]", "[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[STK-001-customer]]", "[[RDM-001-mvp]]", "[[RDM-003-go-live]]", "[[CON-003-customer-data-is-handled-under-the-gdpr]]", "[[ISS-010-may-service-providers-process-customer-data-outside-austria]]", "[[BB-003-payment-integration]]", "[[RS-001-pay-for-an-order]]", "[[ISS-019-what-does-the-pilot-use-for-test-payments]]", "[[ISS-031-who-checks-orders-against-payments-after-an-outage]]"]
 tags: [external-interface]
 partner: Payperback, external payment service
 tier: support

@@ -2,7 +2,7 @@
 id: ISS-018
 type: issue
 title: Range loading test conditions
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
@@ -13,7 +13,7 @@ kind: question
 category:
 raised-by:
 owner: "[[STK-002-bookshop-owner]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 
@@ -25,4 +25,4 @@ resolved: null
 
 **Context / evidence.** [[SRC-003-mvp-brief-for-shop-example]]. The question was deferred.
 
-**Resolution.** Open.
+**Resolution.** Amina Hodžić decided to use a mid-range phone and a fixed 4G profile in the browser. She records the phone and profile before the test. Cache conditions remain undecided.

@@ -22,11 +22,11 @@ testable: false
 
 - **Source.** A buyer.
 - **Stimulus.** The buyer requests the range.
-- **Environment.** A phone on a 4G mobile network.
+- **Environment.** A mid-range phone using a fixed 4G profile in the browser. Amina Hodžić records the phone and profile before the test.
 - **Response.** The range is visible and usable.
-- **Measure.** At most two seconds from request to visible and usable. The test phone and conditions are open.
+- **Measure.** At most two seconds from request to visible and usable.
 
 **Applies to.** [[CTX-001-online-bookshop]].
 
 > [!note] Open points
-> Test conditions remain to be established.
+> Cache conditions remain undecided. See [[ISS-018-range-loading-test-conditions]] for the test setup decision.

@@ -27,7 +27,7 @@ Checks who may open the order list.
 
 ## Interfaces
 
-Georg Navratil and Emre Aksoy each have an individual password account.
+Georg Navratil and Emre Aksoy each have an individual password account. Five failed sign-in attempts lock the affected account for 15 minutes. See [[ISS-030-sign-in-lock-thresholds]].
 
 ## Quality / Performance
 
@@ -35,4 +35,4 @@ Not specified.
 
 ## Open issues
 
-None recorded yet.
+The failed-attempt counting period and counter reset remain open in [[ISS-035-sign-in-failed-attempt-counting]].

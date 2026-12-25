@@ -24,8 +24,4 @@ superseded-by:
 
 ## Zweck
 
-Objektspeicher für die Sicherungen der Datenbank ([[CC-005-sicherung-und-wiederherstellung]]).
-
-## Offene Punkte
-
-Standort und Preis hängen davon ab, wo die Sicherungen liegen dürfen: [[ISS-014-wo-liegen-die-sicherungen]]
+Objektspeicher in Österreich für die Sicherungen der Datenbank ([[CC-005-sicherung-und-wiederherstellung]]). Er kostet 19 Euro im Monat. Den Standort gibt [[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]] vor, die Abwägung steht in [[ISS-014-wo-liegen-die-sicherungen]].

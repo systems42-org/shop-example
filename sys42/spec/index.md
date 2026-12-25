@@ -100,7 +100,7 @@
 - [[DN-004-testumgebung]]: getrennt vom Shop, mit eigener Datenbank
 - [[DN-005-testanwendung]]: dieselben Bausteine in der Testumgebung
 - [[DN-006-payperback-testdienst]]: ersetzt Payperback in Entwicklung und Pilot
-- [[DN-007-sicherungsspeicher]]: Objektspeicher, Standort offen
+- [[DN-007-sicherungsspeicher]]: Objektspeicher in Österreich
 - [[DN-008-uberwachung]]: Nachricht bei einem Ausfall
 
 ## Crosscutting concepts
@@ -133,7 +133,7 @@
 - [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: falsche Anmeldung und leere Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: Gerät und Bedingungen für QR-004
 - [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
-- [[ISS-014-wo-liegen-die-sicherungen]]: Österreich oder Finnland, Widerspruch zu CON-002
+- [[ISS-014-wo-liegen-die-sicherungen]]: gelöst, ausschließlich in Österreich
 - [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: Verzögerung der Sicherung, Widerspruch zu QR-002
 - [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: Testumgebung oder spätere Umgebung
 - [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: neuer oder angepasster Bezahlvorgang

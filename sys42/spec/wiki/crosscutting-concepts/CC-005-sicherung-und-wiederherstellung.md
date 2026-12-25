@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-014-wo-liegen-die-sicherungen]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[STK-004-technische-ansprechperson]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[STK-004-technische-ansprechperson]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
@@ -32,6 +32,5 @@ superseded-by:
 
 ## Offene Punkte
 
-- Wo liegen die Sicherungen? [[ISS-014-wo-liegen-die-sicherungen]]
 - Fällt der Server während der Verzögerung aus, kann die letzte Bestellung fehlen. Ist das zulässig? [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]
 - Vor welchem Start wird geübt? [[ISS-013-welcher-start-ist-gemeint]]

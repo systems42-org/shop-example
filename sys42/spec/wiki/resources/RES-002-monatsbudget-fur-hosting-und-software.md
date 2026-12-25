@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[RES-003-monatsbudget-fur-die-technische-betreuung]]", "[[DN-001-server]]", "[[DN-007-sicherungsspeicher]]", "[[DN-008-uberwachung]]", "[[ISS-014-wo-liegen-die-sicherungen]]"]
+related: ["[[RES-003-monatsbudget-fur-die-technische-betreuung]]", "[[DN-001-server]]", "[[DN-007-sicherungsspeicher]]", "[[DN-008-uberwachung]]"]
 tags: [resource]
 kind: budget
 amount: 50
@@ -22,6 +22,6 @@ members: []
 **Geplante Ausgaben pro Monat.**
 - Server: 12 Euro
 - Domain und Überwachung: 6 Euro
-- Sicherungsspeicher: 4 Euro in Finnland oder 19 Euro in Österreich ([[ISS-014-wo-liegen-die-sicherungen]])
+- Sicherungsspeicher: 19 Euro
 
-Zusammen sind das 22 oder 37 Euro.
+Zusammen sind das 37 Euro.

@@ -1,5 +1,7 @@
-system_name: "Systems42"
-tagline: ""
+system_name: "Shop Example (Mistral)"
+tagline: "The online shop of Buchhandlung Wiederkehr, specified with Mistral Large 4"
 language: "en"
+default_stereotypes:
+  functional-requirement: use-case
 dashboard_version: "0.33.0"
 brand: custom/brand/

@@ -5,6 +5,8 @@
 - [[DT-001-product]]
 - [[DT-002-basket]]
 - [[DT-003-order]]
+- [[DT-004-acknowledgement-of-receipt]]
+- [[DT-005-order-acceptance]]
 
 ## Goals
 
@@ -105,6 +107,9 @@
 ## Decisions
 
 ## Issues
+
+- [[ISS-036-order-acceptance-before-go-live]]
+- [[ISS-037-maximum-backup-transfer-gap]]
 
 - [[ISS-031-unresolved-payment-retry]]
 

@@ -56,7 +56,7 @@ The buyer opens the range to order a known item.
 3. The buyer enters the required delivery address: recipient, street and house number, postcode and town.
 4. The shop displays the total of VAT-inclusive item prices and EUR 5 shipping per order.
 5. The buyer starts payment; the shop sends the total to [[EIF-001-payperback]].
-6. Payperback reports success. The shop creates the order and immediately shows its number and a shipping commitment.
+6. Payperback reports success. The shop creates the order and immediately shows its number and the [[DT-004-acknowledgement-of-receipt]]: “Thank you for your order! It has reached us safely. We will take care of it personally.”
 
 ## Extensions
 
@@ -71,7 +71,7 @@ No order is created before successful payment. A declined payment retains the ba
 
 ## Success guarantee
 
-The confirmed order has a number, time, items and quantities, unit prices, shipping fee, total and delivery address. Later price changes do not affect it.
+The received order has a number, time, items and quantities, unit prices, shipping fee, total and delivery address. Later price changes do not affect it.
 
 ## Special requirements
 
@@ -83,4 +83,4 @@ The item data includes title, author, ISBN and VAT-inclusive price. See [[QR-001
 
 ## Open points
 
-Test notice: [[ISS-016-pilot-confirmation-test-notice]]. Repeated success reports: [[ISS-017-repeated-payment-success-reports]]. Whether the Austria-only delivery area applies permanently and how customers learn about it remain open. Shipping timeframe: [[ISS-021-shipping-commitment-timeframe]]. Other failure handling remains open: [[ISS-023-abandoned-checkout-retention]], [[ISS-025-other-ordering-failure-handling]].
+Test notice: [[ISS-016-pilot-confirmation-test-notice]]. Repeated success reports: [[ISS-017-repeated-payment-success-reports]]. Whether the Austria-only delivery area applies permanently and how customers learn about it remain open. There is no [[DT-005-order-acceptance]] in the MVP. The go-live process remains open in [[ISS-036-order-acceptance-before-go-live]]. Other failure handling remains open: [[ISS-023-abandoned-checkout-retention]], [[ISS-025-other-ordering-failure-handling]].

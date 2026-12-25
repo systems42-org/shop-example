@@ -24,4 +24,4 @@ resolved: 2026-12-25
 
 **Context / evidence.** [[SRC-001-bookseller-interview]]. The question was deferred during capture.
 
-**Resolution.** The confirmation includes a shipping commitment. See [[SRC-003-mvp-brief-for-shop-example]] (Closing round).
+**Resolution.** The earlier shipping commitment in [[SRC-003-mvp-brief-for-shop-example]] was superseded by Georg Navratil’s decision in [[ISS-027-confirmed-order-recovery-conflict]]: acknowledgement means receipt only.

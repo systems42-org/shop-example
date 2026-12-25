@@ -2,7 +2,7 @@
 id: ISS-027
 type: issue
 title: Confirmed order recovery conflict
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
@@ -13,7 +13,7 @@ kind: question
 category:
 raised-by: agent
 owner: "[[STK-002-bookshop-owner]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 # Confirmed order recovery conflict
@@ -24,4 +24,4 @@ resolved: null
 
 **Context / evidence.** The concept allows loss during replication lag; the existing requirement forbids losing confirmed orders. See [[SRC-004-technical-concept-for-shop-example]].
 
-**Resolution.** Open.
+**Resolution.** Georg Navratil distinguished receipt from acceptance: [[DT-004-acknowledgement-of-receipt]] makes no shipping commitment; an [[DT-005-order-acceptance]] binds the bookshop to deliver. An accepted order is never lost. Received orders return by the next trading day, except an order received in the few seconds before an outage during transfer may be missing. The bookshop identifies missing orders by checking Payperback payments and refunds them. No additional email is sent. The maximum gap remains open in [[ISS-037-maximum-backup-transfer-gap]].

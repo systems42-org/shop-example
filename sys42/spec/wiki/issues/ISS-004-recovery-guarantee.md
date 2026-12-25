@@ -24,4 +24,4 @@ resolved: 2026-12-25
 
 **Context / evidence.** [[SRC-001-bookseller-interview]]. The question was deferred during capture.
 
-**Resolution.** No confirmed order may be lost, including one confirmed immediately before an outage. Recovery time remains open. The owner approved closing this issue; see [[SRC-002-have-you-understood-me-correctly]].
+**Resolution.** No confirmed order may be lost, including one confirmed immediately before an outage. Recovery time remains open. The owner approved closing this issue; see [[SRC-002-have-you-understood-me-correctly]]. This guarantee was subsequently revised for received orders in [[ISS-027-confirmed-order-recovery-conflict]].

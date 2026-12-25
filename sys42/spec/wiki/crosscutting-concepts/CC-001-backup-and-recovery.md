@@ -26,4 +26,4 @@ Litestream continuously transfers database changes to object storage; a daily co
 
 Backups containing order data stay in Austria, as required by [[CON-002-order-data-location]]. Austrian backup storage costs EUR 19 per month. Together with the server, domain and monitoring, the total is EUR 37 per month, within the [[RES-002-hosting-and-software-budget]]. See [[ISS-026-backup-location-conflict]] for the decision.
 
-The proposed transfer can lag by seconds, potentially losing the last order on server failure. This conflicts with [[QR-002-recovery-of-confirmed-orders]] and remains open in [[ISS-027-confirmed-order-recovery-conflict]].
+The transfer can lag by seconds, so an order received during that gap before an outage may be missing. The bookshop checks payments against Payperback to identify missing orders and refunds their payments. An accepted order must never be lost; how to guarantee this is not yet specified. No additional email is sent. See [[QR-002-recovery-of-confirmed-orders]] and [[ISS-027-confirmed-order-recovery-conflict]]. The maximum gap remains open in [[ISS-037-maximum-backup-transfer-gap]].

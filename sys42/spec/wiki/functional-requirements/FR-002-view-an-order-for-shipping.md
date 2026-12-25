@@ -28,7 +28,7 @@ use-case-scope: "[[CTX-001-online-bookshop]]"
 
 ## Goal
 
-Find the details needed to ship a confirmed order.
+Find the details needed to ship a received order.
 
 ## Rationale
 
@@ -44,13 +44,13 @@ The bookshop needs order details to ship the requested items.
 
 ## Trigger
 
-The bookshop owner wants to inspect a confirmed order.
+The bookshop owner wants to inspect a received order.
 
 ## Main flow
 
 1. [[STK-002-bookshop-owner]] signs in on the bookshop computer.
 2. The owner opens the order overview.
-3. The shop shows confirmed orders with their number, time, items, quantities, unit prices, shipping fee, total and delivery address.
+3. The shop shows received orders with their number, time, items, quantities, unit prices, shipping fee, total and delivery address.
 
 ## Extensions
 

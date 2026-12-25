@@ -5,8 +5,8 @@ title: Order
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[DT-005-delivery-address]]", "[[FR-002-order-a-chosen-book-online]]"]
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
+related: ["[[DT-005-delivery-address]]", "[[DT-006-checkout]]", "[[FR-002-order-a-chosen-book-online]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

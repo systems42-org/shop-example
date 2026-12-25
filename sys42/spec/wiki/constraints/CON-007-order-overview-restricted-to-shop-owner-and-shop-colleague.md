@@ -5,8 +5,8 @@ title: Order overview restricted to shop owner and shop colleague
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[FR-004-process-confirmed-online-orders-in-the-shop]]", "[[CON-002-order-data-and-backups-stay-within-the-country-gdpr]]", "[[STK-002-shop-owner]]", "[[STK-004-shop-colleague]]"]
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
+related: ["[[FR-004-process-confirmed-online-orders-in-the-shop]]", "[[FR-008-sign-in-to-open-the-order-list]]", "[[BB-005-sign-in]]", "[[CON-002-order-data-and-backups-stay-within-the-country-gdpr]]", "[[STK-002-shop-owner]]", "[[STK-004-shop-colleague]]"]
 tags: [constraint]
 category: legal
 ---

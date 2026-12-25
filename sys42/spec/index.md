@@ -7,6 +7,7 @@
 - [DT-003](wiki/domain-terms/DT-003-order.md) — Order
 - [DT-004](wiki/domain-terms/DT-004-enquiry.md) — Enquiry
 - [DT-005](wiki/domain-terms/DT-005-delivery-address.md) — Delivery address
+- [DT-006](wiki/domain-terms/DT-006-checkout.md) — Checkout
 
 ## Goals
 
@@ -42,6 +43,7 @@
 - [FR-005](wiki/functional-requirements/FR-005-check-out-as-guest-and-pay-via-payperback.md) — Check out as guest and pay via Payperback
 - [FR-006](wiki/functional-requirements/FR-006-get-catalogue-and-availability-from-the-book-wholesaler.md) — Get catalogue and availability from the book wholesaler
 - [FR-007](wiki/functional-requirements/FR-007-open-the-shop-to-real-customers.md) — Open the shop to real customers
+- [FR-008](wiki/functional-requirements/FR-008-sign-in-to-open-the-order-list.md) — Sign in to open the order list
 
 ## Quality requirements
 
@@ -50,6 +52,7 @@
 - [QR-003](wiki/quality-requirements/QR-003-ordering-on-a-smartphone.md) — Ordering on a smartphone
 - [QR-004](wiki/quality-requirements/QR-004-range-usable-within-two-seconds-on-4g.md) — Range usable within two seconds on 4G
 - [QR-005](wiki/quality-requirements/QR-005-ordering-process-meets-wcag-2-2-level-aa.md) — Ordering process meets WCAG 2.2 level AA
+- [QR-006](wiki/quality-requirements/QR-006-handover-to-another-technical-maintainer.md) — Handover to another technical maintainer
 
 ## Constraints
 
@@ -64,6 +67,7 @@
 ## Resources
 
 - [RES-001](wiki/resources/RES-001-introduction-budget-and-staff-time.md) — Introduction budget and staff time
+- [RES-002](wiki/resources/RES-002-operating-costs-and-maintenance-time.md) — Operating costs and maintenance time
 
 ## Roadmap
 
@@ -74,15 +78,40 @@
 
 ## Building blocks
 
+- [BB-001](wiki/building-blocks/BB-001-title-list.md) — Title List
+- [BB-002](wiki/building-blocks/BB-002-cart-and-order.md) — Cart and Order
+- [BB-003](wiki/building-blocks/BB-003-payment-integration.md) — Payment Integration
+- [BB-004](wiki/building-blocks/BB-004-order-list.md) — Order List
+- [BB-005](wiki/building-blocks/BB-005-sign-in.md) — Sign-in
+- [BB-006](wiki/building-blocks/BB-006-wholesaler-catalogue.md) — Wholesaler Catalogue
+
 ## Solution strategy
+
+- [SOL-001](wiki/solution-strategy/SOL-001-shop-example.md) — Shop Example
 
 ## Runtime scenarios
 
+- [RS-001](wiki/runtime-scenarios/RS-001-payment-via-payperback.md) — Payment via Payperback
+
 ## Deployment nodes
+
+- [DN-001](wiki/deployment-nodes/DN-001-vienna-virtual-server.md) — Vienna virtual server
+- [DN-002](wiki/deployment-nodes/DN-002-test-environment.md) — Test environment
+- [DN-003](wiki/deployment-nodes/DN-003-backup-storage.md) — Backup storage
+- [DN-004](wiki/deployment-nodes/DN-004-domain-and-monitoring.md) — Domain and monitoring
 
 ## Crosscutting concepts
 
+- [CC-001](wiki/crosscutting-concepts/CC-001-amounts-in-whole-cents.md) — Amounts in whole cents
+- [CC-002](wiki/crosscutting-concepts/CC-002-logging-without-personal-data.md) — Logging without personal data
+- [CC-003](wiki/crosscutting-concepts/CC-003-plain-language-errors.md) — Plain-language errors
+- [CC-004](wiki/crosscutting-concepts/CC-004-automated-tests-before-every-version.md) — Automated tests before every version
+
 ## Decisions
+
+- [DR-001](wiki/decisions/DR-001-single-web-application-for-shop-and-order-list.md) — Single web application for shop and order list
+- [DR-002](wiki/decisions/DR-002-typescript-rendered-on-the-server.md) — TypeScript rendered on the server
+- [DR-003](wiki/decisions/DR-003-sqlite-instead-of-postgresql.md) — SQLite instead of PostgreSQL
 
 ## Issues
 
@@ -91,9 +120,13 @@
 - [ISS-003](wiki/issues/ISS-003-stock-availability-source-for-the-online-shop.md) — Stock availability source for the online shop
 - [ISS-004](wiki/issues/ISS-004-responsibility-for-keeping-the-provider-data-overview-up-to-date.md) — Responsibility for keeping the provider data overview up to date
 - [ISS-005](wiki/issues/ISS-005-measurement-of-the-back-and-forth-goal.md) — Measurement of the back-and-forth goal
+- [ISS-006](wiki/issues/ISS-006-backup-storage-location-finland-vs-austria-only.md) — Backup storage location: Finland vs Austria only
+- [ISS-007](wiki/issues/ISS-007-backup-replication-delay-vs-100-percent-restore-measure.md) — Backup replication delay vs 100 percent restore measure
+- [ISS-008](wiki/issues/ISS-008-handover-entirely-without-the-previous-support.md) — Handover entirely without the previous support
 
 ## Sources
 
 - [SRC-001](archive/sources/SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr.md) — Interview with the owner of Buchhandlung Wiederkehr
 - [SRC-002](archive/sources/SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct.md) — Bookseller's follow-up e-mail: Have you understood me correctly?
 - [SRC-003](archive/sources/SRC-003-mvp-brief-for-shop-example.md) — MVP brief for Shop Example
+- [SRC-004](archive/sources/SRC-004-technical-concept-for-shop-example.md) — Technical concept for Shop Example

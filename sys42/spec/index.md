@@ -129,7 +129,7 @@
 - [[ISS-011-who-keeps-the-overview-of-service-providers]]: and when it must be ready
 - [[ISS-012-when-does-the-phone-trial-take-place]]: before the launch, open whether passing it is a condition
 - [[ISS-013-what-shipping-fee-applies-after-the-mvp]]: the flat fee applies to the MVP only
-- [[ISS-014-how-do-customers-find-a-book-in-the-range]]: search or list only
+- [[ISS-014-how-do-customers-find-a-book-in-the-range]]: for now a list without a search, open when the shop says that a book is not offered
 - [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
 - [[ISS-016-what-messages-does-the-order-overview-show]]: while sign-in is locked, and without orders
 - [[ISS-017-where-are-the-backups-stored]]: resolved: in Austria only

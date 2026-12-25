@@ -49,7 +49,7 @@ The customer wants to buy a book they already know and opens the shop.
 
 ## Main flow
 
-1. The [[STK-001-customer]] opens the range on their phone and finds the [[DT-001-book]].
+1. The [[STK-001-customer]] opens the range on their phone and finds the [[DT-001-book]] in a list. There is no search for now.
 2. The shop shows the title, author and price.
 3. The customer adds the book to the [[DT-002-basket]] and checks the books and quantities there.
 4. The customer starts ordering as a guest and enters the [[DT-006-delivery-address]].
@@ -85,7 +85,7 @@ Exactly one [[DT-003-order]] exists, and it appears in the order overview ([[FR-
 - **Parent:** see `parent:`.
 
 > [!note] Open points
-> - Whether there is a search, and when the shop says that a book is not offered: [[ISS-014-how-do-customers-find-a-book-in-the-range]].
+> - When the shop says that a book is not offered, and whether a search follows later: [[ISS-014-how-do-customers-find-a-book-in-the-range]].
 > - What happens when the customer abandons the payment: [[ISS-015-what-happens-when-a-customer-abandons-the-payment]].
 > - The time limit for the order confirmation: [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]].
 > - Who can have books sent, and to which countries: [[ISS-007-who-can-have-books-sent]].

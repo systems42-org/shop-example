@@ -1,6 +1,7 @@
 system_name: "Shop Example"
-tagline: "Ein einfacher Online-Shop als Systems42-Beispiel für Cockburn-Use-Cases."
+tagline: "Online-Shop der Buchhandlung Wiederkehr, spezifiziert mit Mistral Large 4"
 language: "de"
 dashboard_version: "0.33.0"
 default_stereotypes:
   functional-requirement: use-case
+brand: custom/brand/

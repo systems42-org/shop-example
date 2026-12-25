@@ -123,6 +123,9 @@
 - [ISS-006](wiki/issues/ISS-006-backup-storage-location-finland-vs-austria-only.md) — Backup storage location: Finland vs Austria only
 - [ISS-007](wiki/issues/ISS-007-backup-replication-delay-vs-100-percent-restore-measure.md) — Backup replication delay vs 100 percent restore measure
 - [ISS-008](wiki/issues/ISS-008-handover-entirely-without-the-previous-support.md) — Handover entirely without the previous support
+- [ISS-009](wiki/issues/ISS-009-use-case-scope-of-fr-008-is-a-building-block.md) — Use-case scope of FR-008 is a building block
+- [ISS-010](wiki/issues/ISS-010-con-001-unsourced-constraint.md) — CON-001 has no source
+- [ISS-011](wiki/issues/ISS-011-priority-casing-inconsistent-across-types.md) — Priority casing inconsistent across FR and QR
 
 ## Sources
 

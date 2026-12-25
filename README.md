@@ -2,19 +2,38 @@
 
 [![shop-example: A worked example: the spec for a small bookshop's online shop (in German)](.github/social-preview.png)](https://dashboard.systems42.org/demo-shop/)
 
-Das Beispiel-Wiki zu [Systems42](https://github.com/systems42-org/systems42): die Spezifikation für den Online-Shop einer kleinen Buchhandlung, mit Zielen, Use Cases, Randbedingungen und Qualitätsanforderungen. Interview und Buchhandlung sind erfunden.
+Die kleine Buchhandlung Wiederkehr bekommt einen Online-Shop. Dieses Beispiel zu [Systems42](https://github.com/systems42-org/systems42) zeigt, wie aus einem Interview, einer E-Mail, einem Briefing und einem technischen Konzept eine Spezifikation entsteht: mit Zielen, Use Cases, Qualitätsanforderungen, Architektur, Entscheidungen und Roadmap. Buchhandlung, Personen und Quellen sind erfunden.
 
-**Ansehen, ohne zu installieren:** [dashboard.systems42.org/demo-shop/](https://dashboard.systems42.org/demo-shop/)
+Drei KI-Modelle haben dieselben vier Quellen erfasst. Jedes Ergebnis liegt auf einem eigenen Branch:
 
-**Lokal starten:** `./sys42/dashboard.sh` (Docker oder Podman) oder `./sys42/dashboard.sh uv`
+| Linie | Modell | Ansehen | Branch |
+| --- | --- | --- | --- |
+| **Opus**, die Referenz | Claude Opus 5.6 in Claude Code | [Live-Demo](https://dashboard.systems42.org/demo-shop/) | [`line/opus`](https://github.com/systems42-org/shop-example/tree/line/opus) |
+| Terra | GPT-6.1 Terra in Codex | [Live-Demo](https://dashboard.systems42.org/demo-shop-terra/) | [`line/terra`](https://github.com/systems42-org/shop-example/tree/line/terra) |
+| Mistral | Mistral Large 4 in Vibe | [Live-Demo](https://dashboard.systems42.org/demo-shop-mistral/) | [`line/mistral`](https://github.com/systems42-org/shop-example/tree/line/mistral) |
 
-## Aufbau
+## So sind die Linien entstanden
 
-- `sys42/spec/archive/`: die erfassten Quellen (Interview, MVP-Briefing)
-- `sys42/spec/wiki/`: die daraus erstellte Spezifikation
-- `sys42/method/`: die Systems42-Methode
+1. **Capture:** Das Modell liest eine Quelle, stellt Fragen und schreibt die Seiten.
+2. **Inspect:** Es prüft das Wiki und hält Widersprüche und Lücken als Issues fest.
+3. **Resolve:** Ein Mensch entscheidet, und das Modell arbeitet die Entscheidung ein.
 
-Der Branch [`demo/mistral-large-4`](https://github.com/systems42-org/shop-example/tree/demo/mistral-large-4) zeigt denselben Stoff, erfasst mit Mistral Large 4, unbearbeitet.
+Alle Linien starten mit demselben Stand von Systems42. Fragt ein Modell nach etwas nicht, bleibt die Lücke stehen: Sie gehört zum Ergebnis.
+
+## Lokal starten
+
+```bash
+git clone -b line/opus https://github.com/systems42-org/shop-example.git
+cd shop-example
+./sys42/dashboard.sh
+```
+
+Das Dashboard braucht Docker oder Podman. Ohne Container startet es mit `./sys42/dashboard.sh uv`.
+
+## Frühere Stände
+
+- [`archive/2026-12-systems42-0.8`](https://github.com/systems42-org/shop-example/tree/archive/2026-12-systems42-0.8): das erste Beispiel, mit Systems42 0.8
+- [`archive/2026-12-systems42-0.8-mistral`](https://github.com/systems42-org/shop-example/tree/archive/2026-12-systems42-0.8-mistral): derselbe Stoff, erfasst mit Mistral Large 4
 
 ## Lizenz
 

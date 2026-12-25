@@ -21,6 +21,3 @@ diagram: generated
 **Außerhalb des MVP.** Pflege und Freigabe des Sortiments im Shop, Abholung, Bestellbearbeitung, E-Mail-Bestätigung, Echtzahlung, Storno, Rechtstexte und Behandlung ausbleibender Zahlungsrückmeldungen. Spätere Releases siehe [[RDM-001-mvp-pilot]].
 
 **Rollen.** [[STK-001-kaufer-in]] bestellt; [[STK-002-inhaber-der-buchhandlung]] bearbeitet Bestellungen. [[STK-003-verkaufsmitarbeiter]] arbeitet im Verkauf.
-
-> [!note] Offene Punkte
-> Weitere offene Fragen zum MVP stehen in [[ISS-008-offene-fragen-zum-mvp-bestellablauf]].

@@ -4,7 +4,7 @@ type: functional-requirement
 title: Bestellung aufgeben
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [functional-requirement]
@@ -39,9 +39,9 @@ Die [[STK-001-kaufer-in|Kundin]] möchte einen bekannten Titel bestellen.
 
 ## Hauptablauf
 
-1. Die Kundin öffnet das Sortiment am Handy. Der Shop zeigt Titel, Autor und Preis.
-2. Die Kundin legt ein Buch in den Warenkorb und prüft Titel und Mengen.
-3. Die Kundin gibt als Gast Empfängername, Straße und Hausnummer, Postleitzahl und Ort ein.
+1. Die Kundin öffnet das Sortiment am Handy. Der Shop zeigt die Titel als Liste mit Autor und Preis. Eine Suche bietet der MVP nicht.
+2. Die Kundin legt ein Buch in den Warenkorb und prüft Titel und Mengen. Sie kann Mengen ändern und Bücher entfernen.
+3. Die Kundin gibt als Gast Empfängername, Straße und Hausnummer, Postleitzahl und Ort ein. Die Lieferung erfolgt nur nach Österreich.
 4. Der Shop zeigt den Gesamtbetrag aus Buchpreisen und 5 EUR Versandpauschale je Bestellung.
 5. Die Kundin startet die Zahlung. Der Shop berechnet den Gesamtbetrag auf dem Server, speichert Warenkorb und Anschrift als Bezahlvorgang und legt bei [[EIF-001-payperback|Payperback]] eine Zahlung an. Die Kundin wird zur Bezahlseite geleitet.
 6. Payperback leitet die Kundin zum Shop zurück. Der Shop fragt das Ergebnis direkt bei Payperback ab. Bei Erfolg legt er die Bestellung an und zeigt sofort Bestellnummer und Versandzusage ohne Frist.
@@ -61,5 +61,4 @@ Eine Bestellung entsteht erst nach erfolgreicher Zahlung. Pro Bezahlvorgang ist 
 
 [[QR-003-sortiment-am-handy-schnell-anzeigen]], [[QR-002-bestatigte-bestellungen-nach-ausfall-wiederfinden]]
 
-> [!note] Offene Punkte
-> Suche nach fehlenden Titeln, Änderung des Warenkorbs, Liefergebiet und mehrfach eintreffende Erfolgsmeldungen sind offen: [[ISS-008-offene-fragen-zum-mvp-bestellablauf]].
+Siehe [[ISS-008-offene-fragen-zum-mvp-bestellablauf]] für die Entscheidungen zu Liste, Warenkorb und Liefergebiet.

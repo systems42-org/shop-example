@@ -43,6 +43,7 @@ The buyer can order a known book for delivery without assistance.
 
 - The bookseller has selected the pilot range and the technical contact has imported items with prices. Each is treated as available.
 - The pilot uses made-up orders and Payperback test mode; no real payment details are entered.
+- The pilot delivery area is Austria for all customers. See [[ISS-020-pilot-delivery-area]].
 
 ## Trigger
 
@@ -82,4 +83,4 @@ The item data includes title, author, ISBN and VAT-inclusive price. See [[QR-001
 
 ## Open points
 
-Test notice: [[ISS-016-pilot-confirmation-test-notice]]. Repeated success reports: [[ISS-017-repeated-payment-success-reports]]. Delivery area: [[ISS-020-pilot-delivery-area]]. Shipping timeframe: [[ISS-021-shipping-commitment-timeframe]]. Other failure handling remains open: [[ISS-023-abandoned-checkout-retention]], [[ISS-025-other-ordering-failure-handling]].
+Test notice: [[ISS-016-pilot-confirmation-test-notice]]. Repeated success reports: [[ISS-017-repeated-payment-success-reports]]. Whether the Austria-only delivery area applies permanently and how customers learn about it remain open. Shipping timeframe: [[ISS-021-shipping-commitment-timeframe]]. Other failure handling remains open: [[ISS-023-abandoned-checkout-retention]], [[ISS-025-other-ordering-failure-handling]].

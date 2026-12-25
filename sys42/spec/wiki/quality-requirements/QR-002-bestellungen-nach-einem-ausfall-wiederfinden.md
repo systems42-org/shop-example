@@ -22,7 +22,7 @@ testable: true
 > follows [[Q42]]
 
 - **Source.** Ausfall des Shops.
-- **Stimulus.** Der Shop fällt aus, nachdem Bestellungen bestätigt wurden.
+- **Stimulus.** Der Shop fällt aus, nachdem Bestellungen ([[DT-003-bestellung]]) bestätigt wurden.
 - **Environment.** Laufender Betrieb. Vor dem Start wird der Fall mit einer Testbestellung geprüft.
 - **Response.** Die Buchhandlung findet die bestätigten Bestellungen wieder, bei Bedarf aus einer Sicherung.
 - **Measure.** Alle vor dem Ausfall bestätigten Bestellungen sind spätestens am nächsten Öffnungstag wieder in der [[DT-007-bestellubersicht]]. Vor dem Start wird eine Testbestellung vor den Augen von [[STK-002-inhaber-in]] aus einer Sicherung zurückgeholt.

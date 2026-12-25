@@ -28,4 +28,4 @@ context-role:
 
 **Anliegen / Probleme.** Offen. Das Interview gibt nur die Sicht von [[STK-002-inhaber-in]] wieder.
 
-**Zugang zum Shop.** Diese Rolle öffnet die Bestellübersicht nach Anmeldung und sieht Bestellungen ein ([[FR-003-eingegangene-bestellung-einsehen]]). Ab [[RDM-004-abholung-und-bestellbearbeitung]] bearbeitet das Ladenteam Bestellungen im Shop.
+**Zugang zum Shop.** Diese Rolle öffnet die [[DT-007-bestellubersicht]] nach Anmeldung und sieht Bestellungen ein ([[FR-003-eingegangene-bestellung-einsehen]]). Ab [[RDM-004-abholung-und-bestellbearbeitung]] bearbeitet das Ladenteam Bestellungen im Shop.

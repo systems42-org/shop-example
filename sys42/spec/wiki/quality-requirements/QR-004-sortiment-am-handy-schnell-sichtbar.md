@@ -22,7 +22,7 @@ testable: true
 > follows [[Q42]]
 
 - **Source.** [[STK-001-kaufer-in]].
-- **Stimulus.** Die Person öffnet das Sortiment.
+- **Stimulus.** Die Person öffnet das [[DT-006-sortiment]].
 - **Environment.** Handy im Mobilfunknetz (4G).
 - **Response.** Der Shop zeigt das Sortiment.
 - **Measure.** Das Sortiment ist höchstens 2 Sekunden nach dem Aufruf sichtbar und bedienbar. Gerät und Bedingungen werden vor dem Test festgelegt und dokumentiert ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 7]]).

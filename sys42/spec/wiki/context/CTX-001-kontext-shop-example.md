@@ -14,15 +14,15 @@ diagram: generated
 
 # Kontext Shop Example
 
-**Diagramm.** _Projiziert_ aus den Kanten `provides:` und `receives:` der Benutzerrollen, hier nicht von Hand gepflegt.
+**Diagramm.** _Projiziert_ aus den Datenflüssen (`flows:`) der externen Schnittstellen und den Kanten `provides:` und `receives:` der Benutzerrollen, hier nicht von Hand gepflegt.
 
-**Im Umfang.** Shop Example ist der Online-Shop der Buchhandlung Wiederkehr in Föhrenbrunn (Niederösterreich). Er nimmt Bestellungen für bereits ausgesuchte Bücher entgegen, zeigt der bestellenden Person den Eingang und den weiteren Ablauf und stellt die Bestellungen der Buchhandlung zur Bearbeitung bereit. Bücher werden abgeholt oder zugeschickt.
+**Im Umfang.** Shop Example ist der Online-Shop der Buchhandlung Wiederkehr in Föhrenbrunn (Niederösterreich). Er nimmt Bestellungen ([[DT-003-bestellung]]) für bereits ausgesuchte Bücher entgegen, zeigt der bestellenden Person den Eingang und den weiteren Ablauf und stellt die Bestellungen der Buchhandlung zur Bearbeitung bereit. Bücher werden abgeholt oder zugeschickt.
 
 **Im MVP** ([[RDM-001-mvp]]) bestellen Kund:innen als Gast zur Lieferung, und die Buchhandlung sieht Bestellungen nur ein. Noch nicht enthalten sind:
 - Katalog, Verfügbarkeit und Nachbestellung über einen Großhändler: [[RDM-002-grohandler]]
 - Echtbetrieb der Zahlung, Bestellbestätigung per E-Mail, Storno, Rechtstexte und ausbleibende Rückmeldungen von Payperback: [[RDM-003-go-live]]
 - Abholung im Laden und Bearbeitung von Bestellungen: [[RDM-004-abholung-und-bestellbearbeitung]]
-- Pflege und Freigabe des Sortiments im Shop. Ein Release dafür ist nicht festgelegt.
+- Pflege und Freigabe des Sortiments ([[DT-006-sortiment]]) im Shop. Ein Release dafür ist nicht festgelegt.
 
 **Nicht im Umfang.**
 - Persönliche Beratung und Stöbern. Beides bleibt im Laden.

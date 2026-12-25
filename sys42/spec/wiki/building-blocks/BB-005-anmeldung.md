@@ -23,7 +23,7 @@ superseded-by:
 
 ## Zweck und Verantwortung
 
-Prüft, wer die Bestellübersicht öffnen darf. Die Regeln für Konten und Sperre stehen in [[QR-006-bestellubersicht-nur-fur-berechtigte]].
+Prüft, wer die [[DT-007-bestellubersicht]] öffnen darf. Die Regeln für Konten und Sperre stehen in [[QR-006-bestellubersicht-nur-fur-berechtigte]].
 
 ## Schnittstellen
 

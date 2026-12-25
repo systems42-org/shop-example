@@ -16,6 +16,8 @@
 
 ## Stakeholders
 
+- [[STK-003-technical-contact]]
+
 - [[STK-001-buyer]]
 - [[STK-002-bookshop-owner]]
 
@@ -65,19 +67,56 @@
 
 ## Roadmap
 
+- [[RDM-001-release-2-wholesaler-catalogue]]
+
 ## Building blocks
+
+- [[BB-007-wholesaler-catalogue]]
+
+- [[BB-001-shop-application]]
+- [[BB-006-sign-in]]
+- [[BB-005-order-list]]
+- [[BB-004-payment-integration]]
+- [[BB-003-cart-and-order]]
+- [[BB-002-title-list]]
 
 ## Solution strategy
 
 ## Runtime scenarios
 
+- [[RS-001-successful-payment]]
+
 ## Deployment nodes
 
+- [[DN-001-vienna-virtual-server]]
+
 ## Crosscutting concepts
+
+- [[CC-005-operations-handover]]
+
+- [[CC-004-automated-checks]]
+
+- [[CC-003-logging-and-error-messages]]
+
+- [[CC-002-money-handling]]
+
+- [[CC-001-backup-and-recovery]]
 
 ## Decisions
 
 ## Issues
+
+- [[ISS-031-unresolved-payment-retry]]
+
+- [[ISS-030-sign-in-lock-thresholds]]
+
+- [[ISS-029-sqlite-write-performance-threshold]]
+
+- [[ISS-028-payment-success-without-buyer-return]]
+
+- [[ISS-027-confirmed-order-recovery-conflict]]
+
+- [[ISS-026-backup-location-conflict]]
 
 - [[ISS-023-abandoned-checkout-retention]]
 - [[ISS-024-order-overview-unavailable-or-empty]]
@@ -109,6 +148,8 @@
 - [[ISS-010-payment-methods]]
 
 ## Sources
+
+- [[SRC-004-technical-concept-for-shop-example]]
 
 - [[SRC-003-mvp-brief-for-shop-example]]
 

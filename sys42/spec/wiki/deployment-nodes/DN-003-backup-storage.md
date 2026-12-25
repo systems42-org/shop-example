@@ -25,8 +25,8 @@ superseded-by:
 
 ## Purpose
 
-Object storage in a data centre in Austria for 19 EUR per month, so that backups stay within the country as [[CON-002-order-data-and-backups-stay-within-the-country-gdpr]] requires (a cheaper offer in Finland for 4 EUR was ruled out by the owner, see [[ISS-006-backup-storage-location-finland-vs-austria-only]]). Litestream continuously transfers changes in the database from [[DN-001-vienna-virtual-server]] to this storage; in addition a daily copy is kept for 30 days. The transfer is delayed by a few seconds, so if the server goes down during exactly that time, the last order may be missing ([[ISS-007-backup-replication-delay-vs-100-percent-restore-measure]]).
+Object storage in a data centre in Austria for 19 EUR per month, so that backups stay within the country as [[CON-002-order-data-and-backups-stay-within-the-country-gdpr]] requires (a cheaper offer in Finland for 4 EUR was ruled out by the owner, see [[ISS-006-backup-storage-location-finland-vs-austria-only]]). Litestream continuously transfers changes in the database from [[DN-001-vienna-virtual-server]] to this storage; in addition a daily copy is kept for 30 days. The transfer is delayed by a few seconds; an order received within that window before an outage may be missing — accepted per [[ISS-007-backup-replication-delay-vs-100-percent-restore-measure]] (resolved): it is noticed when checking against the payments at [[EIF-001-payperback-payment-service]] and the payment is refunded. How large the gap may be at most is left open.
 
 ## Open issues
 
-- [[ISS-007-backup-replication-delay-vs-100-percent-restore-measure]] — replication delay of a few seconds vs. the 100 percent restore measure of [[QR-001-confirmed-orders-survive-an-outage]].
+- None.

@@ -8,6 +8,8 @@
 - [DT-004](wiki/domain-terms/DT-004-enquiry.md) — Enquiry
 - [DT-005](wiki/domain-terms/DT-005-delivery-address.md) — Delivery address
 - [DT-006](wiki/domain-terms/DT-006-checkout.md) — Checkout
+- [DT-007](wiki/domain-terms/DT-007-acknowledgement-of-receipt.md) — Acknowledgement of receipt
+- [DT-008](wiki/domain-terms/DT-008-order-acceptance.md) — Order acceptance
 
 ## Goals
 
@@ -126,6 +128,7 @@
 - [ISS-009](wiki/issues/ISS-009-use-case-scope-of-fr-008-is-a-building-block.md) — Use-case scope of FR-008 is a building block
 - [ISS-010](wiki/issues/ISS-010-con-001-unsourced-constraint.md) — CON-001 has no source
 - [ISS-011](wiki/issues/ISS-011-priority-casing-inconsistent-across-types.md) — Priority casing inconsistent across FR and QR
+- [ISS-012](wiki/issues/ISS-012-order-acceptance-before-go-live-mechanics-and-whether-an-imm.md) — Order acceptance before go-live: mechanics and whether an immediately collected payment counts as acceptance
 
 ## Sources
 

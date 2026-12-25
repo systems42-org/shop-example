@@ -56,7 +56,7 @@ The buyer starts the checkout in the online shop.
 4. The system shows the total amount, made up of the item prices and a flat shipping fee of EUR 5 per order.
 5. The buyer starts the payment; the system calculates the total amount on the server, saves cart and delivery address with the amount as a [[DT-006-checkout]] (not yet an order), and passes the total amount shown to [[EIF-001-payperback-payment-service]] Payperback; see [[RS-001-payment-via-payperback]].
 6. Payperback reports success, queried server-side. Only now is the [[DT-003-order]] order created.
-7. The system immediately shows the buyer an order confirmation with the order number and a shipping commitment.
+7. The system immediately shows the buyer an [[DT-007-acknowledgement-of-receipt]] with the order number: "Thank you for your order! It has reached us safely. We will take care of it personally." — no shipping commitment.
 
 ## Extensions
 
@@ -71,7 +71,7 @@ No order is created without a successful payment, and no order is lost silently:
 
 ## Success guarantee
 
-Exactly one confirmed [[DT-003-order]] exists, and the buyer has seen the confirmation with the order number and the shipping commitment without any e-mail round-trip.
+Exactly one confirmed [[DT-003-order]] exists, and the buyer has seen the [[DT-007-acknowledgement-of-receipt]] with the order number without any e-mail round-trip.
 
 ## Special requirements
 

@@ -52,7 +52,7 @@ The buyer starts the checkout in the online shop.
 
 1. The buyer finds the chosen book in the range and places it in the [[DT-002-basket]] basket.
 2. The buyer checks out as a guest with the [[DT-005-delivery-address]] delivery address and pays via [[EIF-001-payperback-payment-service]] Payperback — detailed in [[FR-005-check-out-as-guest-and-pay-via-payperback]].
-3. Only after Payperback reports success is the [[DT-003-order]] order created, and the system immediately confirms it to the buyer with the order number and a shipping commitment.
+3. Only after Payperback reports success is the [[DT-003-order]] order created, and the system immediately shows the buyer an [[DT-007-acknowledgement-of-receipt]] with the order number: "Thank you for your order! It has reached us safely. We will take care of it personally." — without a shipping commitment ([[DT-008-order-acceptance]] is a separate step).
 
 ## Extensions
 
@@ -64,7 +64,7 @@ No order is created without a successful payment, and no order is lost silently:
 
 ## Success guarantee
 
-Exactly one confirmed [[DT-003-order]] exists, and the buyer has seen the confirmation with the order number and the shipping commitment without any e-mail round-trip.
+Exactly one confirmed [[DT-003-order]] exists, and the buyer has seen the [[DT-007-acknowledgement-of-receipt]] with the order number without any e-mail round-trip.
 
 ## Special requirements
 

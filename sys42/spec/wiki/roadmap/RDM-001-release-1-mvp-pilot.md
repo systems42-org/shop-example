@@ -19,7 +19,7 @@ uses: []
 
 # Release 1: MVP pilot
 
-**Deliverable.** The MVP scope: customers order an already-chosen book on their phone for delivery — guest checkout with full delivery address, total with a flat shipping fee of EUR 5 per order, payment via [[EIF-001-payperback-payment-service]] in test mode, order created only after payment success, on-screen confirmation with order number and shipping commitment — while the bookseller views confirmed orders with all shipping details on the shop computer. The pilot is tested with made-up orders only ([[CON-005-test-data-only-for-development-and-testing]]).
+**Deliverable.** The MVP scope: customers order an already-chosen book on their phone for delivery — guest checkout with full delivery address, total with a flat shipping fee of EUR 5 per order, payment via [[EIF-001-payperback-payment-service]] in test mode, order created only after payment success, on-screen [[DT-007-acknowledgement-of-receipt]] with order number — while the bookseller views confirmed orders with all shipping details on the shop computer. The pilot is tested with made-up orders only ([[CON-005-test-data-only-for-development-and-testing]]).
 
 **Sign-off.** The pilot is signed off when: Ingrid Moser and Paul Adler (regular customers) and Fiona Ashworth (recently moved to the area) each order a known item unaided on a phone and can tell that the order was received; [[STK-002-shop-owner]] goes through an order and finds all details needed for shipping; after a declined and then successful payment there is exactly one order.
 

@@ -68,7 +68,7 @@
 ## Issues
 
 - [ISS-001](wiki/issues/ISS-001-payment-method-for-online-orders-unspecified.md) — Payment method for online orders unspecified
-- [ISS-002](wiki/issues/ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch.md) — Shipping to customers who moved away: in scope for launch?
+- [ISS-002](wiki/issues/ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch.md) — Launch scope of collection and shipment
 - [ISS-003](wiki/issues/ISS-003-stock-availability-source-for-the-online-shop.md) — Stock availability source for the online shop
 
 ## Sources

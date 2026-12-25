@@ -17,7 +17,7 @@ diagram: generated
 **Diagram.** _Projected_ — generated from the external interfaces (`EIF.flows`) and the
 user roles' `provides:`/`receives:` edges; not hand-maintained here.
 
-**In scope.** The online shop lets customers browse and find books, order a chosen book at any time (including in the evening) with immediate confirmation of receipt, choose collection in the shop, and lets the shop process the confirmed orders on the shop computer. Availability requests ([[DT-004-enquiry]]) remain possible.
+**In scope.** The online shop lets customers browse and find books, order a chosen book at any time (including in the evening) with immediate confirmation of receipt, choose collection in the shop or shipment (postage and packaging calculated per shipment), and lets the shop process the confirmed orders on the shop computer. Availability requests ([[DT-004-enquiry]]) remain possible.
 
 **Out of scope.**
 - Replacing the personal advice in the shop — the online shop should leave the staff enough time for recommendations and browsing, not take them over.

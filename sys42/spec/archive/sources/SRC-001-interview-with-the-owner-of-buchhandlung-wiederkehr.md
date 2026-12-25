@@ -19,9 +19,9 @@ Fictional interview between business analyst Miriam Steinbacher and Georg Navrat
 
 ## Closing round
 1. Add a domain term "Enquiry" distinct from [[DT-003-order]] → answered in the opening round: yes, captured as [[DT-004-enquiry]].
-2. Payment method for online orders → open, see [[ISS-001-payment-method-for-online-orders-unspecified]].
-3. Shipping to customers who moved away at launch → open, see [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].
-4. Stock availability source for the online shop → open, see [[ISS-003-stock-availability-source-for-the-online-shop]].
+2. Payment method for online orders → left open by the human, see [[ISS-001-payment-method-for-online-orders-unspecified]].
+3. Shipping to customers who moved away → answered: both collection and shipment are part of the online shop, as in the interview; what belongs to the public launch is left open, see [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].
+4. Stock availability source for the online shop → left open by the human, see [[ISS-003-stock-availability-source-for-the-online-shop]].
 
 ## Decisions in the opening round
 - The source distinguishes an enquiry (availability/title request, not a purchase) from an order; the human approved adding the domain term Enquiry as [[DT-004-enquiry]].

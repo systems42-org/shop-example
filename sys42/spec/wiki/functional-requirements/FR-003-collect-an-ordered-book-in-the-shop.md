@@ -75,4 +75,4 @@ None beyond the parent use case.
 - **Children:** rely on `parent:` backlinks.
 
 > [!note] Open points
-> - Shipping instead of collection: [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].
+> - Shipment is the alternative fulfilment option; launch scope of both: [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].

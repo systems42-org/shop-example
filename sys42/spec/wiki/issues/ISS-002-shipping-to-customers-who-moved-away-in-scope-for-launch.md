@@ -1,31 +1,32 @@
 ---
 id: ISS-002
 type: issue
-title: "Shipping to customers who moved away: in scope for launch?"
+title: "Launch scope of collection and shipment"
 status: open
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
 related: ["[[FR-002-order-a-chosen-book-online]]", "[[FR-003-collect-an-ordered-book-in-the-shop]]", "[[CTX-001-shop-example-online-shop]]"]
 tags: [issue]
-severity: major
+severity: minor
 kind: question
 category: scope
 raised-by: capture
-owner: [[STK-002-shop-owner]]
+owner: "[[STK-002-shop-owner]]"
 resolved: null
 ---
 
-# Shipping to customers who moved away: in scope for launch?
+# Launch scope of collection and shipment
 
-**What's unresolved.** Whether the online shop offers shipping at launch or only collection in the shop. The owner wants to send books to regular customers who have moved away and works out postage and packaging per shipment, but does not say whether that is part of the launch.
+**What's unresolved.** The online shop offers both fulfilment options — collection in the shop and shipment to the customer (postage and packaging calculated per shipment); this was decided in the closing round of [[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]. What remains open is which of the two belongs to the first public launch.
 
 **Affects.** [[FR-002-order-a-chosen-book-online]], [[FR-003-collect-an-ordered-book-in-the-shop]], [[CTX-001-shop-example-online-shop]].
 
-**Context / evidence.** [[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]: "A few regular customers have moved away by now. I'd like to be able to send them their books." and "I work out postage and packaging for each shipment."
+**Context / evidence.** [[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]: "A few regular customers have moved away by now. I'd like to be able to send them their books." and "I work out postage and packaging for each shipment." Closing round: both collection and shipment, as in the interview; launch scope left open.
 
 **Options.**
-1. Collection only at launch; shipping added later — smaller first release.
-2. Shipping from launch with per-shipment postage and packaging — serves moved-away regulars immediately.
+1. Launch with both collection and shipment.
+2. Launch with collection only; add shipment in a follow-up release.
+3. Launch with shipment only — unlikely, since most customers collect in the shop today.
 
 **Resolution.** Open.

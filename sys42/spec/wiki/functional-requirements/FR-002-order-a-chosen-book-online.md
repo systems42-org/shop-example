@@ -58,7 +58,7 @@ The buyer submits the order in the online shop.
 
 - *2a.* The book is not currently available → the shop can often order it from the book trade; the buyer is told as soon as it is in (availability source open: [[ISS-003-stock-availability-source-for-the-online-shop]]).
 - *1a.* Payment method is not yet decided ([[ISS-001-payment-method-for-online-orders-unspecified]]).
-- *1b.* Shipping instead of collection is not yet decided ([[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]]).
+- *1b.* Fulfilment by shipment instead of collection — both are offered; postage and packaging are calculated per shipment. Which of the two belongs to the public launch is open ([[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]]).
 
 ## Minimal guarantee
 
@@ -80,5 +80,5 @@ The order exists as a confirmed [[DT-003-order]] and the buyer has seen the conf
 
 > [!note] Open points
 > - Payment method: [[ISS-001-payment-method-for-online-orders-unspecified]].
-> - Shipping vs collection: [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].
+> - Launch scope of collection vs shipment: [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].
 > - Availability source: [[ISS-003-stock-availability-source-for-the-online-shop]].

@@ -27,6 +27,8 @@
 
 ## Diagrams
 
+- [[DIA-001-heutiger-ablauf-einer-buchanfrage]]: von der Anfrage bis zur Abholung, ohne Shop
+
 ## Functional requirements
 
 ## Quality requirements
@@ -40,7 +42,7 @@
 - [[CON-001-projektsprache-deutsch]]: Anforderungsseiten sind auf Deutsch geschrieben
 - [[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]: Speicherort von Bestelldaten und Sicherungen
 - [[CON-003-kundendaten-nach-dsgvo-verarbeiten]]: Verarbeitung von Kundendaten nach DSGVO
-- [[CON-004-dienstleister-mit-kundendaten-offenlegen]]: Dienstleister und Zweck sind bekannt
+- [[CON-004-dienstleister-mit-kundendaten-offenlegen]]: Dienstleister und Zweck stehen in einer Übersicht
 - [[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]: keine echten Bestelldaten in Entwicklung, Test und KI-Werkzeugen
 - [[CON-006-domain-und-wichtige-konten-laufen-auf-die-buchhandlung]]: keine Konten im Namen der Betreuung
 - [[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]: Freigabe nach eigener Probebestellung
@@ -75,8 +77,10 @@
 - [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: Aufgaben von STK-003 im Shop
 - [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: Bezahlung ist nicht geklärt
 - [[ISS-007-wohin-versendet-der-shop]]: Versandgebiet ist nicht geklärt
+- [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
 
 ## Sources
 
 - [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]: Ziele, Rahmen und Sorgen des Inhabers
+- [[SRC-002-haben-sie-mich-richtig-verstanden]]: Rückmeldung des Inhabers zum ersten Entwurf
 

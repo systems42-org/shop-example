@@ -5,7 +5,7 @@ title: Weniger Rückfragen vor einer Bestellung
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]"]
 related: ["[[STK-001-kaufer-in]]"]
 tags: [goal]
 stereotype: objective
@@ -26,7 +26,7 @@ horizon:
 
 - **Zweck.** Vor einer gewöhnlichen Bestellung sind seltener Rückfragen zu Titel, Adresse oder Abholung nötig.
 - **Nutzen.** [[STK-002-inhaber-in]] und [[STK-003-verkaufsmitarbeiter-in]] verbringen weniger Zeit mit Schriftverkehr. Im Laden bleibt mehr Zeit für Menschen, die eine Empfehlung suchen oder stöbern möchten.
-- **Messgröße.** Offen, siehe [[ISS-003-woran-messen-wir-weniger-ruckfragen]].
+- **Messgröße.** Offen, siehe [[ISS-003-woran-messen-wir-weniger-ruckfragen]]. Die Zahl der Rückfragen wurde bisher nicht gezählt.
 
 **Übergeordnetes Ziel.** Siehe `parent:`.
 

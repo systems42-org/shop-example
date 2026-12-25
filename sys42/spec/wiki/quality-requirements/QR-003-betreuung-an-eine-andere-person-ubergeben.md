@@ -5,7 +5,7 @@ title: Betreuung an eine andere Person übergeben
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]"]
 related: ["[[CON-006-domain-und-wichtige-konten-laufen-auf-die-buchhandlung]]", "[[STK-002-inhaber-in]]", "[[STK-004-technische-ansprechperson]]"]
 tags: [quality-requirement]
 dimensions: [maintainable, operable]

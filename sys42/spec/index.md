@@ -138,7 +138,7 @@
 - [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: Testumgebung oder spätere Umgebung
 - [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: neuer oder angepasster Bezahlvorgang
 - [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: Löschfrist für Name und Anschrift
-- [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: Zahl der Fehlversuche und Dauer für QR-006
+- [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: gelöst, 5 Fehlversuche, 15 Minuten, je Konto
 - [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: Testbetrieb von Payperback oder eigener Testdienst
 - [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: bezahlt, aber keine Bestellung
 - [[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]: Entwicklungskosten sind nicht beziffert
@@ -148,6 +148,7 @@
 - [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: Wunsch des Inhabers fehlt in der Abnahme
 - [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: ein Wort mit zwei Bedeutungen
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
+- [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: Zeitraum und Neubeginn der Zählung für QR-006
 
 ## Sources
 

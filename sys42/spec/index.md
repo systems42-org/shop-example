@@ -126,7 +126,7 @@
 - [[ISS-004-wie-schnell-mussen-bestellungen-nach-einem-ausfall-auffindba]]: gelöst, spätestens am nächsten Öffnungstag
 - [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: gelöst, Einsicht im MVP, Bearbeitung ab Release 4
 - [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: gelöst, online über Payperback vor der Bestellung
-- [[ISS-007-wohin-versendet-der-shop]]: Versandgebiet ist nicht geklärt
+- [[ISS-007-wohin-versendet-der-shop]]: gelöst, nur nach Österreich
 - [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
 - [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: Abbruch bei Payperback ist nicht geregelt
 - [[ISS-010-lasst-sich-der-warenkorb-andern]]: Mengen ändern und Titel entfernen
@@ -149,6 +149,8 @@
 - [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: ein Wort mit zwei Bedeutungen
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: Zeitraum und Neubeginn der Zählung für QR-006
+- [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
+- [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: Hinweis oder Prüfung bei der Anschrift
 
 ## Sources
 

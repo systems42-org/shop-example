@@ -16,7 +16,7 @@ diagram: generated
 
 **Diagramm.** _Projiziert_ aus den Datenflüssen (`flows:`) der externen Schnittstellen und den Kanten `provides:` und `receives:` der Benutzerrollen, hier nicht von Hand gepflegt.
 
-**Im Umfang.** Shop Example ist der Online-Shop der Buchhandlung Wiederkehr in Föhrenbrunn (Niederösterreich). Er nimmt Bestellungen ([[DT-003-bestellung]]) für bereits ausgesuchte Bücher entgegen, zeigt der bestellenden Person den Eingang und den weiteren Ablauf und stellt die Bestellungen der Buchhandlung zur Bearbeitung bereit. Bücher werden abgeholt oder zugeschickt.
+**Im Umfang.** Shop Example ist der Online-Shop der Buchhandlung Wiederkehr in Föhrenbrunn (Niederösterreich). Er nimmt Bestellungen ([[DT-003-bestellung]]) für bereits ausgesuchte Bücher entgegen, zeigt der bestellenden Person den Eingang und den weiteren Ablauf und stellt die Bestellungen der Buchhandlung zur Bearbeitung bereit. Bücher werden abgeholt oder innerhalb Österreichs zugeschickt ([[ISS-007-wohin-versendet-der-shop]]).
 
 **Im MVP** ([[RDM-001-mvp]]) bestellen Kund:innen als Gast zur Lieferung, und die Buchhandlung sieht Bestellungen nur ein. Noch nicht enthalten sind:
 - Katalog, Verfügbarkeit und Nachbestellung über einen Großhändler: [[RDM-002-grohandler]]
@@ -25,6 +25,7 @@ diagram: generated
 - Pflege und Freigabe des Sortiments ([[DT-006-sortiment]]) im Shop. Ein Release dafür ist nicht festgelegt.
 
 **Nicht im Umfang.**
+- Versand in andere Länder.
 - Persönliche Beratung und Stöbern. Beides bleibt im Laden.
 
 **Externe Schnittstellen.** [[EIF-001-payperback]] für die Bezahlung. Diese Nachbarn liegen außerhalb des Shops und sind nicht angebunden:
@@ -41,5 +42,5 @@ diagram: generated
 **Erläuterung.** Der erste Test zeigt, welche Angaben die Buchhandlung zwischen Shop, E-Mail und Kasse von Hand übertragen muss. Erst danach wird entschieden, ob ein Nachbar angebunden wird.
 
 > [!note] Offene Punkte
-> Wohin wird versendet? [[ISS-007-wohin-versendet-der-shop]]
+> Wie lange gilt der Versand nur nach Österreich? [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]
 > Prüft der Pilot die Übertragung von Hand? [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]

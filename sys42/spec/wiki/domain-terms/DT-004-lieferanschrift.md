@@ -30,4 +30,5 @@ relationships: []
 
 **Regeln.**
 - Ohne vollständige Lieferanschrift lässt der Shop keine Zahlung zu.
+- Die Lieferanschrift liegt in Österreich ([[ISS-007-wohin-versendet-der-shop]]).
 - Der Shop prüft nicht, ob es die Anschrift wirklich gibt.

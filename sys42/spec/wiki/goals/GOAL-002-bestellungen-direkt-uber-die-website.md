@@ -25,7 +25,7 @@ horizon: drei Monate nach dem Start
 > follows [[SMART]]
 
 - **Zweck.** Wer ein Buch ausgesucht hat, bestellt es direkt über die Website statt per Anruf, E-Mail oder Kontaktformular.
-- **Nutzen.** [[STK-001-kaufer-in]] kann auch abends bestellen und weiß gleich, dass die Bestellung eingegangen ist und wie es weitergeht. Weggezogene Stammkund:innen bekommen Bücher zugeschickt. [[STK-002-inhaber-in]] erhält Bestellungen statt Anfragen.
+- **Nutzen.** [[STK-001-kaufer-in]] kann auch abends bestellen und weiß gleich, dass die Bestellung eingegangen ist und wie es weitergeht. Weggezogene Stammkund:innen bekommen Bücher innerhalb Österreichs zugeschickt. [[STK-002-inhaber-in]] erhält Bestellungen statt Anfragen.
 - **Messgröße.** Zum Stichtag drei Monate nach dem Start gehen im Schnitt zehn Bestellungen pro Woche direkt über die Website ein. Gezählt werden die letzten vier vollständigen Wochen vor dem Stichtag ([[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung#Closing round|Antwort 4]]).
 
 **Übergeordnetes Ziel.** Siehe `parent:`.
@@ -37,4 +37,3 @@ horizon: drei Monate nach dem Start
 
 > [!note] Offene Punkte
 > Ab welchem Start zählen die drei Monate? [[ISS-013-welcher-start-ist-gemeint]]
-> Versandgebiet: [[ISS-007-wohin-versendet-der-shop]]

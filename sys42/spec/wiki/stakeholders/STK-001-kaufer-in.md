@@ -25,7 +25,7 @@ context-role:
 
 **Ausprägungen.**
 - **Langjährige Stammkund:innen:** kennen die Buchhandlung seit Jahren.
-- **Weggezogene Stammkund:innen:** sollen Bücher zugeschickt bekommen können.
+- **Weggezogene Stammkund:innen:** sollen Bücher innerhalb Österreichs zugeschickt bekommen können ([[ISS-007-wohin-versendet-der-shop]]).
 - **Zugezogene Familien:** suchen Geschenke oder Schulbücher. Viele arbeiten tagsüber in Wien und schreiben erst abends.
 
 **Ziele.**

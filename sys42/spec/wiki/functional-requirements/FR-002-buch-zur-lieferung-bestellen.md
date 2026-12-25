@@ -78,6 +78,7 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder 
 
 - [[QR-001-bekanntes-buch-allein-am-handy-bestellen]], [[QR-004-sortiment-am-handy-schnell-sichtbar]], [[QR-005-barrierefreier-bestellablauf]]
 - [[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]
+- Der Shop liefert nur an Anschriften in Österreich ([[ISS-007-wohin-versendet-der-shop]]).
 - Der Shop prüft nicht, ob es die Lieferanschrift wirklich gibt.
 
 ## Hierarchie
@@ -87,6 +88,6 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder 
 > [!note] Offene Punkte
 > Was geschieht bei einem Abbruch der Zahlung (Schritt 8)? [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]
 > Lässt sich der Warenkorb ändern (Schritt 3)? [[ISS-010-lasst-sich-der-warenkorb-andern]]
-> In welches Gebiet wird geliefert? [[ISS-007-wohin-versendet-der-shop]]
+> Wie erfährt die Kundschaft, dass der Shop nur nach Österreich liefert (Schritt 4)? [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]
 > Was geschieht bei Änderungen nach einer abgelehnten Zahlung (Schritt 8a)? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]
 > Was geschieht, wenn nach erfolgreicher Zahlung die Rückkehr zum Shop ausbleibt (Schritt 8)? [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]

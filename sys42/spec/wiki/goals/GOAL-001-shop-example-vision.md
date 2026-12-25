@@ -5,7 +5,7 @@ title: Shop Example vision
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
+sources: ["[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [goal]
 stereotype: vision
@@ -17,7 +17,7 @@ short-title:
 
 ## Vision
 
-For customers who would like to buy products online, Shop Example is a simple online shop in which they can find and order products.
+Buchhandlung Wiederkehr reaches customers who have already chosen a book, including in the evening and after moving away, through its online shop.
 
 > [!note] Open points
 > None.

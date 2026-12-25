@@ -5,7 +5,7 @@ title: Mobile ordering usability
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-bookseller-interview]]"]
+sources: ["[[SRC-001-bookseller-interview]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [quality-requirement]
 dimensions: [usable]

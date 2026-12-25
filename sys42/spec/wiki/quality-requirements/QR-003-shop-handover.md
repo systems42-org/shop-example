@@ -5,7 +5,7 @@ title: Shop handover
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-bookseller-interview]]"]
+sources: ["[[SRC-001-bookseller-interview]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [quality-requirement]
 dimensions: [maintainable]
@@ -28,3 +28,5 @@ testable: false
 - **Measure.** The exact handover process and responsibility for arranging a replacement remain open.
 
 **Applies to.** [[CTX-001-online-bookshop]].
+
+Whether handover must work without the previous support person remains open; see [[ISS-015-handover-without-previous-support]].

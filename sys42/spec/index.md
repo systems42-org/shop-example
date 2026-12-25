@@ -8,6 +8,9 @@
 
 ## Goals
 
+- [[GOAL-003-reduce-order-clarification]]
+- [[GOAL-004-preserve-time-for-advice]]
+
 - [[GOAL-001-shop-example-vision]]
 - [[GOAL-002-website-order-volume]]
 
@@ -23,6 +26,8 @@
 ## External interfaces
 
 ## Diagrams
+
+- [[DIA-001-current-book-enquiry-process]]
 
 ## Functional requirements
 
@@ -66,6 +71,12 @@
 
 ## Issues
 
+- [[ISS-011-confirmed-order-recovery-time]]
+- [[ISS-012-order-clarification-goal-measure]]
+- [[ISS-013-advice-time-goal-measure]]
+- [[ISS-014-provider-overview-data-categories]]
+- [[ISS-015-handover-without-previous-support]]
+
 - [[ISS-001-meaning-of-order-acknowledgement]]
 - [[ISS-002-initial-release-scope]]
 - [[ISS-003-shipment-charge-calculation]]
@@ -78,4 +89,6 @@
 - [[ISS-010-payment-methods]]
 
 ## Sources
+
+- [[index]]
 

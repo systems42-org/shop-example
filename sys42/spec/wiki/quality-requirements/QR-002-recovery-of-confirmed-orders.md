@@ -5,7 +5,7 @@ title: Recovery of confirmed orders
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-bookseller-interview]]"]
+sources: ["[[SRC-001-bookseller-interview]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [quality-requirement]
 dimensions: [reliable]
@@ -25,9 +25,9 @@ testable: false
 - **Stimulus.** The shop goes down after orders have been confirmed.
 - **Environment.** Normal operation.
 - **Response.** The shop can find previously confirmed orders after the outage.
-- **Measure.** The required recovery guarantee remains open.
+- **Measure.** No confirmed order is lost, including one confirmed immediately before an outage. Recovery time remains open; see [[ISS-011-confirmed-order-recovery-time]].
 
 **Applies to.** [[CTX-001-online-bookshop]].
 
 > [!note] Open points
-> Whether every confirmed order must be recoverable, including one confirmed immediately before an outage, remains open.
+> Recovery time remains open; see [[ISS-011-confirmed-order-recovery-time]].

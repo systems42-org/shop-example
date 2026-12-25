@@ -136,6 +136,12 @@
 - [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: the backup is a few seconds behind
 - [[ISS-019-what-does-the-pilot-use-for-test-payments]]: Payperback's test mode or a separate test service
 - [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]: number of failed attempts and length of the lock
+- [[ISS-021-what-happens-when-a-payment-succeeds-but-no-order-is-created]]: the customer does not return, or the order cannot be saved
+- [[ISS-022-which-price-applies-when-it-changes-during-the-payment]]: the start of the payment or the creation of the order
+- [[ISS-023-which-component-shows-the-range-to-customers]]: no building block has this task
+- [[ISS-024-what-runs-in-the-test-environment]]: components, and where the pilot runs
+- [[ISS-025-what-do-shop-range-and-trading-day-mean]]: terms without a definition
+- [[ISS-026-which-provenance-links-and-open-points-need-correcting]]: bookkeeping corrections from the inspection
 
 ## Sources
 

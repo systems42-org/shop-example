@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <style>@media (prefers-color-scheme: dark) { .bag { fill: #f2a07b; } }</style>
+  <mask id="opus" maskUnits="userSpaceOnUse" x="0" y="0" width="48" height="48"><path fill="#fff" d="M0 0h48v48H0z"/><path fill="#000" d="M22.7 25c-2.6-1.9-6.1-2.7-10.2-2.7v13.4c4.1 0 7.6.8 10.2 2.7zM25.3 25c2.6-1.9 6.1-2.7 10.2-2.7v13.4c-4.1 0-7.6.8-10.2 2.7z"/></mask>
+  <path class="bag" fill="#b04a22" fill-rule="evenodd" mask="url(#opus)" d="M15 15v-3a9 9 0 0 1 18 0v3h6l4 24a5 5 0 0 1-5 6H10a5 5 0 0 1-5-6l4-24zm6 0h6v-3a3 3 0 0 0-6 0z"/>
+</svg>

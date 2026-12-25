@@ -29,9 +29,9 @@ Shop und Bestellübersicht sollen mit möglichst wenigen Teilen betrieben werden
 
 ## Decision Drivers
 
-- [CON-002](../../constraints/CON-002-budgetrahmen.md): höchstens 50 Euro im Monat für Hosting und Software.
-- [RES-001](../../resources/RES-001-zeitbudget-betreiber.md): höchstens eine Stunde technische Pflege pro Woche.
-- [GOAL-004](../../goals/GOAL-004-genug-zeit-fur-beratung-im-laden.md): genug Zeit für Beratung im Laden.
+- [[CON-002-budgetrahmen|CON-002]]: höchstens 50 Euro im Monat für Hosting und Software.
+- [[RES-001-zeitbudget-betreiber|RES-001]]: höchstens eine Stunde technische Pflege pro Woche.
+- [[GOAL-004-genug-zeit-fur-beratung-im-laden|GOAL-004]]: genug Zeit für Beratung im Laden.
 
 ## Considered Options
 

@@ -29,9 +29,9 @@ Alle Daten sollen in einer Datei neben der Anwendung liegen, ohne eigenen Datenb
 
 ## Decision Drivers
 
-- [CON-002](../../constraints/CON-002-budgetrahmen.md): höchstens 50 Euro im Monat für Hosting und Software.
-- [RES-001](../../resources/RES-001-zeitbudget-betreiber.md): höchstens eine Stunde technische Pflege pro Woche.
-- [QR-001](../../quality-requirements/QR-001-wiederherstellbarkeit-bestatigter-bestellungen.md): Wiederherstellbarkeit bestätigter Bestellungen.
+- [[CON-002-budgetrahmen|CON-002]]: höchstens 50 Euro im Monat für Hosting und Software.
+- [[RES-001-zeitbudget-betreiber|RES-001]]: höchstens eine Stunde technische Pflege pro Woche.
+- [[QR-001-wiederherstellbarkeit-bestatigter-bestellungen|QR-001]]: Wiederherstellbarkeit bestätigter Bestellungen.
 
 ## Considered Options
 

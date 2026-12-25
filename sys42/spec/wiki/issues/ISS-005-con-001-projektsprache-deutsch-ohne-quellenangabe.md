@@ -18,9 +18,9 @@ resolved: null
 
 # CON-001 Projektsprache Deutsch ohne Quellenangabe
 
-**What's unresolved.** [CON-001](../../constraints/CON-001-projektsprache-deutsch.md) hat weder einen Eintrag in `sources:` noch eine `> [!assumption]`-Markierung. Die Projektsprache ist eine Team-Festlegung, die keiner erfassten Quelle entstammt.
+**What's unresolved.** [[CON-001-projektsprache-deutsch|CON-001]] hat weder einen Eintrag in `sources:` noch eine `> [!assumption]`-Markierung. Die Projektsprache ist eine Team-Festlegung, die keiner erfassten Quelle entstammt.
 
-**Affects.** [CON-001](../../constraints/CON-001-projektsprache-deutsch.md)
+**Affects.** [[CON-001-projektsprache-deutsch|CON-001]]
 
 **Context / evidence.** Inspect-Lauf 2026-12-25: `sources: []` und kein `> [!assumption]` im Body. Die Festlegung erfolgte beim Bootstrap, nicht aus einer Quelle.
 

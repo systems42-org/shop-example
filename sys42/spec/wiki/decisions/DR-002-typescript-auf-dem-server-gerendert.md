@@ -29,9 +29,9 @@ Die Anwendung soll am Handy schnell laden und barrierefrei bleiben. Eine reine B
 
 ## Decision Drivers
 
-- [QR-003](../../quality-requirements/QR-003-bestellung-am-handy-ohne-hilfe.md): Bestellung am Handy ohne Hilfe.
-- [QR-004](../../quality-requirements/QR-004-sortiment-am-handy-schnell-sichtbar.md): Sortiment am Handy schnell sichtbar.
-- [QR-005](../../quality-requirements/QR-005-barrierefreier-bestellablauf.md): barrierefreier Bestellablauf.
+- [[QR-003-bestellung-am-handy-ohne-hilfe|QR-003]]: Bestellung am Handy ohne Hilfe.
+- [[QR-004-sortiment-am-handy-schnell-sichtbar|QR-004]]: Sortiment am Handy schnell sichtbar.
+- [[QR-005-barrierefreier-bestellablauf|QR-005]]: barrierefreier Bestellablauf.
 
 ## Considered Options
 

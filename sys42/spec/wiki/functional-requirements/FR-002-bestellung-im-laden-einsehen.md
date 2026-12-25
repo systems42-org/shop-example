@@ -4,7 +4,7 @@ type: functional-requirement
 title: Bestellung im Laden einsehen
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [functional-requirement]
@@ -31,7 +31,7 @@ Der Buchhändler findet die Angaben für den Versand einer bestätigten Bestellu
 
 ## Voraussetzungen
 
-Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen. Beide haben jeweils ein eigenes Konto mit Passwort; ein gemeinsames Konto gibt es nicht. Nach mehreren Fehlversuchen wird die Anmeldung vorübergehend gesperrt; Schwelle und Dauer sind offen: [[ISS-012-schwelle-und-dauer-der-anmeldesperre]].
+Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen. Beide haben jeweils ein eigenes Konto mit Passwort; ein gemeinsames Konto gibt es nicht. Nach fünf Fehlversuchen wird die Anmeldung für das betroffene Konto 15 Minuten lang gesperrt: [[ISS-012-schwelle-und-dauer-der-anmeldesperre]].
 
 ## Hauptablauf
 
@@ -48,4 +48,5 @@ Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die 
 Die Angaben für den Versand sind einsehbar. Änderungen an Bestellungen sind im MVP nicht vorgesehen.
 
 > [!note] Offene Punkte
+> Der Zählzeitraum für Fehlversuche und der Zeitpunkt, zu dem der Zähler zurückgesetzt wird, sind offen.
 > Wie die Meldung bei Anmeldefehlern aussieht, ist offen: [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].

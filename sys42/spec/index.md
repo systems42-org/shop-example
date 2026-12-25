@@ -113,6 +113,8 @@
 - [ISS-002 Zugriffsschutz auf Bestelldaten ungeklärt](wiki/issues/ISS-002-zugriffsschutz-auf-bestelldaten-ungeklart.md)
 - [ISS-003 Datenstandort Sicherungsspeicher Finnland vs. Inland](wiki/issues/ISS-003-datenstandort-sicherungsspeicher-finnland-vs-inland.md)
 - [ISS-004 Restrisiko: Verlust der letzten Bestellung bei Ausfall in der Übertragungsverzögerung](wiki/issues/ISS-004-restrisiko-verlust-der-letzten-bestellung-bei-ausfall-in-der.md)
+- [ISS-005 CON-001 Projektsprache Deutsch ohne Quellenangabe](wiki/issues/ISS-005-con-001-projektsprache-deutsch-ohne-quellenangabe.md)
+- [ISS-006 DT-002 Warenkorb ohne Quellenangabe](wiki/issues/ISS-006-dt-002-warenkorb-ohne-quellenangabe.md)
 
 ## Sources
 

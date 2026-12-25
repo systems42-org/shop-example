@@ -41,7 +41,7 @@ Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die 
 
 ## Erweiterungen
 
-- *1a.* Die Anmeldung schlägt fehl: Der Zugang wird verweigert. Siehe [[SRC-003-mvp-briefing-fur-shop-example#Closing round]].
+- *1a.* Die Anmeldung schlägt fehl: Der Zugang wird verweigert. Bei unbekanntem Namen oder falschem Passwort zeigt der Shop dieselbe Meldung: „Name oder Passwort stimmt nicht.“ Siehe [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].
 
 ## Erfolgsgarantie
 
@@ -49,4 +49,4 @@ Die Angaben für den Versand sind einsehbar. Änderungen an Bestellungen sind im
 
 > [!note] Offene Punkte
 > Der Zählzeitraum für Fehlversuche und der Zeitpunkt, zu dem der Zähler zurückgesetzt wird, sind offen.
-> Wie die Meldung bei Anmeldefehlern aussieht, ist offen: [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].
+> Die Meldung während einer Kontosperre ist offen.

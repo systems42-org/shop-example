@@ -4,7 +4,7 @@ type: quality-requirement
 title: Sortiment am Handy schnell anzeigen
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
 related: []
 tags: [quality-requirement]
@@ -19,9 +19,9 @@ testable: false
 
 - **Quelle:** Kundschaft.
 - **Stimulus:** Eine Person ruft das Sortiment auf.
-- **Umgebung:** Handy im 4G-Mobilfunknetz. Gerät und Netzbedingungen werden vor dem Test festgelegt und dokumentiert.
+- **Umgebung:** Mittelklasse-Handy mit einem festen 4G-Profil im Browser. Amina Hodžić legt Gerät und Profil vor dem Test fest und dokumentiert sie. Siehe [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].
 - **Reaktion:** Das Sortiment ist sichtbar und bedienbar.
 - **Maß:** Höchstens zwei Sekunden ab dem Aufruf.
 
 > [!note] Offene Punkte
-> Testgerät und konkrete 4G-Bedingungen sind noch festzulegen: [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].
+> Das konkrete Testgerät und 4G-Profil sind vor dem Test noch festzulegen.

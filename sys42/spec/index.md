@@ -91,7 +91,7 @@
 
 - [DN-001 Virtueller Server in Wien](wiki/deployment-nodes/DN-001-virtueller-server-in-wien.md)
 - [DN-002 Testumgebung](wiki/deployment-nodes/DN-002-testumgebung.md)
-- [DN-003 Sicherungsspeicher in Finnland](wiki/deployment-nodes/DN-003-sicherungsspeicher-in-finnland.md)
+- [DN-003 Sicherungsspeicher in Österreich](wiki/deployment-nodes/DN-003-sicherungsspeicher-in-oesterreich.md)
 - [DN-004 Domain und Überwachung](wiki/deployment-nodes/DN-004-domain-und-uberwachung.md)
 
 ## Crosscutting concepts

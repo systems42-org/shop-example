@@ -13,7 +13,7 @@ parent:
 hosts: [BB-001, BB-002, BB-003, BB-004, BB-005]
 connects:
   - {to: "[[EIF-001-zahlungsdienst-payperback]]", protocol: "HTTPS", note: "über Webserver und Zahlungsanbindung"}
-  - {to: "[[DN-003-sicherungsspeicher-in-finnland]]", protocol: "Litestream", note: "laufende Übertragung der Datenbankänderungen"}
+  - {to: "[[DN-003-sicherungsspeicher-in-oesterreich]]", protocol: "Litestream", note: "laufende Übertragung der Datenbankänderungen"}
 technology: kleiner virtueller Server
 decisions: [DR-001, DR-002, DR-003]
 state: current

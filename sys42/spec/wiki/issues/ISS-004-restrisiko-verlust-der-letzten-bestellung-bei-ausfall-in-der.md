@@ -20,7 +20,7 @@ resolved: null
 
 **What's unresolved.** Die Litestream-Übertragung in den Sicherungsspeicher ist um wenige Sekunden verzögert. Fällt der Server genau in dieser Zeit aus, kann die letzte Bestellung fehlen. Ob dieses Restrisiko getragen oder ausgeschlossen wird, hat niemand entschieden.
 
-**Affects.** [[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]], [[DN-001-virtueller-server-in-wien]], [[DN-003-sicherungsspeicher-in-finnland]]
+**Affects.** [[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]], [[DN-001-virtueller-server-in-wien]], [[DN-003-sicherungsspeicher-in-oesterreich]]
 
 **Context / evidence.** [[SRC-004-technisches-konzept-fur-shop-example]]: „Die Übertragung ist um wenige Sekunden verzögert. Fällt der Server genau in dieser Zeit aus, kann die letzte Bestellung fehlen.“
 

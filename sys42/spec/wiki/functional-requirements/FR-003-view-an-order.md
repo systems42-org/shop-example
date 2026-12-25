@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[RDM-001-mvp]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-016-what-messages-does-the-order-overview-show]]", "[[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]"]
+related: ["[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[RDM-001-mvp]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-016-what-messages-does-the-order-overview-show]]", "[[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]", "[[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -57,7 +57,7 @@ The shop owner wants to see which orders have come in.
 
 - *1a.* The [[STK-003-sales-assistant]] signs in instead of the shop owner → the flow continues at step 2 in the same way.
 - *1b.* The sign-in is incorrect → the shop refuses access and shows no orders. The use case ends.
-- *1c.* Several sign-ins have failed → the shop locks sign-in temporarily.
+- *1c.* Five sign-ins to one account have failed → the shop locks sign-in to this account for 15 minutes. Other accounts are not affected.
 
 ## Minimal guarantee
 
@@ -77,5 +77,5 @@ The shop owner has all details needed for shipping.
 
 > [!note] Open points
 > - The messages after an incorrect sign-in and for an empty order overview: [[ISS-016-what-messages-does-the-order-overview-show]].
-> - The number of failed sign-ins and the length of the lock: [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]].
+> - The period over which failed sign-ins are counted, and when the counter is reset: [[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]].
 > - Processing orders in the shop comes with [[RDM-004-collection-and-order-processing]].

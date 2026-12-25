@@ -5,7 +5,7 @@ title: Order
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
 related: []
 tags: [domain-term]
 aliases: []
@@ -17,7 +17,7 @@ stereotype:
 
 # Order
 
-**Definition.** The record of a purchase request that has been submitted.
+**Definition.** In the MVP, the record of a purchase request created after successful payment.
 
 > [!note] Open points
-> Agreement on this definition remains open.
+> Later release semantics remain open.

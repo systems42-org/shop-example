@@ -28,4 +28,4 @@ resolved: null
 1. Je ein kurzer Hinweis: die Buchhandlung erkennt, was los ist.
 2. Keine eigene Vorgabe: die Umsetzung entscheidet.
 
-**Entscheidung.** Teilweise entschieden von [[STK-004-technische-ansprechperson]]: Bei falschem Namen und bei falschem Passwort zeigt der Shop dieselbe Meldung „Name oder Passwort stimmt nicht.“ Er verrät nicht, was davon falsch war. Die Meldung während einer Sperre und der Hinweis bei leerer Übersicht sind offen.
+**Entscheidung.** Teilweise entschieden von [[STK-004-technische-ansprechperson]]: Bei falschem Namen und bei falschem Passwort zeigt der Shop dieselbe Meldung „Name oder Passwort stimmt nicht.“ Er verrät nicht, was davon falsch war. Der Wortlaut gilt ohne den Zusatz, wie es weitergeht, den [[CC-003-fehlermeldungen]] vorsieht. Die Meldung während einer Sperre und der Hinweis bei leerer Übersicht sind offen.

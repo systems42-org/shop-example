@@ -22,7 +22,7 @@ resolved: null
 
 **Betrifft.** [[DT-008-bezahlvorgang]], [[FR-002-buch-zur-lieferung-bestellen]], [[BB-002-warenkorb-und-bestellung]], [[RS-001-warenkorb-bezahlen]]
 
-**Kontext / Belege.** Laut [[SRC-004-technisches-konzept-fur-shop-example]] bleibt der Bezahlvorgang nach einer Ablehnung offen, und eine neue Zahlung ist möglich. Änderungen am Inhalt nennt die Quelle nicht. Ob sich der Warenkorb überhaupt ändern lässt, ist ebenfalls offen ([[ISS-010-lasst-sich-der-warenkorb-andern]]).
+**Kontext / Belege.** Laut [[SRC-004-technisches-konzept-fur-shop-example]] bleibt der Bezahlvorgang nach einer Ablehnung offen, und eine neue Zahlung ist möglich. Änderungen am Inhalt nennt die Quelle nicht. Im Warenkorb lassen sich Mengen ändern und Bücher entfernen ([[ISS-010-lasst-sich-der-warenkorb-andern]]).
 
 **Optionen.**
 1. Ein neuer Bezahlvorgang beginnt, der alte wird geschlossen: Jede Zahlung passt zu genau einem festen Inhalt. Das ist die Empfehlung.

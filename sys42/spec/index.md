@@ -129,7 +129,7 @@
 - [[ISS-007-wohin-versendet-der-shop]]: gelöst, nur nach Österreich
 - [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
 - [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: Abbruch bei Payperback ist nicht geregelt
-- [[ISS-010-lasst-sich-der-warenkorb-andern]]: Mengen ändern und Titel entfernen
+- [[ISS-010-lasst-sich-der-warenkorb-andern]]: gelöst, Mengen ändern und Bücher entfernen
 - [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: teilweise entschieden, offen sind Sperre und leere Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: teilweise entschieden, offen sind Zahl der Messungen und Umfang des Sortiments
 - [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
@@ -151,6 +151,7 @@
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: Zeitraum und Neubeginn der Zählung für QR-006
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: Hinweis oder Prüfung bei der Anschrift
+- [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: Obergrenze im Warenkorb
 
 ## Sources
 

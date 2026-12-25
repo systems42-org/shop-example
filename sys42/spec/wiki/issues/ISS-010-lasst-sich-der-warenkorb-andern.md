@@ -2,18 +2,18 @@
 id: ISS-010
 type: issue
 title: Lässt sich der Warenkorb ändern?
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-002-warenkorb]]"]
+related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-002-warenkorb]]", "[[ISS-032-gibt-es-eine-hochstmenge-je-titel]]"]
 tags: [issue]
 severity: minor
 kind: ambiguity
 category: requirements
 raised-by: agent
 owner: "[[STK-002-inhaber-in]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 # Lässt sich der Warenkorb ändern?
@@ -28,4 +28,4 @@ resolved: null
 1. Ja: Fehler lassen sich vor der Bestellung korrigieren.
 2. Nein: der Warenkorb dient nur zur Kontrolle, das MVP wird kleiner.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: [[STK-001-kaufer-in]] kann im Warenkorb Mengen ändern und Bücher entfernen. Ob es eine Höchstmenge gibt, bleibt offen: [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]

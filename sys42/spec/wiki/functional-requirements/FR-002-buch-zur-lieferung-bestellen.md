@@ -62,6 +62,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 ## Extensions
 
 - *1a.* Der Titel fehlt im Sortiment → Der Shop weist darauf hin, dass der Titel im Pilot nicht angeboten wird. Der Warenkorb bleibt unverändert. Weiter mit Schritt 1, oder der Ablauf endet ohne Bestellung.
+- *3a.* Menge oder Buch im Warenkorb stimmt nicht → [[STK-001-kaufer-in]] ändert die Menge oder entfernt das Buch ([[ISS-010-lasst-sich-der-warenkorb-andern]]). Weiter mit Schritt 3.
 - *4a.* Der Warenkorb ist leer → Der Shop lässt keine Bestellung zu und weist darauf hin. Weiter mit Schritt 1.
 - *4b.* Die Lieferanschrift ist unvollständig → Der Shop nennt die fehlenden Angaben und lässt die Zahlung erst zu, wenn sie ergänzt sind. Weiter mit Schritt 4.
 - *8a.* [[EIF-001-payperback]] lehnt die Zahlung ab → Der Shop zeigt die Ablehnung an und behält Warenkorb und Lieferanschrift. Es entsteht keine Bestellung. Weiter mit Schritt 6, oder der Ablauf endet ohne Bestellung.
@@ -87,7 +88,7 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder 
 
 > [!note] Offene Punkte
 > Was geschieht bei einem Abbruch der Zahlung (Schritt 8)? [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]
-> Lässt sich der Warenkorb ändern (Schritt 3)? [[ISS-010-lasst-sich-der-warenkorb-andern]]
+> Gibt es eine Höchstmenge je Titel (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
 > Wie erfährt die Kundschaft, dass der Shop nur nach Österreich liefert (Schritt 4)? [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]
 > Was geschieht bei Änderungen nach einer abgelehnten Zahlung (Schritt 8a)? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]
 > Was geschieht, wenn nach erfolgreicher Zahlung die Rückkehr zum Shop ausbleibt (Schritt 8)? [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]

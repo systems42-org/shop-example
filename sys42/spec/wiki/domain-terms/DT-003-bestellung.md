@@ -4,7 +4,7 @@ type: domain-term
 title: Bestellung
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
 related: [DT-004, DT-007, DT-008, EIF-001, FR-001]
 tags: [domain-term]
@@ -24,7 +24,7 @@ attributes:
   - {name: Lieferanschrift, type: '[[DT-007-lieferanschrift]]', multiplicity: '1', identifier: false}
 relationships:
   - {to: '[[DT-007-lieferanschrift]]', label: enthält, kind: composition, multiplicity: '1'}
-  - {to: '[[DT-008-bestellbestatigung]]', label: wird angezeigt als, kind: association, multiplicity: '0..1'}
+  - {to: '[[DT-008-eingangsbestatigung]]', label: wird angezeigt als, kind: association, multiplicity: '0..1'}
 ---
 
 # Bestellung

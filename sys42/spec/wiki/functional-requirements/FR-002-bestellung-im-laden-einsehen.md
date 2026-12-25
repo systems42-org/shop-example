@@ -4,7 +4,7 @@ type: functional-requirement
 title: Bestellung im Laden einsehen
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
 related: [STK-002, STK-003, DT-003, CTX-001]
 tags: [functional-requirement]
@@ -32,7 +32,7 @@ use-case-scope: '[[CTX-001-online-shop-der-buchhandlung]]'
 
 ## Rationale
 
-Die Bestellübersicht enthält Kundendaten; der Buchhändler und seine Verkaufskraft müssen nach der Bestellbestätigung alle Versandangaben einsehen können, ohne die Kundin erneut kontaktieren zu müssen ([[GOAL-003-weniger-ruckfragen-pro-bestellung]]).
+Die Bestellübersicht enthält Kundendaten; der Buchhändler und seine Verkaufskraft müssen nach der Eingangsbestätigung alle Versandangaben einsehen können, ohne die Kundin erneut kontaktieren zu müssen ([[GOAL-003-weniger-ruckfragen-pro-bestellung]]).
 
 ## Stakeholders & interests
 
@@ -52,7 +52,7 @@ Der Buchhändler öffnet am Ladencomputer die Bestellübersicht.
 
 1. Der Buchhändler meldet sich am Ladencomputer an.
 2. Er öffnet die Bestellübersicht.
-3. Ab der Bestellbestätigung findet er dort die Bestellung ([[DT-003-bestellung]]) mit allen Angaben für den Versand: Bestellnummer, Zeitpunkt, Titel mit Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift ([[DT-007-lieferanschrift]]).
+3. Ab der Eingangsbestätigung findet er dort die Bestellung ([[DT-003-bestellung]]) mit allen Angaben für den Versand: Bestellnummer, Zeitpunkt, Titel mit Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift ([[DT-007-lieferanschrift]]).
 
 ## Extensions
 

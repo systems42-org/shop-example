@@ -4,9 +4,9 @@ type: issue
 title: Ist die Eingangsbestätigung bereits Kaufabschluss?
 status: open
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [DT-003, DT-004]
+related: [DT-003, DT-004, DT-008, DT-009]
 tags: [issue]
 severity: major
 kind: question
@@ -28,4 +28,4 @@ resolved: null
 1. Eingangsbestätigung = Kaufabschluss — der Kaufvertrag entsteht mit dem Eingang der Bestellung.
 2. Kaufabschluss erst bei Bearbeitung im Laden — die Bestätigung ist nur eine Empfangsbestätigung.
 
-**Resolution.** Offen.
+**Resolution.** Offen — vor dem Go-live ([[RDM-003-go-live]]) zu klären. Begriffsklärung vom 2026-12-25 (in [[ISS-004-restrisiko-verlust-der-letzten-bestellung-bei-ausfall-in-der]] festgehalten): Die [[DT-008-eingangsbestatigung]] ist nur die Empfangsanzeige ohne Lieferzusage; die [[DT-009-bestellannahme]] ist die verbindliche Lieferzusage. Offen bleibt, ob die Eingangsbestätigung bzw. eine sofort eingezogene Zahlung rechtlich bereits Kaufabschluss/Annahme ist.

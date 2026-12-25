@@ -4,7 +4,7 @@ type: context
 title: Online-Shop der Buchhandlung
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
 related: [STK-001, STK-002, STK-003, STK-004, EIF-001, FR-001, FR-002]
 tags: [context]
@@ -21,7 +21,7 @@ user roles' `provides:`/`receives:` edges; not hand-maintained here.
 
 **Out of scope.**
 - Der Ladenbetrieb selbst (Verkauf, Kasse, Zurücklage, persönliche Beratung) gehört zum Umfeld, nicht zum System.
-- Im MVP ([[RDM-001-mvp]]) zusätzlich: Pflege und Freigabe des Sortiments im Shop (Titel und Preise werden von außen eingespielt, der Shop hat dafür keine eigene Funktion), Kundenkonten (Bestellung nur als Gast), Bestellbestätigung per E-Mail (nur Anzeige im Shop, [[DT-008-bestellbestatigung]]), Behandlung ausbleibender Payperback-Rückmeldungen (erst ab Go-live, [[RDM-003-go-live]]) sowie alles aus den Releases [[RDM-002-grohandler]], [[RDM-003-go-live]] und [[RDM-004-abholung-und-bestellbearbeitung]].
+- Im MVP ([[RDM-001-mvp]]) zusätzlich: Pflege und Freigabe des Sortiments im Shop (Titel und Preise werden von außen eingespielt, der Shop hat dafür keine eigene Funktion), Kundenkonten (Bestellung nur als Gast), Eingangsbestätigung per E-Mail (nur Anzeige im Shop, [[DT-008-eingangsbestatigung]]), Behandlung ausbleibender Payperback-Rückmeldungen (erst ab Go-live, [[RDM-003-go-live]]) sowie alles aus den Releases [[RDM-002-grohandler]], [[RDM-003-go-live]] und [[RDM-004-abholung-und-bestellbearbeitung]].
 - Die genaue Abgrenzung zu E-Mail und Kasse ist noch offen und folgt mit einer späteren Quelle.
 
 **External interfaces.**

@@ -4,9 +4,9 @@ type: functional-requirement
 title: Bestellung aufgeben
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [STK-001, EIF-001, DT-003, DT-008, QR-003, QR-004, QR-005]
+related: [STK-001, EIF-001, DT-003, DT-008, DT-009, QR-003, QR-004, QR-005]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -55,7 +55,7 @@ Die Kundin legt das Buch in den Warenkorb und startet die Bestellung als Gast.
 3. Sie bestellt als Gast, ohne Kundenkonto, und gibt die vollständige Lieferanschrift ([[DT-007-lieferanschrift]]) ein.
 4. Der Shop zeigt den Gesamtbetrag; er besteht aus den Buchpreisen und einer festen Versandpauschale von 5 EUR je Bestellung (Attribut der [[DT-003-bestellung]]).
 5. Die Kundin startet die Zahlung; der Shop übergibt den angezeigten Gesamtbetrag an den Zahlungsdienst Payperback ([[EIF-001-zahlungsdienst-payperback]]).
-6. Payperback meldet Erfolg. Erst jetzt entsteht die Bestellung ([[DT-003-bestellung]]); der Shop zeigt der Kundin sofort eine Bestellbestätigung ([[DT-008-bestellbestatigung]]) mit Bestellnummer und Versandzusage.
+6. Payperback meldet Erfolg. Erst jetzt entsteht die Bestellung ([[DT-003-bestellung]]); der Shop zeigt der Kundin sofort eine Eingangsbestätigung ([[DT-008-eingangsbestatigung]]) mit Bestellnummer — ohne Versandzusage, Text: „Danke für Ihre Bestellung! Sie ist gut bei uns angekommen. Wir kümmern uns persönlich darum.“
 
 ## Extensions
 
@@ -70,7 +70,7 @@ Bei abgelehnter Zahlung bleibt der Warenkorb mit Lieferanschrift erhalten; es en
 
 ## Success guarantee
 
-Nach erfolgreicher Zahlung über Payperback existiert genau eine Bestellung mit Bestellnummer, Zeitpunkt, Titeln mit Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift; die Kundin sieht sofort die Bestellbestätigung mit Bestellnummer und Versandzusage. Spätere Preisänderungen wirken sich nicht auf bestehende Bestellungen aus.
+Nach erfolgreicher Zahlung über Payperback existiert genau eine Bestellung mit Bestellnummer, Zeitpunkt, Titeln mit Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und Lieferanschrift; die Kundin sieht sofort die Eingangsbestätigung mit Bestellnummer und dem festen Text aus Schritt 6 — ohne Versandzusage. Spätere Preisänderungen wirken sich nicht auf bestehende Bestellungen aus.
 
 ## Special requirements
 
@@ -85,4 +85,4 @@ Nach erfolgreicher Zahlung über Payperback existiert genau eine Bestellung mit 
 - **Children:** rely on `parent:` backlinks.
 
 > [!note] Open points
-> Ob die Bestellbestätigung rechtlich bereits Kaufabschluss ist, ist ungeklärt ([[ISS-001-ist-die-eingangsbestatigung-bereits-kaufabschluss]]).
+> Ob die Eingangsbestätigung rechtlich bereits Kaufabschluss ist — bzw. ob eine sofort eingezogene Zahlung bereits als [[DT-009-bestellannahme]] gilt — ist ungeklärt ([[ISS-001-ist-die-eingangsbestatigung-bereits-kaufabschluss]]) und vor dem Go-live zu klären.

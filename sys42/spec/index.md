@@ -9,7 +9,8 @@
 - [DT-005 Zurücklage](wiki/domain-terms/DT-005-zurucklage.md)
 - [DT-006 Versand](wiki/domain-terms/DT-006-versand.md)
 - [DT-007 Lieferanschrift](wiki/domain-terms/DT-007-lieferanschrift.md)
-- [DT-008 Bestellbestätigung](wiki/domain-terms/DT-008-bestellbestatigung.md)
+- [DT-008 Eingangsbestätigung](wiki/domain-terms/DT-008-eingangsbestatigung.md)
+- [DT-009 Bestellannahme](wiki/domain-terms/DT-009-bestellannahme.md)
 
 ## Goals
 

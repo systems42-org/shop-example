@@ -5,8 +5,8 @@ title: Shop owner
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[GOAL-002-regular-orders-through-the-website]]", "[[GOAL-003-fewer-follow-up-messages-per-order]]", "[[STK-003-sales-assistant]]", "[[STK-004-technical-contact-person]]", "[[ISS-006-does-the-sales-assistant-process-online-orders]]", "[[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[GOAL-002-regular-orders-through-the-website]]", "[[GOAL-003-fewer-follow-up-messages-per-order]]", "[[STK-003-sales-assistant]]", "[[STK-004-technical-contact-person]]", "[[ISS-006-does-the-sales-assistant-process-online-orders]]", "[[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]", "[[FR-003-view-an-order]]", "[[RDM-001-mvp]]"]
 tags: [stakeholder]
 aliases: [Bookseller]
 translations: {}
@@ -35,4 +35,4 @@ context-role:
 - The domain and hosting were under the account of a former website maintainer, and getting the access details took weeks.
 - He wants to know which contracts the shop has and who to turn to if something goes down.
 
-**Interactions.** Not yet described by a functional requirement.
+**Interactions.** [[FR-003-view-an-order]]. The shop owner also decides which books the [[RDM-001-mvp]] offers.

@@ -5,8 +5,8 @@ title: How quickly must the customer see that the order was received?
 status: open
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[QR-002-immediate-feedback-after-ordering]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[QR-002-immediate-feedback-after-ordering]]", "[[FR-002-order-a-book]]", "[[RDM-003-go-live]]"]
 tags: [issue]
 severity: minor
 kind: question
@@ -18,11 +18,13 @@ resolved: null
 
 # How quickly must the customer see that the order was received?
 
-**What's unresolved.** The time limit that makes "straight away" testable, and the channel for the feedback.
+**What's unresolved.** The time limit that makes "straight away" testable. The channel in the MVP is settled: the confirmation appears in the shop.
 
 **Affects.** [[QR-002-immediate-feedback-after-ordering]]
 
 **Context / evidence.** The owner says "straight away" and names no time or channel. Source: [[SRC-001-interview-with-the-owner-of-a-small-bookshop]].
+
+The order confirmation appears immediately and only in the shop in the MVP. Confirmation by email comes with [[RDM-003-go-live]]. Source: [[SRC-003-mvp-brief-for-shop-example]].
 
 **Options.**
 1. On screen within 5 seconds and by email within 5 minutes. Customers can check later, but an email service gets customer data.

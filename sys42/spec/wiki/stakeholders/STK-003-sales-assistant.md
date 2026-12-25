@@ -5,8 +5,8 @@ title: Sales assistant
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[STK-002-shop-owner]]", "[[ISS-006-does-the-sales-assistant-process-online-orders]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[STK-002-shop-owner]]", "[[ISS-006-does-the-sales-assistant-process-online-orders]]", "[[FR-003-view-an-order]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
@@ -14,7 +14,7 @@ role: Sales in the bookshop
 influence:
 interest:
 provides: []
-receives: []
+receives: [orders]
 nature: person
 context-role:
 ---
@@ -25,4 +25,4 @@ context-role:
 
 **Goals.** The source names none.
 
-**Interactions.** Whether the sales assistant processes online orders is open, see [[ISS-006-does-the-sales-assistant-process-online-orders]]. Not yet described by a functional requirement.
+**Interactions.** Views online orders after signing in ([[FR-003-view-an-order]]). Whether the sales assistant also processes them is open, see [[ISS-006-does-the-sales-assistant-process-online-orders]].

@@ -1,0 +1,31 @@
+---
+id: RDM-003
+type: roadmap-entry
+title: Go-live
+status: draft
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[RDM-002-wholesaler]]", "[[RDM-004-collection-and-order-processing]]", "[[EIF-001-payperback]]", "[[CON-006-launch-only-after-a-test-by-the-shop-owner]]", "[[ISS-013-what-shipping-fee-applies-after-the-mvp]]"]
+tags: [roadmap-entry]
+kind: deliverable
+release-key:
+target-date:
+responsible:
+targets:
+  - {to: "[[FR-001-buy-a-chosen-book]]"}
+uses: []
+---
+
+# Go-live
+
+**Deliverable.** The public launch: the shop opens to real customers. It follows [[RDM-002-wholesaler]] and brings:
+
+- live mode for payment through [[EIF-001-payperback]], including the handling of missing responses,
+- order confirmation by email,
+- cancellation,
+- the necessary legal texts.
+
+The launch conditions are in [[CON-006-launch-only-after-a-test-by-the-shop-owner]].
+
+This entry is an outlook that extends [[FR-001-buy-a-chosen-book]]. Its requirements and date are not set yet.

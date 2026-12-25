@@ -2,10 +2,10 @@
 id: ISS-005
 type: issue
 title: How long may recovery after an outage take?
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
 related: ["[[QR-003-confirmed-orders-survive-an-outage]]", "[[RES-003-monthly-budget-for-technical-support]]"]
 tags: [issue]
 severity: major
@@ -13,7 +13,7 @@ kind: question
 category: requirements
 raised-by: agent
 owner: "[[STK-002-shop-owner]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 # How long may recovery after an outage take?
@@ -28,4 +28,4 @@ resolved: null
 1. By the end of the next trading day. This is realistic for one contact person within the support budget.
 2. Within a few hours. This needs an on-call agreement that may exceed the support budget.
 
-**Resolution.** Open.
+**Resolution.** By the next trading day at the latest ([[SRC-003-mvp-brief-for-shop-example|SRC-003, closing round 10]]). See [[QR-003-confirmed-orders-survive-an-outage]].

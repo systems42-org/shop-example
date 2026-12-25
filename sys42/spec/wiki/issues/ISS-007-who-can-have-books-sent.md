@@ -5,8 +5,8 @@ title: Who can have books sent?
 status: open
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
-related: ["[[STK-001-customer]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[STK-001-customer]]", "[[FR-002-order-a-book]]", "[[DT-006-delivery-address]]"]
 tags: [issue]
 severity: major
 kind: question
@@ -23,6 +23,8 @@ resolved: null
 **Affects.** [[STK-001-customer]]
 
 **Context / evidence.** The owner would like to send books to a few regular customers who have moved away. Other customers are not mentioned. Source: [[SRC-001-interview-with-the-owner-of-a-small-bookshop]].
+
+In the MVP, customers order as guests, and all orders are delivered. The delivery address has no country. Source: [[SRC-003-mvp-brief-for-shop-example]].
 
 **Options.**
 1. Every customer, within Austria. No special treatment of regular customers is needed.

@@ -4,8 +4,10 @@
 
 - [[DT-001-book]]: a title that the bookshop offers for sale
 - [[DT-002-basket]]: books and quantities selected before ordering
-- [[DT-003-order]]: the record of a submitted purchase request
+- [[DT-003-order]]: a purchase recorded after successful payment
 - [[DT-004-enquiry]]: a question to the bookshop about a book, before any order
+- [[DT-005-order-item]]: one book in an order, with quantity and unit price
+- [[DT-006-delivery-address]]: where the bookshop sends an order
 
 ## Goals
 
@@ -22,7 +24,11 @@
 
 ## Context
 
+- [[CTX-001-shop-example-context]]: scope, user roles and neighbouring systems of the online shop
+
 ## External interfaces
+
+- [[EIF-001-payperback]]: payment service with a test mode and a live mode
 
 ## Diagrams
 
@@ -30,12 +36,19 @@
 
 ## Functional requirements
 
+- [[FR-001-buy-a-chosen-book]]: the whole path from the phone to the bookshop computer
+  - [[FR-002-order-a-book]]: from the range to the order confirmation, including payment
+  - [[FR-003-view-an-order]]: the bookshop team finds all details needed for shipping
+
 ## Quality requirements
 
 - [[QR-001-ordering-a-known-book-without-help]]: customers order on a phone on their own
 - [[QR-002-immediate-feedback-after-ordering]]: customers know straight away that the order has been received
 - [[QR-003-confirmed-orders-survive-an-outage]]: confirmed orders can be found after the online shop goes down
 - [[QR-004-handover-to-another-technical-contact-person]]: access details, data and a short guide are to hand
+- [[QR-005-range-usable-quickly-on-a-phone]]: at most 2 seconds on 4G
+- [[QR-006-accessible-ordering-process]]: WCAG 2.2, level AA
+- [[QR-007-orders-visible-only-to-the-bookshop-team]]: only after signing in
 
 ## Constraints
 
@@ -57,6 +70,11 @@
 
 ## Roadmap
 
+- [[RDM-001-mvp]]: pilot with made-up orders and test payments
+- [[RDM-002-wholesaler]]: catalogue, availability and ordering through a book wholesaler
+- [[RDM-003-go-live]]: the public launch, with live payment
+- [[RDM-004-collection-and-order-processing]]: collection from the bookshop and processing orders in the shop
+
 ## Building blocks
 
 ## Solution strategy
@@ -71,20 +89,25 @@
 
 ## Issues
 
-- [[ISS-001-what-does-the-shop-promise-straight-after-ordering]]: also: when does an order count as confirmed
-- [[ISS-002-how-do-customers-pay]]: payment methods for collection and shipping
+- [[ISS-001-what-does-the-shop-promise-straight-after-ordering]]: resolved: the books will be sent, once the payment has succeeded
+- [[ISS-002-how-do-customers-pay]]: open for collection only
 - [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]: metric and target are missing
 - [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]: the time limit for "straight away"
-- [[ISS-005-how-long-may-recovery-after-an-outage-take]]: the time limit for finding orders again
+- [[ISS-005-how-long-may-recovery-after-an-outage-take]]: resolved: by the next trading day
 - [[ISS-006-does-the-sales-assistant-process-online-orders]]: only the shop owner, or both
 - [[ISS-007-who-can-have-books-sent]]: which customers, and to which countries
 - [[ISS-008-does-the-online-shop-replace-the-current-website]]: who looks after opening hours and contact form
-- [[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]: only stock or also titles to order in
+- [[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]: resolved: a chosen selection, later the wholesaler's catalogue
 - [[ISS-010-may-service-providers-process-customer-data-outside-austria]]: providers other than those storing order data
 - [[ISS-011-who-keeps-the-overview-of-service-providers]]: and when it must be ready
-- [[ISS-012-when-does-the-phone-trial-take-place]]: before or after the launch
+- [[ISS-012-when-does-the-phone-trial-take-place]]: before the launch, open whether passing it is a condition
+- [[ISS-013-what-shipping-fee-applies-after-the-mvp]]: the flat fee applies to the MVP only
+- [[ISS-014-how-do-customers-find-a-book-in-the-range]]: search or list only
+- [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
+- [[ISS-016-what-messages-does-the-order-overview-show]]: after an incorrect sign-in, and without orders
 
 ## Sources
 
 - [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]: interview with Georg Navratil, owner of Buchhandlung Wiederkehr
 - [[SRC-002-have-you-understood-me-correctly]]: feedback by email from Georg Navratil on the first draft
+- [[SRC-003-mvp-brief-for-shop-example]]: product brief by Miriam Steinbacher, with the MVP and an outlook on three releases

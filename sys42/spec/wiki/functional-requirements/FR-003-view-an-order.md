@@ -56,7 +56,7 @@ The shop owner wants to see which orders have come in.
 ## Extensions
 
 - *1a.* The [[STK-003-sales-assistant]] signs in instead of the shop owner → the flow continues at step 2 in the same way.
-- *1b.* The sign-in is incorrect → the shop refuses access and shows no orders. The use case ends.
+- *1b.* The sign-in is incorrect → the shop refuses access, shows no orders and says "Name or password is incorrect." It does not reveal which of them was wrong. The use case ends.
 - *1c.* Five sign-ins to one account have failed → the shop locks sign-in to this account for 15 minutes. Other accounts are not affected.
 
 ## Minimal guarantee
@@ -76,6 +76,6 @@ The shop owner has all details needed for shipping.
 - **Parent:** see `parent:`.
 
 > [!note] Open points
-> - The messages after an incorrect sign-in and for an empty order overview: [[ISS-016-what-messages-does-the-order-overview-show]].
+> - The message while sign-in is locked and the note for an empty order overview: [[ISS-016-what-messages-does-the-order-overview-show]].
 > - The period over which failed sign-ins are counted, and when the counter is reset: [[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]].
 > - Processing orders in the shop comes with [[RDM-004-collection-and-order-processing]].

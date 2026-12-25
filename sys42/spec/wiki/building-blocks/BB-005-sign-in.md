@@ -28,8 +28,10 @@ Checks who may open the [[BB-004-order-overview]].
 ## Interfaces
 
 - Accepts an account and its password. The [[STK-002-shop-owner]] and the [[STK-003-sales-assistant]] each have their own account.
+- After an incorrect sign-in, says "Name or password is incorrect." and does not reveal which of them was wrong.
 - Locks sign-in to an account for 15 minutes after 5 failed attempts. Other accounts are not affected.
 
 ## Open issues
 
+- [[ISS-016-what-messages-does-the-order-overview-show]]
 - [[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]

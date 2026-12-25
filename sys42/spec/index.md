@@ -131,7 +131,7 @@
 - [[ISS-013-what-shipping-fee-applies-after-the-mvp]]: the flat fee applies to the MVP only
 - [[ISS-014-how-do-customers-find-a-book-in-the-range]]: search or list only
 - [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
-- [[ISS-016-what-messages-does-the-order-overview-show]]: after an incorrect sign-in, and without orders
+- [[ISS-016-what-messages-does-the-order-overview-show]]: while sign-in is locked, and without orders
 - [[ISS-017-where-are-the-backups-stored]]: resolved: in Austria only
 - [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: the backup is a few seconds behind
 - [[ISS-019-what-does-the-pilot-use-for-test-payments]]: Payperback's test mode or a separate test service

@@ -4,7 +4,7 @@ type: deployment-node
 title: Server in Wien
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [deployment-node]
@@ -26,4 +26,4 @@ superseded-by:
 
 Ein virtueller Server in einem Wiener Rechenzentrum betreibt Anwendung und Webserver für die verschlüsselte Verbindung. Die getrennte Testumgebung läuft auf demselben Server mit eigener Datenbank und Payperback-Testdienst. Kosten laut Konzept: 12 Euro im Monat.
 
-Domain und Überwachung kosten laut Konzept zusammen 6 Euro im Monat. Bei einem Ausfall erhält die technische Ansprechpartnerin eine Nachricht. Alle Konten und Verträge laufen auf die Buchhandlung. Der beschriebene Vorschlag kostet insgesamt 22 Euro monatlich; die tatsächlichen Kosten hängen von [[ISS-010-standort-des-sicherungsspeichers]] ab.
+Domain und Überwachung kosten laut Konzept zusammen 6 Euro im Monat. Bei einem Ausfall erhält die technische Ansprechpartnerin eine Nachricht. Alle Konten und Verträge laufen auf die Buchhandlung. Mit dem [[DN-002-sicherungsspeicher]] in Österreich betragen die geplanten Gesamtkosten 37 Euro im Monat. Siehe [[ISS-010-standort-des-sicherungsspeichers]].

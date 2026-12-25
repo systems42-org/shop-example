@@ -4,7 +4,7 @@ type: deployment-node
 title: Sicherungsspeicher
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
+updated: 2026-12-25
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: []
 tags: [deployment-node]
@@ -24,4 +24,4 @@ superseded-by:
 
 ## Purpose
 
-Das Konzept sieht Objektspeicher in Finnland für 4 Euro im Monat vor; ein vergleichbarer Speicher in Österreich kostet laut Konzept 19 Euro. Der Standort ist wegen [[CON-002-bestelldaten-und-sicherungen-in-osterreich]] noch zu entscheiden: [[ISS-010-standort-des-sicherungsspeichers]].
+Der geplante Objektspeicher liegt in Österreich und kostet 19 Euro im Monat. Damit erfüllt er [[CON-002-bestelldaten-und-sicherungen-in-osterreich]]. Die Standortentscheidung steht in [[ISS-010-standort-des-sicherungsspeichers]].

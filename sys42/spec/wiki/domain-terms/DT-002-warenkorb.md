@@ -4,8 +4,8 @@ type: domain-term
 title: Warenkorb
 status: draft
 created: 2026-12-24
-updated: 2026-12-24
-sources: []
+updated: 2026-12-25
+sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]', '[[SRC-004-technisches-konzept-fur-shop-example]]']
 related: []
 tags: [domain-term]
 aliases: []

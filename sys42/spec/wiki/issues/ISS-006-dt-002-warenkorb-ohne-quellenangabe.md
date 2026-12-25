@@ -2,7 +2,7 @@
 id: ISS-006
 type: issue
 title: DT-002 Warenkorb ohne Quellenangabe
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: []
@@ -13,7 +13,7 @@ kind: gap
 category: provenance
 raised-by: Inspect
 owner:
-resolved: null
+resolved: 2026-12-25
 ---
 
 # DT-002 Warenkorb ohne Quellenangabe
@@ -28,4 +28,4 @@ resolved: null
 1. `> [!assumption]` im Body von DT-002 ergänzen — der Warenkorb ist eine Modellierungsentscheidung, keine quellengestützte Aussage.
 2. Quelle nachtragen, falls der Warenkorb in einer Quelle explizit erwähnt wird.
 
-**Resolution.** Offen.
+**Resolution.** Option 2 — Quellen nachgetragen. Der Begriff „Warenkorb" ist in [[SRC-003-mvp-briefing-fur-shop-example]] (Bestellablauf: „legt das Buch in den Warenkorb", „Warenkorb ist leer") und [[SRC-004-technisches-konzept-fur-shop-example]] (Baustein „Warenkorb und Bestellung") explizit belegt; [[DT-002-warenkorb]] trägt beide Quellen in `sources:`. Die Prämisse des Issues (Begriff käme in keiner Quelle vor) war damit nicht zutreffend. Entschieden am 2026-12-25.

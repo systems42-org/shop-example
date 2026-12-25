@@ -54,7 +54,7 @@ The bookshop owner wants to inspect a confirmed order.
 
 ## Extensions
 
-Access is limited to Georg Navratil and Emre Aksoy after sign-in. Failed sign-in denies access; the message remains open, see [[ISS-022-failed-sign-in-message]].
+Access is limited to Georg Navratil and Emre Aksoy after sign-in. If the name or password is incorrect, the shop denies access and shows “Name or password is incorrect.” The message does not reveal which credential was incorrect. See [[ISS-022-failed-sign-in-message]].
 
 ## Minimal guarantee
 

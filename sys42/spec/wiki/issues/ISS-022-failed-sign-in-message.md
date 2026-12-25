@@ -2,7 +2,7 @@
 id: ISS-022
 type: issue
 title: Failed sign-in message
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
@@ -13,7 +13,7 @@ kind: question
 category:
 raised-by:
 owner: "[[STK-002-bookshop-owner]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 
@@ -25,4 +25,4 @@ resolved: null
 
 **Context / evidence.** [[SRC-003-mvp-brief-for-shop-example]]. Access is denied; the message was deferred.
 
-**Resolution.** Open.
+**Resolution.** Amina Hodžić decided that the shop shows “Name or password is incorrect.” when either the name or password is incorrect, without revealing which one.

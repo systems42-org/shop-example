@@ -5,8 +5,8 @@ title: Bestellungen direkt über die Website
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]"]
-related: []
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]"]
 tags: [goal]
 stereotype: objective
 beneficiary: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]"]
@@ -36,5 +36,5 @@ horizon: drei Monate nach dem Start
 - **Umgesetzt durch:** projiziert aus den funktionalen Anforderungen, die dieses Ziel nennen.
 
 > [!note] Offene Punkte
-> Bezahlung: [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]
+> Ab welchem Start zählen die drei Monate? [[ISS-013-welcher-start-ist-gemeint]]
 > Versandgebiet: [[ISS-007-wohin-versendet-der-shop]]

@@ -5,8 +5,8 @@ title: Wohin versendet der Shop?
 status: open
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[CTX-001-kontext-shop-example]]", "[[GOAL-002-bestellungen-direkt-uber-die-website]]", "[[STK-001-kaufer-in]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[CTX-001-kontext-shop-example]]", "[[GOAL-002-bestellungen-direkt-uber-die-website]]", "[[STK-001-kaufer-in]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-004-lieferanschrift]]"]
 tags: [issue]
 severity: minor
 kind: gap
@@ -22,7 +22,7 @@ resolved: null
 
 **Betrifft.** [[CTX-001-kontext-shop-example]], [[GOAL-002-bestellungen-direkt-uber-die-website]], [[STK-001-kaufer-in]]
 
-**Kontext / Belege.** [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]] möchte weggezogenen Stammkund:innen Bücher zuschicken, nennt aber kein Versandgebiet. Porto und Verpackung werden pro Sendung kalkuliert.
+**Kontext / Belege.** [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]] möchte weggezogenen Stammkund:innen Bücher zuschicken, nennt aber kein Versandgebiet. Porto und Verpackung werden pro Sendung kalkuliert. [[SRC-003-mvp-briefing-fur-shop-example]] nennt eine Versandpauschale von 5 EUR je Bestellung, aber weder ein Versandgebiet noch ein Land in der Lieferanschrift. Die Frage gilt auch für das MVP.
 
 **Optionen.**
 1. Nur Österreich: einheitlicheres Porto, Stammkund:innen im Ausland sind ausgeschlossen.

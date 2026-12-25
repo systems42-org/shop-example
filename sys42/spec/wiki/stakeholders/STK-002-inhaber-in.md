@@ -5,8 +5,8 @@ title: Inhaber:in
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[STK-003-verkaufsmitarbeiter-in]]", "[[STK-004-technische-ansprechperson]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[STK-003-verkaufsmitarbeiter-in]]", "[[STK-004-technische-ansprechperson]]", "[[FR-003-eingegangene-bestellung-einsehen]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}

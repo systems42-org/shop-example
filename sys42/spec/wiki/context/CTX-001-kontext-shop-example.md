@@ -5,8 +5,8 @@ title: Kontext Shop Example
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -18,10 +18,16 @@ diagram: generated
 
 **Im Umfang.** Shop Example ist der Online-Shop der Buchhandlung Wiederkehr in Föhrenbrunn (Niederösterreich). Er nimmt Bestellungen für bereits ausgesuchte Bücher entgegen, zeigt der bestellenden Person den Eingang und den weiteren Ablauf und stellt die Bestellungen der Buchhandlung zur Bearbeitung bereit. Bücher werden abgeholt oder zugeschickt.
 
+**Im MVP** ([[RDM-001-mvp]]) bestellen Kund:innen als Gast zur Lieferung, und die Buchhandlung sieht Bestellungen nur ein. Noch nicht enthalten sind:
+- Katalog, Verfügbarkeit und Nachbestellung über einen Großhändler: [[RDM-002-grohandler]]
+- Echtbetrieb der Zahlung, Bestellbestätigung per E-Mail, Storno, Rechtstexte und ausbleibende Rückmeldungen von Payperback: [[RDM-003-go-live]]
+- Abholung im Laden und Bearbeitung von Bestellungen: [[RDM-004-abholung-und-bestellbearbeitung]]
+- Pflege und Freigabe des Sortiments im Shop. Ein Release dafür ist nicht festgelegt.
+
 **Nicht im Umfang.**
 - Persönliche Beratung und Stöbern. Beides bleibt im Laden.
 
-**Externe Schnittstellen.** Keine festgelegt. Diese Nachbarn liegen außerhalb des Shops:
+**Externe Schnittstellen.** [[EIF-001-payperback]] für die Bezahlung. Diese Nachbarn liegen außerhalb des Shops und sind nicht angebunden:
 - Geschäftspostfach für E-Mails
 - Kasse
 - Titelsuche im Buchhandel
@@ -29,12 +35,10 @@ diagram: generated
 
 **Benutzerrollen.**
 - [[STK-001-kaufer-in]]: bestellt und erhält eine Rückmeldung.
-- [[STK-002-inhaber-in]]: bearbeitet Onlinebestellungen am Ladencomputer.
+- [[STK-002-inhaber-in]]: sieht Onlinebestellungen am Ladencomputer ein und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
+- [[STK-003-verkaufsmitarbeiter-in]]: sieht Onlinebestellungen mit denselben Rechten ein und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
 
 **Erläuterung.** Der erste Test zeigt, welche Angaben die Buchhandlung zwischen Shop, E-Mail und Kasse von Hand übertragen muss. Erst danach wird entschieden, ob ein Nachbar angebunden wird.
 
 > [!note] Offene Punkte
-> Bearbeitet auch [[STK-003-verkaufsmitarbeiter-in]] Onlinebestellungen? [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]
-> Wie und wann wird bezahlt? [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]
 > Wohin wird versendet? [[ISS-007-wohin-versendet-der-shop]]
-> Was sagt der Shop mit einer Bestellung zu? [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]

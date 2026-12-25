@@ -5,8 +5,8 @@ title: Technische Ansprechperson
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[STK-002-inhaber-in]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
@@ -21,9 +21,9 @@ context-role: none
 
 # Technische Ansprechperson
 
-**Kurzbild.** Die feste Ansprechperson der Buchhandlung für den Shop. Sie bespricht mit [[STK-002-inhaber-in]], was der Shop können soll, baut ihn und kümmert sich nach dem Start um die Technik. Die Rolle ist noch nicht besetzt.
+**Kurzbild.** Die feste Ansprechperson der Buchhandlung für den Shop. Sie bespricht mit [[STK-002-inhaber-in]], was der Shop können soll, baut ihn und kümmert sich nach dem Start um die Technik. Amina Hodžić hat diese Rolle ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 9]]). Für den Pilot spielt Amina Hodžić das [[DT-006-sortiment]] mit Preisen ein.
 
-**Ziele.** Offen, solange die Rolle nicht besetzt ist.
+**Ziele.** Offen.
 
 **Rahmen der Zusammenarbeit.**
 - Sie darf KI verwenden.

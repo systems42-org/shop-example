@@ -5,16 +5,16 @@ title: Käufer:in
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[GOAL-001-vision-shop-example]]", "[[STK-002-inhaber-in]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[GOAL-001-vision-shop-example]]", "[[STK-002-inhaber-in]]", "[[FR-002-buch-zur-lieferung-bestellen]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
 role:
 influence:
 interest:
-provides: [Bestellung]
-receives: [Rückmeldung zum Eingang und zum weiteren Ablauf]
+provides: [Bestellung mit Lieferanschrift]
+receives: [Bestellbestätigung mit Bestellnummer und Versandzusage]
 nature: person
 context-role:
 ---

@@ -4,7 +4,11 @@
 
 - [[DT-001-buch]]: Buch, das der Shop zum Verkauf anbietet
 - [[DT-002-warenkorb]]: vor der Bestellung ausgewählte Bücher und Mengen
-- [[DT-003-bestellung]]: Aufzeichnung einer abgeschickten Kaufanfrage
+- [[DT-003-bestellung]]: bezahlter und bestätigter Kauf von Büchern
+- [[DT-004-lieferanschrift]]: Pflichtangaben für den Versand
+- [[DT-005-bestellposition]]: Titel in einer Bestellung mit Menge und Einzelpreis
+- [[DT-006-sortiment]]: alle Bücher, die der Shop anbietet
+- [[DT-007-bestellubersicht]]: Ansicht der Buchhandlung auf bestätigte Bestellungen
 
 ## Goals
 
@@ -16,8 +20,8 @@
 
 - [[STK-001-kaufer-in]]: Person, die ein ausgesuchtes Buch online bestellen möchte
 - [[STK-002-inhaber-in]]: führt die Buchhandlung, entscheidet und bearbeitet Bestellungen
-- [[STK-003-verkaufsmitarbeiter-in]]: hilft an drei Tagen pro Woche im Verkauf
-- [[STK-004-technische-ansprechperson]]: baut und betreut den Shop, noch nicht besetzt
+- [[STK-003-verkaufsmitarbeiter-in]]: hilft im Verkauf und sieht Onlinebestellungen ein
+- [[STK-004-technische-ansprechperson]]: baut und betreut den Shop
 
 ## Context
 
@@ -25,17 +29,26 @@
 
 ## External interfaces
 
+- [[EIF-001-payperback]]: Zahlungsdienst, im MVP nur im Testbetrieb
+
 ## Diagrams
 
 - [[DIA-001-heutiger-ablauf-einer-buchanfrage]]: von der Anfrage bis zur Abholung, ohne Shop
 
 ## Functional requirements
 
+- [[FR-001-ausgesuchtes-buch-online-kaufen]]: Kite, vom Sortiment bis zur Übergabe an die Buchhandlung
+- [[FR-002-buch-zur-lieferung-bestellen]]: Sea, als Gast bestellen und über Payperback bezahlen
+- [[FR-003-eingegangene-bestellung-einsehen]]: Sea, Angaben für den Versand am Ladencomputer finden
+
 ## Quality requirements
 
 - [[QR-001-bekanntes-buch-allein-am-handy-bestellen]]: drei Testpersonen bestellen ohne Hilfe am Handy
-- [[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]: bestätigte Bestellungen überstehen einen Ausfall
+- [[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]: bestätigte Bestellungen sind spätestens am nächsten Öffnungstag wieder da
 - [[QR-003-betreuung-an-eine-andere-person-ubergeben]]: Zugänge, Daten und Anleitung liegen für einen Wechsel bereit
+- [[QR-004-sortiment-am-handy-schnell-sichtbar]]: in höchstens 2 Sekunden im 4G-Netz
+- [[QR-005-barrierefreier-bestellablauf]]: WCAG 2.2, Stufe AA
+- [[QR-006-bestellubersicht-nur-fur-berechtigte]]: nur Inhaber:in und Verkaufsmitarbeiter:in nach Anmeldung
 
 ## Constraints
 
@@ -56,6 +69,11 @@
 
 ## Roadmap
 
+- [[RDM-001-mvp]]: Pilot mit erfundenen Bestellungen, Abnahme in drei Punkten
+- [[RDM-002-grohandler]]: Katalog, Verfügbarkeit und Nachbestellung, Ausblick
+- [[RDM-003-go-live]]: Öffnung für echte Kundschaft, Ausblick
+- [[RDM-004-abholung-und-bestellbearbeitung]]: Abholung und Bearbeitung im Shop, Ausblick
+
 ## Building blocks
 
 ## Solution strategy
@@ -70,17 +88,22 @@
 
 ## Issues
 
-- [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]: Eingangsbestätigung oder verbindliche Zusage
+- [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]: gelöst, sofortige Versandzusage im MVP
 - [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]: Verarbeitungsort bei Dienstleistern
 - [[ISS-003-woran-messen-wir-weniger-ruckfragen]]: Messgröße für GOAL-003 fehlt
-- [[ISS-004-wie-schnell-mussen-bestellungen-nach-einem-ausfall-auffindba]]: Frist für QR-002 fehlt
-- [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: Aufgaben von STK-003 im Shop
-- [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: Bezahlung ist nicht geklärt
+- [[ISS-004-wie-schnell-mussen-bestellungen-nach-einem-ausfall-auffindba]]: gelöst, spätestens am nächsten Öffnungstag
+- [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: gelöst, Einsicht im MVP, Bearbeitung ab Release 4
+- [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: gelöst, online über Payperback vor der Bestellung
 - [[ISS-007-wohin-versendet-der-shop]]: Versandgebiet ist nicht geklärt
 - [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
+- [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: Abbruch bei Payperback ist nicht geregelt
+- [[ISS-010-lasst-sich-der-warenkorb-andern]]: Mengen ändern und Titel entfernen
+- [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: falsche Anmeldung und leere Übersicht
+- [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: Gerät und Bedingungen für QR-004
+- [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
 
 ## Sources
 
 - [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]: Ziele, Rahmen und Sorgen des Inhabers
 - [[SRC-002-haben-sie-mich-richtig-verstanden]]: Rückmeldung des Inhabers zum ersten Entwurf
-
+- [[SRC-003-mvp-briefing-fur-shop-example]]: Umfang, Qualität, Abnahme und Releases des MVP

@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
-related: ["[[STK-002-inhaber-in]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]"]
+related: ["[[STK-002-inhaber-in]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[ISS-013-welcher-start-ist-gemeint]]"]
 tags: [constraint]
 category: organizational
 ---

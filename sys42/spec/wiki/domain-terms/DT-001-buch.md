@@ -5,16 +5,28 @@ title: Buch
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]"]
-related: []
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[DT-006-sortiment]]"]
 tags: [domain-term]
 aliases: [Produkt]
 translations: {}
 bounded-context:
 agreed: false
-stereotype:
+stereotype: entity
+parent: []
+attributes:
+  - {name: ISBN, type: Text, multiplicity: "1", identifier: true}
+  - {name: Titel, type: Text, multiplicity: "1"}
+  - {name: Autor, type: Text, multiplicity: "1"}
+  - {name: Preis, type: Betrag in EUR, multiplicity: "1"}
+relationships: []
+source-of-truth:
 ---
 
 # Buch
 
 **Definition.** Ein Buch, das der Shop zum Verkauf anbietet. Andere Artikel verkauft er nicht ([[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung#Closing round|Antwort 3]]).
+
+**Identität.** Die ISBN identifiziert ein Buch.
+
+**Attribute.** Der Preis enthält die Mehrwertsteuer.

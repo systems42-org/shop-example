@@ -1,0 +1,31 @@
+---
+id: ISS-009
+type: issue
+title: Was geschieht bei einem Abbruch der Zahlung?
+status: open
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
+related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[EIF-001-payperback]]", "[[RDM-003-go-live]]"]
+tags: [issue]
+severity: major
+kind: gap
+category: requirements
+raised-by: agent
+owner: "[[STK-002-inhaber-in]]"
+resolved: null
+---
+
+# Was geschieht bei einem Abbruch der Zahlung?
+
+**Was offen ist.** Was zeigt der Shop, wenn [[STK-001-kaufer-in]] die Zahlung bei Payperback abbricht, und was bleibt erhalten?
+
+**Betrifft.** [[FR-002-buch-zur-lieferung-bestellen]], [[EIF-001-payperback]], [[RDM-003-go-live]]
+
+**Kontext / Belege.** [[SRC-003-mvp-briefing-fur-shop-example]] regelt Erfolg und Ablehnung. Ausbleibende Rückmeldungen behandelt der Shop erst ab [[RDM-003-go-live]]. Einen Abbruch nennt die Quelle nicht.
+
+**Optionen.**
+1. Ein von Payperback gemeldeter Abbruch wirkt wie eine Ablehnung: Warenkorb und Lieferanschrift bleiben, es entsteht keine Bestellung.
+2. Ein Abbruch gilt als ausbleibende Rückmeldung: der Shop behandelt ihn erst ab [[RDM-003-go-live]].
+
+**Entscheidung.** Offen.

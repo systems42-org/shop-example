@@ -33,3 +33,4 @@ testable: true
 > [!note] Offene Punkte
 > Welcher Start ist gemeint? [[ISS-013-welcher-start-ist-gemeint]]
 > Darf die letzte Bestellung vor einem Ausfall fehlen? [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]
+> Wer stellt den Shop wieder her, und wann ist diese Person erreichbar? [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]

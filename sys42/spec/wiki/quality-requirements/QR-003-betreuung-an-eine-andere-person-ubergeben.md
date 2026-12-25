@@ -31,4 +31,4 @@ testable: true
 **Spannungen.** Keine bekannt.
 
 > [!note] Offene Punkte
-> Keine.
+> Wie und wann wird die Übergabe geprüft? [[ISS-024-woran-erkennen-wir-eine-gelungene-ubergabe-der-betreuung]]

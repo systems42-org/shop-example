@@ -1,0 +1,31 @@
+---
+id: ISS-025
+type: issue
+title: Gilt die Barrierefreiheit auch für die Bezahlseite?
+status: open
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
+related: ["[[QR-005-barrierefreier-bestellablauf]]", "[[EIF-001-payperback]]", "[[DN-006-payperback-testdienst]]", "[[FR-002-buch-zur-lieferung-bestellen]]"]
+tags: [issue]
+severity: minor
+kind: ambiguity
+category: requirements
+raised-by: agent
+owner: "[[STK-002-inhaber-in]]"
+resolved: null
+---
+
+# Gilt die Barrierefreiheit auch für die Bezahlseite?
+
+**Was offen ist.** Muss auch die Bezahlseite von Payperback WCAG 2.2, Stufe AA erfüllen?
+
+**Betrifft.** [[QR-005-barrierefreier-bestellablauf]], [[EIF-001-payperback]], [[DN-006-payperback-testdienst]], [[FR-002-buch-zur-lieferung-bestellen]]
+
+**Kontext / Belege.** [[QR-005-barrierefreier-bestellablauf]] gilt laut [[SRC-003-mvp-briefing-fur-shop-example]] für den gesamten Bestellablauf. Laut [[SRC-004-technisches-konzept-fur-shop-example]] führt der Ablauf über die Bezahlseite von [[EIF-001-payperback]]. Auf diese Seite hat der Shop keinen Einfluss. Im Pilot kann sie vom selbst betriebenen [[DN-006-payperback-testdienst]] stammen.
+
+**Optionen.**
+1. Ja: Ein Nachweis von Payperback gehört zur Auswahl des Dienstes. Der ganze Ablauf ist abgedeckt.
+2. Nein: [[QR-005-barrierefreier-bestellablauf]] gilt nur für die Seiten des Shops, und die Ausnahme steht dort. Die Buchhandlung kann alle geprüften Seiten selbst ändern.
+
+**Entscheidung.** Offen.

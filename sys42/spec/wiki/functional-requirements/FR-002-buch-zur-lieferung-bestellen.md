@@ -89,3 +89,4 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder 
 > Lässt sich der Warenkorb ändern (Schritt 3)? [[ISS-010-lasst-sich-der-warenkorb-andern]]
 > In welches Gebiet wird geliefert? [[ISS-007-wohin-versendet-der-shop]]
 > Was geschieht bei Änderungen nach einer abgelehnten Zahlung (Schritt 8a)? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]
+> Was geschieht, wenn nach erfolgreicher Zahlung die Rückkehr zum Shop ausbleibt (Schritt 8)? [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]

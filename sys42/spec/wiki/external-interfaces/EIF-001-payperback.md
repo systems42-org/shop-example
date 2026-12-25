@@ -31,3 +31,5 @@ flows:
 
 > [!note] Offene Punkte
 > Wo darf Payperback Kundendaten verarbeiten? [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]
+> Was geschieht bei einem Abbruch der Zahlung? [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]
+> Läuft der Pilot über den Testbetrieb oder den Testdienst? [[ISS-020-womit-lauft-die-zahlung-im-pilot]]

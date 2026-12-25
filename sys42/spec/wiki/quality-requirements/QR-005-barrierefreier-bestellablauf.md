@@ -31,4 +31,4 @@ testable: true
 **Spannungen.** Keine bekannt.
 
 > [!note] Offene Punkte
-> Keine.
+> Gilt die Anforderung auch für die Bezahlseite? [[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]

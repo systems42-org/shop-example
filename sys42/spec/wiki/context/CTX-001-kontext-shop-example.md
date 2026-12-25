@@ -42,3 +42,4 @@ diagram: generated
 
 > [!note] Offene Punkte
 > Wohin wird versendet? [[ISS-007-wohin-versendet-der-shop]]
+> Prüft der Pilot die Übertragung von Hand? [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]

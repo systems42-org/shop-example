@@ -1,7 +1,7 @@
 Copyright (c) 2026 systems42 contributors
 
-This repository is the Shop Example, a Systems42 specification wiki. It is
-licensed in two parts.
+This branch holds one line of the Shop Example, a Systems42 specification
+wiki. It is licensed in two parts.
 
 Code, under the MIT License (LICENSE-MIT):
 - sys42/method/scripts/, sys42/dashboard.sh
@@ -12,3 +12,7 @@ https://creativecommons.org/licenses/by-sa/4.0/): the specification
 (sys42/spec/), the Markdown files at the top level and the Systems42 method
 files (sys42/method/ apart from scripts/, sys42/custom/, .agents/). Systems42
 builds on req42 and arc42, which are CC BY-SA 4.0 as well.
+
+Not covered by these licences:
+- sys42/.obsidian/plugins/terminal/: a plugin by another author, see
+  sys42/method/LICENSE.

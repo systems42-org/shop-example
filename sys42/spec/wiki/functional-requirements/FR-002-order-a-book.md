@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[FR-003-view-an-order]]", "[[DT-001-book]]", "[[DT-002-basket]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-002-immediate-feedback-after-ordering]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[RDM-001-mvp]]", "[[RDM-003-go-live]]", "[[ISS-013-what-shipping-fee-applies-after-the-mvp]]", "[[ISS-014-how-do-customers-find-a-book-in-the-range]]", "[[ISS-015-what-happens-when-a-customer-abandons-the-payment]]", "[[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]", "[[ISS-007-who-can-have-books-sent]]", "[[DT-007-checkout]]", "[[RS-001-pay-for-an-order]]"]
+related: ["[[FR-003-view-an-order]]", "[[DT-001-book]]", "[[DT-002-basket]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-002-immediate-feedback-after-ordering]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[RDM-001-mvp]]", "[[RDM-003-go-live]]", "[[ISS-013-what-shipping-fee-applies-after-the-mvp]]", "[[ISS-014-how-do-customers-find-a-book-in-the-range]]", "[[ISS-015-what-happens-when-a-customer-abandons-the-payment]]", "[[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]", "[[ISS-007-who-can-have-books-sent]]", "[[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]", "[[DT-007-checkout]]", "[[RS-001-pay-for-an-order]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -52,7 +52,7 @@ The customer wants to buy a book they already know and opens the shop.
 1. The [[STK-001-customer]] opens the range on their phone and finds the [[DT-001-book]] in a list. There is no search for now.
 2. The shop shows the title, author and price.
 3. The customer adds the book to the [[DT-002-basket]] and checks the books and quantities there.
-4. The customer starts ordering as a guest and enters the [[DT-006-delivery-address]].
+4. The customer starts ordering as a guest and enters the [[DT-006-delivery-address]], which is in Austria.
 5. The shop shows the total amount: the book prices plus a flat shipping fee of EUR 5 per order.
 6. The customer starts the payment. The shop saves the [[DT-007-checkout]].
 7. The shop passes the total amount shown to [[EIF-001-payperback]].
@@ -88,6 +88,6 @@ Exactly one [[DT-003-order]] exists, and it appears in the order overview ([[FR-
 > - When the shop says that a book is not offered, and whether a search follows later: [[ISS-014-how-do-customers-find-a-book-in-the-range]].
 > - What happens when the customer abandons the payment: [[ISS-015-what-happens-when-a-customer-abandons-the-payment]].
 > - The time limit for the order confirmation: [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]].
-> - Who can have books sent, and to which countries: [[ISS-007-who-can-have-books-sent]].
+> - How long delivery is limited to Austria, and how customers learn about it: [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]].
 > - The shipping fee after the MVP: [[ISS-013-what-shipping-fee-applies-after-the-mvp]].
 > - The MVP does not handle a missing response from Payperback. The shop handles it from [[RDM-003-go-live]] onwards.

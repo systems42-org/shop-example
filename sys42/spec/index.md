@@ -122,7 +122,7 @@
 - [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]: the time limit for "straight away"
 - [[ISS-005-how-long-may-recovery-after-an-outage-take]]: resolved: by the next trading day
 - [[ISS-006-does-the-sales-assistant-process-online-orders]]: only the shop owner, or both
-- [[ISS-007-who-can-have-books-sent]]: which customers, and to which countries
+- [[ISS-007-who-can-have-books-sent]]: resolved: every customer, within Austria only
 - [[ISS-008-does-the-online-shop-replace-the-current-website]]: who looks after opening hours and contact form
 - [[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]: resolved: a chosen selection, later the wholesaler's catalogue
 - [[ISS-010-may-service-providers-process-customer-data-outside-austria]]: providers other than those storing order data
@@ -143,6 +143,7 @@
 - [[ISS-025-what-do-shop-range-and-trading-day-mean]]: terms without a definition
 - [[ISS-026-which-provenance-links-and-open-points-need-correcting]]: bookkeeping corrections from the inspection
 - [[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]: counting period and reset of the counter
+- [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]: permanent or for now, and where customers see it
 
 ## Sources
 

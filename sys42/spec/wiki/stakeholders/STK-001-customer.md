@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[ISS-007-who-can-have-books-sent]]", "[[FR-001-buy-a-chosen-book]]", "[[FR-002-order-a-book]]"]
+related: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[ISS-007-who-can-have-books-sent]]", "[[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]", "[[FR-001-buy-a-chosen-book]]", "[[FR-002-order-a-book]]"]
 tags: [stakeholder]
 aliases: [Buyer]
 translations: {}
@@ -31,7 +31,7 @@ context-role:
 - Order books online.
 - Order a book they have already chosen in the evening too, also on a phone.
 - Know straight away that the order has been received and what happens next.
-- Collect the book in the shop or have it sent. Who can have books sent is open, see [[ISS-007-who-can-have-books-sent]].
+- Collect the book in the shop or have it sent. Every customer can have books sent, within Austria only ([[ISS-007-who-can-have-books-sent]]).
 
 **Concerns / pains.**
 - Someone who writes in the evening finds out on the next trading day at the earliest whether the book is available.

@@ -98,7 +98,7 @@
 - [[DN-001-virtual-server]]: in a data centre in Vienna
   - [[DN-002-shop-application]]: the application with all components and its database
   - [[DN-003-test-environment]]: separate, with its own database
-- [[DN-004-backup-storage]]: object storage for the backups, location open
+- [[DN-004-backup-storage]]: object storage for the backups, in Austria
 
 ## Crosscutting concepts
 
@@ -132,7 +132,7 @@
 - [[ISS-014-how-do-customers-find-a-book-in-the-range]]: search or list only
 - [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
 - [[ISS-016-what-messages-does-the-order-overview-show]]: after an incorrect sign-in, and without orders
-- [[ISS-017-where-are-the-backups-stored]]: Austria or Finland
+- [[ISS-017-where-are-the-backups-stored]]: resolved: in Austria only
 - [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: the backup is a few seconds behind
 - [[ISS-019-what-does-the-pilot-use-for-test-payments]]: Payperback's test mode or a separate test service
 - [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]: number of failed attempts and length of the lock

@@ -17,4 +17,4 @@ category: organizational
 
 **Rationale / origin.** Set by the [[STK-002-shop-owner]]. It is stricter than the GDPR, which does not require storage in Austria.
 
-**Impact.** Rules out hosting and backup providers that store this data outside Austria. Narrows what the [[RES-002-monthly-budget-for-hosting-and-software]] can pay for. The location of the backup storage is open, see [[ISS-017-where-are-the-backups-stored]].
+**Impact.** Rules out hosting and backup providers that store this data outside Austria. Narrows what the [[RES-002-monthly-budget-for-hosting-and-software]] can pay for. The [[DN-004-backup-storage]] is therefore in Austria.

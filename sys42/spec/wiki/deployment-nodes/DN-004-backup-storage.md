@@ -26,4 +26,4 @@ superseded-by:
 
 Object storage for the backups of the shop's database, separate from the [[DN-001-virtual-server]]. [[CC-005-backup-and-recovery]] describes what is kept there.
 
-The location is open, see [[ISS-017-where-are-the-backups-stored]]. The contract is in the bookshop's name ([[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]).
+The data centre is in Austria ([[CON-002-order-data-and-backups-stay-in-austria]]). The contract is in the bookshop's name ([[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]).

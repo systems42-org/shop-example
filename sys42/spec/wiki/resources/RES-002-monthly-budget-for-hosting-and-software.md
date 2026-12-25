@@ -24,6 +24,6 @@ members: []
 | Item | EUR per month |
 |---|---|
 | [[DN-001-virtual-server]] | 12 |
-| [[DN-004-backup-storage]] | 4 in Finland or 19 in Austria, see [[ISS-017-where-are-the-backups-stored]] |
+| [[DN-004-backup-storage]] | 19 |
 | Domain and monitoring | 6 |
-| **Total** | **22 or 37** |
+| **Total** | **37** |

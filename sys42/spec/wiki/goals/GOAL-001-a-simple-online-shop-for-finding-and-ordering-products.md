@@ -5,11 +5,11 @@ title: A simple online shop for finding and ordering products
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
-related: ["[[STK-001-buyer]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+related: ["[[STK-002-shop-owner]]", "[[ISS-008-does-the-online-shop-replace-the-current-website]]"]
 tags: [goal]
 stereotype: vision
-beneficiary: []
+beneficiary: ["[[STK-001-customer]]"]
 short-title:
 ---
 
@@ -20,6 +20,9 @@ short-title:
 For **customers** who **would like to buy products online**, **Shop Example** is a
 **simple online shop** in which **they can find and order products**.
 
+Customers who have already chosen a book can order it in the evening too. In the shop,
+there is still enough time for people who want a recommendation or to browse in peace.
+
 **Objectives.** see `parent:` backlinks.
 
 ## Impact
@@ -28,4 +31,4 @@ For **customers** who **would like to buy products online**, **Shop Example** is
 - **Served by:** projected from the FRs that name this goal.
 
 > [!note] Open points
-> Are the "customers" of the vision the same people as [[STK-001-buyer]]? If so, one word should be used for both, and the stakeholder becomes the `beneficiary:`.
+> Does the online shop replace the current website? [[ISS-008-does-the-online-shop-replace-the-current-website]]

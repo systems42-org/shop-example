@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: []
-related: ["[[DT-002-basket]]"]
+related: ["[[DT-002-basket]]", "[[DT-004-enquiry]]", "[[ISS-001-what-does-the-shop-promise-straight-after-ordering]]", "[[ISS-002-how-do-customers-pay]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

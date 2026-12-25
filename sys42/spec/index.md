@@ -5,14 +5,20 @@
 - [[DT-001-product]]: an article that the shop offers for sale
 - [[DT-002-basket]]: products and quantities selected before ordering
 - [[DT-003-order]]: the record of a submitted purchase request
+- [[DT-004-enquiry]]: a question to the bookshop about a book, before any order
 
 ## Goals
 
 - [[GOAL-001-a-simple-online-shop-for-finding-and-ordering-products]]: the vision
+- [[GOAL-002-regular-orders-through-the-website]]: an average of 10 orders a week, three months after launch
+- [[GOAL-003-fewer-follow-up-messages-per-order]]: ordinary orders arrive complete
 
 ## Stakeholders
 
-- [[STK-001-buyer]]: looks at products and would like to order online
+- [[STK-001-customer]]: would like to order online, or comes into the bookshop
+- [[STK-002-shop-owner]]: decides on range, launch and spending, and looks after the orders
+- [[STK-003-sales-assistant]]: helps with sales three days a week
+- [[STK-004-technical-contact-person]]: builds the online shop and maintains it after launch
 
 ## Context
 
@@ -24,11 +30,28 @@
 
 ## Quality requirements
 
+- [[QR-001-ordering-a-known-book-without-help]]: customers order on a phone on their own
+- [[QR-002-immediate-feedback-after-ordering]]: customers know straight away that the order has been received
+- [[QR-003-confirmed-orders-survive-an-outage]]: confirmed orders can be found after the online shop goes down
+- [[QR-004-handover-to-another-technical-contact-person]]: access details, data and a short guide are to hand
+
 ## Constraints
 
 - [[CON-001-project-language-is-british-english]]: all pages use British spelling
+- [[CON-002-order-data-and-backups-stay-in-austria]]: no storage of order data outside Austria
+- [[CON-003-customer-data-is-handled-under-the-gdpr]]: the shop owner knows which providers get customer data and what for
+- [[CON-004-development-and-testing-use-made-up-orders]]: no real order data in development or testing
+- [[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]: no accounts in the name of a maintainer
+- [[CON-006-launch-only-after-a-test-by-the-shop-owner]]: includes a test order and a restore from a backup
 
 ## Resources
+
+- [[RES-001-budget-for-the-introduction]]: 5,000 euros for setup and training
+- [[RES-002-monthly-budget-for-hosting-and-software]]: up to 50 euros a month
+- [[RES-003-monthly-budget-for-technical-support]]: up to 200 euros a month
+- [[RES-004-time-of-the-shop-owner-for-training]]: one afternoon
+- [[RES-005-time-of-the-shop-owner-for-technical-maintenance]]: at most one hour a week
+- [[RES-006-shop-laptop]]: used for emails, enquiries and online orders
 
 ## Roadmap
 
@@ -46,5 +69,17 @@
 
 ## Issues
 
+- [[ISS-001-what-does-the-shop-promise-straight-after-ordering]]: also: when does an order count as confirmed
+- [[ISS-002-how-do-customers-pay]]: payment methods for collection and shipping
+- [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]: metric and target are missing
+- [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]: the time limit for "straight away"
+- [[ISS-005-how-long-may-recovery-after-an-outage-take]]: the time limit for finding orders again
+- [[ISS-006-does-the-sales-assistant-process-online-orders]]: only the shop owner, or both
+- [[ISS-007-who-can-have-books-sent]]: which customers, and to which countries
+- [[ISS-008-does-the-online-shop-replace-the-current-website]]: who looks after opening hours and contact form
+- [[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]: only stock or also titles to order in
+- [[ISS-010-may-service-providers-process-customer-data-outside-austria]]: providers other than those storing order data
+
 ## Sources
 
+- [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]: interview with Georg Navratil, owner of Buchhandlung Wiederkehr

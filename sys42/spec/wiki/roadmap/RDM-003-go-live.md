@@ -28,6 +28,7 @@ uses: []
 **Bedingungen.**
 - [[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]
 - Der Ablauf der [[DT-010-bestellannahme]] ist geklärt, auch rechtlich ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
+- Die erfundenen Daten aus dem Pilot sind gelöscht ([[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]).
 
 Das ist ein Ausblick. Die Anforderungen kommen aus einer eigenen Quelle.
 

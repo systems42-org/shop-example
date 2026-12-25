@@ -43,4 +43,4 @@ source-of-truth: Shop Example
 
 > [!note] Offene Punkte
 > Was geschieht bei Änderungen nach einer abgelehnten Zahlung? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]
-> Wie lange bleiben Bezahlvorgänge ohne Bestellung gespeichert? [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]
+> Wie lange bleiben echte Bezahlvorgänge ohne Bestellung gespeichert? [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]

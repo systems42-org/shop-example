@@ -25,7 +25,7 @@ resolved: null
 **Context / evidence.** Raised by [[STK-002-shop-owner]] (Georg Navratil) on 2026-12-25 when resolving [[ISS-007-backup-replication-delay-vs-100-percent-restore-measure]]: acknowledgement of receipt ([[DT-007-acknowledgement-of-receipt]]) and order acceptance ([[DT-008-order-acceptance]]) are kept apart; the MVP brief's shipping commitment ([[SRC-003-mvp-brief-for-shop-example]]) is replaced by the acknowledgement text.
 
 **Options.**
-1. Order acceptance as a separate explicit step after availability for delivery is confirmed — {legal and UX implications to be settled}.
-2. The immediately collected payment itself counts as acceptance — {legal implications to be settled}.
+1. Order acceptance as a separate explicit step after availability for delivery is confirmed — the buyer would see acknowledgement of receipt first and acceptance later; the legal and UX implications are to be settled before go-live.
+2. The immediately collected payment itself counts as acceptance — simpler flow, but the legal implications of treating the payment as acceptance are to be settled before go-live.
 
 **Resolution.** Open.

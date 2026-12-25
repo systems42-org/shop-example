@@ -43,6 +43,10 @@ Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die 
 
 - *1a.* Die Anmeldung schlägt fehl: Der Zugang wird verweigert. Bei unbekanntem Namen oder falschem Passwort zeigt der Shop dieselbe Meldung: „Name oder Passwort stimmt nicht.“ Siehe [[ISS-009-offene-fragen-zur-prufung-und-anmeldung]].
 
+## Minimale Garantie
+
+Auch bei fehlgeschlagener Anmeldung oder Anzeige sehen Unbefugte keine Bestelldaten. Bestehende Bestellungen bleiben unverändert. Siehe [[ISS-013-lucken-in-den-anwendungsfallen]].
+
 ## Erfolgsgarantie
 
 Die Angaben für den Versand sind einsehbar. Änderungen an Bestellungen sind im MVP nicht vorgesehen.

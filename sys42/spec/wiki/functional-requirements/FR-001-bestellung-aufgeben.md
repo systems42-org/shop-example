@@ -51,7 +51,12 @@ Die [[STK-001-kaufer-in|Kundin]] möchte einen bekannten Titel bestellen.
 - *1a.* Der Titel wird im Pilot nicht angeboten: Der Shop weist darauf hin; der Warenkorb bleibt unverändert.
 - *3a.* Der Warenkorb ist leer: Der Shop weist darauf hin und lässt keine Bestellung zu.
 - *3b.* Die Anschrift ist unvollständig: Der Shop nennt fehlende Angaben und lässt die Zahlung erst nach Ergänzung zu. Die tatsächliche Existenz der Adresse prüft er nicht.
+- *5a.* Payperback ist beim Start nicht erreichbar: Der Shop bittet die Kundin, es später erneut zu versuchen.
 - *6a.* Payperback lehnt ab: Der Shop zeigt die Ablehnung und behält Warenkorb und Anschrift; die Kundin kann erneut zahlen. Nach anschließender erfolgreicher Zahlung liegt genau eine Bestellung vor.
+
+## Minimale Garantie
+
+Bei Abbruch oder Fehler entsteht keine Bestellung; Warenkorb und Anschrift bleiben erhalten. Siehe [[ISS-013-lucken-in-den-anwendungsfallen]].
 
 ## Erfolgsgarantie
 
@@ -62,3 +67,6 @@ Eine Bestellung entsteht erst nach erfolgreicher Zahlung. Pro Bezahlvorgang ist 
 [[QR-003-sortiment-am-handy-schnell-anzeigen]], [[QR-002-bestatigte-bestellungen-nach-ausfall-wiederfinden]]
 
 Siehe [[ISS-008-offene-fragen-zum-mvp-bestellablauf]] für die Entscheidungen zu Liste, Warenkorb und Liefergebiet.
+
+> [!note] Offene Punkte
+> Der Umgang mit einem unklaren Status beim Anlegen der Zahlung ist offen: [[ISS-013-lucken-in-den-anwendungsfallen]]. Die Behandlung ausbleibender Zahlungsrückmeldungen ist außerhalb des MVP und ab Go-live vorgesehen.

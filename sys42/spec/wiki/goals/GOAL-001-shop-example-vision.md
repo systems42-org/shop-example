@@ -9,7 +9,7 @@ sources: []
 related: []
 tags: [goal]
 stereotype: vision
-beneficiary: [[STK-001-buyer]]
+beneficiary: "[[STK-001-buyer]]"
 short-title:
 ---
 

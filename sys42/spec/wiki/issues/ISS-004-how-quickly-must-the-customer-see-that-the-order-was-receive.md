@@ -6,7 +6,7 @@ status: open
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[QR-002-immediate-feedback-after-ordering]]", "[[FR-002-order-a-book]]", "[[RDM-003-go-live]]"]
+related: ["[[QR-002-immediate-feedback-after-ordering]]", "[[FR-002-order-a-book]]", "[[RDM-003-go-live]]", "[[DT-008-acknowledgement-of-receipt]]"]
 tags: [issue]
 severity: minor
 kind: question
@@ -18,7 +18,7 @@ resolved: null
 
 # How quickly must the customer see that the order was received?
 
-**What's unresolved.** The time limit that makes "straight away" testable. The channel in the MVP is settled: the confirmation appears in the shop.
+**What's unresolved.** The time limit that makes "straight away" testable. The channel in the MVP is settled: the [[DT-008-acknowledgement-of-receipt]] appears in the shop.
 
 **Affects.** [[QR-002-immediate-feedback-after-ordering]]
 

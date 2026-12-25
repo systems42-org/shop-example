@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[RDM-001-mvp]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-016-what-messages-does-the-order-overview-show]]", "[[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]", "[[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]"]
+related: ["[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-003-received-orders-survive-an-outage]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[RDM-001-mvp]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-016-what-messages-does-the-order-overview-show]]", "[[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]", "[[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -36,12 +36,12 @@ The bookshop saves the back and forth about title and address if the order alrea
 
 ## Stakeholders & interests
 
-- [[STK-002-shop-owner]]: see orders on the bookshop computer, complete and as soon as they are confirmed.
+- [[STK-002-shop-owner]]: see orders on the bookshop computer, complete and as soon as they are received.
 - [[STK-001-customer]]: their data are seen only by the bookshop team.
 
 ## Preconditions
 
-- At least one [[DT-003-order]] has been confirmed ([[FR-002-order-a-book]]).
+- At least one [[DT-003-order]] has been received ([[FR-002-order-a-book]]).
 
 ## Trigger
 
@@ -51,7 +51,7 @@ The shop owner wants to see which orders have come in.
 
 1. The [[STK-002-shop-owner]] signs in on the bookshop computer.
 2. The shop owner opens the order overview.
-3. The shop shows the confirmed orders, each with its order number, time, books with quantity and unit price, flat shipping fee, total amount and [[DT-006-delivery-address]].
+3. The shop shows the orders received, each with its order number, time, books with quantity and unit price, flat shipping fee, total amount and [[DT-006-delivery-address]].
 
 ## Extensions
 
@@ -69,7 +69,7 @@ The shop owner has all details needed for shipping.
 
 ## Special requirements
 
-- [[QR-003-confirmed-orders-survive-an-outage]], [[QR-007-orders-visible-only-to-the-bookshop-team]]
+- [[QR-003-received-orders-survive-an-outage]], [[QR-007-orders-visible-only-to-the-bookshop-team]]
 
 ## Hierarchy
 

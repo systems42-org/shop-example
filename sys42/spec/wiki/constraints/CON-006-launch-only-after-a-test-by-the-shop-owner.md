@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[ISS-012-when-does-the-phone-trial-take-place]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[RDM-003-go-live]]", "[[RDM-001-mvp]]"]
+related: ["[[ISS-012-when-does-the-phone-trial-take-place]]", "[[QR-003-received-orders-survive-an-outage]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[RDM-003-go-live]]", "[[RDM-001-mvp]]"]
 tags: [constraint]
 category: organizational
 ---

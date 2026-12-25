@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[CTX-001-shop-example-context]]", "[[FR-001-buy-a-chosen-book]]", "[[EIF-001-payperback]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[CON-004-development-and-testing-use-made-up-orders]]", "[[RDM-002-wholesaler]]", "[[RDM-003-go-live]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-019-what-does-the-pilot-use-for-test-payments]]", "[[CC-004-automated-tests]]"]
+related: ["[[CTX-001-shop-example-context]]", "[[FR-001-buy-a-chosen-book]]", "[[EIF-001-payperback]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[CON-004-development-and-testing-use-made-up-orders]]", "[[RDM-002-wholesaler]]", "[[RDM-003-go-live]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-019-what-does-the-pilot-use-for-test-payments]]", "[[CC-004-automated-tests]]", "[[DT-008-acknowledgement-of-receipt]]", "[[DT-009-order-acceptance]]"]
 tags: [roadmap-entry]
 kind: release
 release-key: "mvp"
@@ -27,7 +27,8 @@ uses: []
 **Not included.**
 - Everything in [[RDM-002-wholesaler]], [[RDM-003-go-live]] and [[RDM-004-collection-and-order-processing]].
 - Maintenance and approval of the range in the shop.
-- Order confirmation by email. The confirmation appears only in the shop.
+- Order confirmation by email. The [[DT-008-acknowledgement-of-receipt]] appears only in the shop.
+- [[DT-009-order-acceptance]], because all orders are made up.
 - Handling of missing responses from Payperback.
 
 **Sign-off.** The pilot is signed off when all three points are met:

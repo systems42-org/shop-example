@@ -9,6 +9,8 @@
 - [[DT-005-order-item]]: one book in an order, with quantity and unit price
 - [[DT-006-delivery-address]]: where the bookshop sends an order
 - [[DT-007-checkout]]: a saved purchase attempt, from the start of the payment until it succeeds
+- [[DT-008-acknowledgement-of-receipt]]: the order has been received, without a shipping commitment
+- [[DT-009-order-acceptance]]: the binding commitment to deliver, not in the MVP
 
 ## Goals
 
@@ -38,14 +40,14 @@
 ## Functional requirements
 
 - [[FR-001-buy-a-chosen-book]]: the whole path from the phone to the bookshop computer
-  - [[FR-002-order-a-book]]: from the range to the order confirmation, including payment
+  - [[FR-002-order-a-book]]: from the range to the acknowledgement of receipt, including payment
   - [[FR-003-view-an-order]]: the bookshop team finds all details needed for shipping
 
 ## Quality requirements
 
 - [[QR-001-ordering-a-known-book-without-help]]: customers order on a phone on their own
 - [[QR-002-immediate-feedback-after-ordering]]: customers know straight away that the order has been received
-- [[QR-003-confirmed-orders-survive-an-outage]]: confirmed orders can be found after the online shop goes down
+- [[QR-003-received-orders-survive-an-outage]]: except those from the few seconds before the outage
 - [[QR-004-handover-to-another-technical-contact-person]]: access details, data and a short guide are to hand
 - [[QR-005-range-usable-quickly-on-a-phone]]: at most 2 seconds on 4G
 - [[QR-006-accessible-ordering-process]]: WCAG 2.2, level AA
@@ -91,7 +93,7 @@
 
 ## Runtime scenarios
 
-- [[RS-001-pay-for-an-order]]: from the start of the payment to the order confirmation
+- [[RS-001-pay-for-an-order]]: from the start of the payment to the acknowledgement of receipt
 
 ## Deployment nodes
 
@@ -116,7 +118,7 @@
 
 ## Issues
 
-- [[ISS-001-what-does-the-shop-promise-straight-after-ordering]]: resolved: the books will be sent, once the payment has succeeded
+- [[ISS-001-what-does-the-shop-promise-straight-after-ordering]]: resolved: only that the order has been received
 - [[ISS-002-how-do-customers-pay]]: open for collection only
 - [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]: metric and target are missing
 - [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]: the time limit for "straight away"
@@ -133,7 +135,7 @@
 - [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
 - [[ISS-016-what-messages-does-the-order-overview-show]]: while sign-in is locked, and without orders
 - [[ISS-017-where-are-the-backups-stored]]: resolved: in Austria only
-- [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: the backup is a few seconds behind
+- [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: resolved: yes, those from the few seconds of the transfer, and the payment is refunded
 - [[ISS-019-what-does-the-pilot-use-for-test-payments]]: Payperback's test mode or a separate test service
 - [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]: resolved: after 5 failed attempts, for 15 minutes, per account
 - [[ISS-021-what-happens-when-a-payment-succeeds-but-no-order-is-created]]: the customer does not return, or the order cannot be saved
@@ -144,6 +146,8 @@
 - [[ISS-026-which-provenance-links-and-open-points-need-correcting]]: bookkeeping corrections from the inspection
 - [[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]: counting period and reset of the counter
 - [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]: permanent or for now, and where customers see it
+- [[ISS-029-how-does-order-acceptance-work]]: to be settled before the go-live, legally too
+- [[ISS-030-how-many-seconds-may-the-backup-lag-behind]]: the maximum gap after an outage
 
 ## Sources
 

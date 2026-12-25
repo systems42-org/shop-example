@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[CON-003-customer-data-is-handled-under-the-gdpr]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[ISS-010-may-service-providers-process-customer-data-outside-austria]]", "[[ISS-017-where-are-the-backups-stored]]", "[[DN-004-backup-storage]]"]
+related: ["[[CON-003-customer-data-is-handled-under-the-gdpr]]", "[[QR-003-received-orders-survive-an-outage]]", "[[ISS-010-may-service-providers-process-customer-data-outside-austria]]", "[[ISS-017-where-are-the-backups-stored]]", "[[DN-004-backup-storage]]"]
 tags: [constraint]
 category: organizational
 ---

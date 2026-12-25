@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[ISS-007-who-can-have-books-sent]]", "[[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]", "[[FR-001-buy-a-chosen-book]]", "[[FR-002-order-a-book]]"]
+related: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[ISS-007-who-can-have-books-sent]]", "[[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]", "[[FR-001-buy-a-chosen-book]]", "[[FR-002-order-a-book]]", "[[DT-008-acknowledgement-of-receipt]]"]
 tags: [stakeholder]
 aliases: [Buyer]
 translations: {}
@@ -14,7 +14,7 @@ role:
 influence:
 interest:
 provides: [books and quantities, delivery address]
-receives: [order confirmation with order number and shipping commitment]
+receives: [acknowledgement of receipt with order number]
 nature: person
 context-role:
 ---

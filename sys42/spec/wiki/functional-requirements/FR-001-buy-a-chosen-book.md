@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]"]
+related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[DT-008-acknowledgement-of-receipt]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: kite
@@ -42,7 +42,7 @@ Customers can order in the evening too, or when they have moved away. The booksh
 ## Main flow
 
 1. The [[STK-001-customer]] orders the book on their phone and pays through [[EIF-001-payperback]] ([[FR-002-order-a-book]]).
-2. The shop creates the [[DT-003-order]], confirms it to the customer and shows it in the order overview.
+2. The shop creates the [[DT-003-order]], shows the customer the [[DT-008-acknowledgement-of-receipt]] and lists the order in the order overview.
 3. The [[STK-002-shop-owner]] views the order on the bookshop computer and finds the details needed for shipping ([[FR-003-view-an-order]]).
 
 ## Extensions
@@ -55,7 +55,7 @@ Without a successful payment there is no order.
 
 ## Success guarantee
 
-Exactly one paid order exists. The customer has its confirmation, and the bookshop has all details needed for shipping.
+Exactly one paid order exists. The customer has its acknowledgement of receipt, and the bookshop has all details needed for shipping.
 
 ## Hierarchy
 

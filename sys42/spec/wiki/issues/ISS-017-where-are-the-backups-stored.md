@@ -6,7 +6,7 @@ status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[CON-002-order-data-and-backups-stay-in-austria]]", "[[DN-004-backup-storage]]", "[[CC-005-backup-and-recovery]]", "[[RES-002-monthly-budget-for-hosting-and-software]]", "[[QR-003-confirmed-orders-survive-an-outage]]"]
+related: ["[[CON-002-order-data-and-backups-stay-in-austria]]", "[[DN-004-backup-storage]]", "[[CC-005-backup-and-recovery]]", "[[RES-002-monthly-budget-for-hosting-and-software]]", "[[QR-003-received-orders-survive-an-outage]]"]
 tags: [issue]
 severity: major
 kind: contradiction

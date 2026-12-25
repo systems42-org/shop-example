@@ -27,7 +27,7 @@ use-case-scope: "[[CTX-001-shop-der-buchhandlung-wiederkehr]]"
 
 ## Ziel
 
-Der Buchhändler findet die Angaben für den Versand einer bestätigten Bestellung.
+Der Buchhändler findet die Angaben für den Versand einer eingegangenen Bestellung.
 
 ## Voraussetzungen
 

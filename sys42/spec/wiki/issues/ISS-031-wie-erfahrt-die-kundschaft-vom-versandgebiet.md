@@ -22,7 +22,7 @@ resolved: null
 
 **Betrifft.** [[FR-002-buch-zur-lieferung-bestellen]], [[DT-004-lieferanschrift]]
 
-**Kontext / Belege.** Der Shop liefert nur nach Österreich ([[ISS-007-wohin-versendet-der-shop]]). Die [[DT-004-lieferanschrift]] hat kein Feld für das Land, und der Shop prüft nicht, ob es die Anschrift gibt. [[SRC-003-mvp-briefing-fur-shop-example]] nennt keinen Hinweis. Ohne ihn kann jemand eine ausländische Anschrift eingeben, bezahlen und eine Versandzusage bekommen.
+**Kontext / Belege.** Der Shop liefert nur nach Österreich ([[ISS-007-wohin-versendet-der-shop]]). Die [[DT-004-lieferanschrift]] hat kein Feld für das Land, und der Shop prüft nicht, ob es die Anschrift gibt. [[SRC-003-mvp-briefing-fur-shop-example]] nennt keinen Hinweis. Ohne ihn kann jemand eine ausländische Anschrift eingeben, bezahlen und eine [[DT-009-eingangsbestatigung]] bekommen.
 
 **Optionen.**
 1. Hinweis bei der Eingabe der Lieferanschrift: wenig Aufwand, eine falsche Eingabe bleibt möglich. Das ist die Empfehlung.

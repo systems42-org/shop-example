@@ -6,7 +6,7 @@ status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[DT-003-bestellung]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[CTX-001-kontext-shop-example]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[RDM-002-grohandler]]"]
+related: ["[[DT-003-bestellung]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[CTX-001-kontext-shop-example]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[RDM-002-grohandler]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]"]
 tags: [issue]
 severity: major
 kind: ambiguity
@@ -29,4 +29,4 @@ resolved: 2026-12-25
 2. Sofort verbindlich: der Shop braucht verlässliche Angaben zu Vorrat und Bestellbarkeit.
 3. Vorrätige Bücher sofort, andere nach Prüfung: der Shop braucht einen aktuellen Lagerstand.
 
-**Entscheidung.** Option 2 für das MVP: Mit der Bestellbestätigung nach erfolgreicher Zahlung sagt der Shop den Versand sofort zu. Alle angebotenen Titel gelten als lieferbar. Mit [[RDM-002-grohandler]] wird die Zusage neu geregelt. ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 1]])
+**Entscheidung.** Ersetzt durch [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: Der Shop zeigt sofort nur den Eingang, die Lieferung sagt erst die [[DT-010-bestellannahme]] zu. Vorher galt Option 2 für das MVP: Mit der Bestellbestätigung nach erfolgreicher Zahlung sagt der Shop den Versand sofort zu. Alle angebotenen Titel gelten als lieferbar. Mit [[RDM-002-grohandler]] wird die Zusage neu geregelt. ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 1]])

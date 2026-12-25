@@ -25,7 +25,9 @@ uses: []
 - Storno
 - nötige Rechtstexte
 
-**Bedingung.** [[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]
+**Bedingungen.**
+- [[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]
+- Der Ablauf der [[DT-010-bestellannahme]] ist geklärt, auch rechtlich ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
 
 Das ist ein Ausblick. Die Anforderungen kommen aus einer eigenen Quelle.
 

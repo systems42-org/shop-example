@@ -57,7 +57,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 6. [[STK-001-kaufer-in]] startet die Zahlung.
 7. Der Shop übergibt den angezeigten Gesamtbetrag an [[EIF-001-payperback]].
 8. [[EIF-001-payperback]] meldet dem Shop die erfolgreiche Zahlung.
-9. Der Shop legt die [[DT-003-bestellung]] an und zeigt sofort eine Bestellbestätigung mit Bestellnummer und Versandzusage.
+9. Der Shop legt die [[DT-003-bestellung]] an und zeigt sofort die [[DT-009-eingangsbestatigung]].
 
 ## Extensions
 
@@ -73,7 +73,7 @@ Ohne erfolgreiche Zahlung entsteht keine Bestellung. Nach einer abgelehnten Zahl
 
 ## Erfolgsgarantie
 
-Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder die Seite neu geladen wird. Sie ist bestätigt und erscheint in der [[DT-007-bestellubersicht]].
+Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder die Seite neu geladen wird. Ihr Eingang ist bestätigt, und sie erscheint in der [[DT-007-bestellubersicht]].
 
 ## Besondere Anforderungen
 

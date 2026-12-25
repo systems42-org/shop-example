@@ -4,12 +4,14 @@
 
 - [[DT-001-buch]]: Buch, das der Shop zum Verkauf anbietet
 - [[DT-002-warenkorb]]: vor der Bestellung ausgewählte Bücher und Mengen
-- [[DT-003-bestellung]]: bezahlter und bestätigter Kauf von Büchern
+- [[DT-003-bestellung]]: bezahlter und eingegangener Kauf von Büchern
 - [[DT-004-lieferanschrift]]: Pflichtangaben für den Versand
 - [[DT-005-bestellposition]]: Titel in einer Bestellung mit Menge und Einzelpreis
 - [[DT-006-sortiment]]: alle Bücher, die der Shop anbietet
-- [[DT-007-bestellubersicht]]: Ansicht der Buchhandlung auf bestätigte Bestellungen
+- [[DT-007-bestellubersicht]]: Ansicht der Buchhandlung auf eingegangene Bestellungen
 - [[DT-008-bezahlvorgang]]: Versuch, einen Warenkorb zu bezahlen, führt zu höchstens einer Bestellung
+- [[DT-009-eingangsbestatigung]]: Anzeige, dass die Bestellung eingegangen ist, ohne Versandzusage
+- [[DT-010-bestellannahme]]: verbindliche Zusage der Lieferung, nicht im MVP
 
 ## Goals
 
@@ -45,7 +47,7 @@
 ## Quality requirements
 
 - [[QR-001-bekanntes-buch-allein-am-handy-bestellen]]: drei Testpersonen bestellen ohne Hilfe am Handy
-- [[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]: bestätigte Bestellungen sind spätestens am nächsten Öffnungstag wieder da
+- [[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]: eingegangene Bestellungen sind spätestens am nächsten Öffnungstag wieder da
 - [[QR-003-betreuung-an-eine-andere-person-ubergeben]]: Zugänge, Daten und Anleitung liegen für einen Wechsel bereit
 - [[QR-004-sortiment-am-handy-schnell-sichtbar]]: in höchstens 2 Sekunden im 4G-Netz
 - [[QR-005-barrierefreier-bestellablauf]]: WCAG 2.2, Stufe AA
@@ -90,7 +92,7 @@
 
 ## Runtime scenarios
 
-- [[RS-001-warenkorb-bezahlen]]: vom Start der Zahlung bis zur Bestätigung
+- [[RS-001-warenkorb-bezahlen]]: vom Start der Zahlung bis zur Eingangsbestätigung
 
 ## Deployment nodes
 
@@ -120,7 +122,7 @@
 
 ## Issues
 
-- [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]: gelöst, sofortige Versandzusage im MVP
+- [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]: gelöst, ersetzt durch ISS-015, sofort nur Eingangsbestätigung
 - [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]: Verarbeitungsort bei Dienstleistern
 - [[ISS-003-woran-messen-wir-weniger-ruckfragen]]: Messgröße für GOAL-003 fehlt
 - [[ISS-004-wie-schnell-mussen-bestellungen-nach-einem-ausfall-auffindba]]: gelöst, spätestens am nächsten Öffnungstag
@@ -134,7 +136,7 @@
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: teilweise entschieden, offen sind Zahl der Messungen und Umfang des Sortiments
 - [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
 - [[ISS-014-wo-liegen-die-sicherungen]]: gelöst, ausschließlich in Österreich
-- [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: Verzögerung der Sicherung, Widerspruch zu QR-002
+- [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: gelöst, kleine Lücke zulässig, Abgleich mit Payperback
 - [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: Testumgebung oder spätere Umgebung
 - [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: neuer oder angepasster Bezahlvorgang
 - [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: Löschfrist für Name und Anschrift
@@ -152,6 +154,8 @@
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: Hinweis oder Prüfung bei der Anschrift
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: Obergrenze im Warenkorb
+- [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
+- [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: Obergrenze in Sekunden für QR-002
 
 ## Sources
 

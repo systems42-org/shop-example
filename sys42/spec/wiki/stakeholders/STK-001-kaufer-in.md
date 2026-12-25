@@ -14,7 +14,7 @@ role:
 influence:
 interest:
 provides: [Bestellung mit Lieferanschrift]
-receives: [Bestellbestätigung mit Bestellnummer und Versandzusage]
+receives: [Eingangsbestätigung mit Bestellnummer]
 nature: person
 context-role:
 ---

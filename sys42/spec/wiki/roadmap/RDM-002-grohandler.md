@@ -21,7 +21,7 @@ uses: []
 
 **Lieferumfang.** Der Shop bezieht Katalog und Verfügbarkeit von einem Buchgroßhändler. Die Buchhandlung kann dort fehlende Titel bestellen. [[BB-006-grohandler-katalog]] ersetzt die Titelliste.
 
-**Zu klären.** Die sofortige Versandzusage beruht im MVP darauf, dass alle angebotenen Titel als lieferbar gelten. Mit der Verfügbarkeit vom Großhändler wird sie neu geregelt ([[SRC-003-mvp-briefing-fur-shop-example#Decisions in the opening round|Entscheidung]]).
+**Zu klären.** Die [[DT-010-bestellannahme]] setzt eine bestätigte Lieferbarkeit voraus. Ob die Verfügbarkeit vom Großhändler dafür genügt, ist offen ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
 
 Das ist ein Ausblick. Die Anforderungen kommen aus einer eigenen Quelle.
 

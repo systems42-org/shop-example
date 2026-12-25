@@ -21,6 +21,7 @@ diagram: generated
 **Im MVP** ([[RDM-001-mvp]]) bestellen Kund:innen als Gast zur Lieferung, und die Buchhandlung sieht Bestellungen nur ein. Noch nicht enthalten sind:
 - Katalog, Verfügbarkeit und Nachbestellung über einen Großhändler: [[RDM-002-grohandler]]
 - Echtbetrieb der Zahlung, Bestellbestätigung per E-Mail, Storno, Rechtstexte und ausbleibende Rückmeldungen von Payperback: [[RDM-003-go-live]]
+- [[DT-010-bestellannahme]]. Ihr Ablauf ist vor [[RDM-003-go-live]] zu klären.
 - Abholung im Laden und Bearbeitung von Bestellungen: [[RDM-004-abholung-und-bestellbearbeitung]]
 - Pflege und Freigabe des Sortiments ([[DT-006-sortiment]]) im Shop. Ein Release dafür ist nicht festgelegt.
 

@@ -23,7 +23,7 @@ testable: true
 
 - **Source.** [[STK-001-kaufer-in]], auch mit Behinderung oder assistiver Technik.
 - **Stimulus.** Die Person bestellt ein Buch.
-- **Environment.** Bestellablauf vom Sortiment bis zur Bestellbestätigung.
+- **Environment.** Bestellablauf vom Sortiment bis zur [[DT-009-eingangsbestatigung]].
 - **Response.** Alle Schritte sind barrierefrei bedienbar.
 - **Measure.** Der gesamte Bestellablauf erfüllt alle Kriterien von WCAG 2.2 der Stufen A und AA.
 

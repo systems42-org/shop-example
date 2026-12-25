@@ -17,6 +17,6 @@ stereotype:
 
 # Bestellübersicht
 
-**Definition.** Die Ansicht des Shops, in der die Buchhandlung alle bestätigten Bestellungen ([[DT-003-bestellung]]) findet.
+**Definition.** Die Ansicht des Shops, in der die Buchhandlung alle eingegangenen Bestellungen ([[DT-003-bestellung]]) findet.
 
 **Im Kontext.** Im MVP dient sie nur zum Einsehen. Nur Berechtigte öffnen sie nach Anmeldung ([[QR-006-bestellubersicht-nur-fur-berechtigte]]).

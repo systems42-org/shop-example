@@ -28,7 +28,7 @@ use-case-scope: "[[CTX-001-kontext-shop-example]]"
 ## Ziel
 
 **Hauptakteur.** Siehe `primary-actor:` · **Unterstützende Akteure.** Siehe `supporting-actors:`
-**Umfang.** Siehe `use-case-scope:` · **Ziel.** Ein bereits ausgesuchtes Buch selbstständig online kaufen und wissen, dass die Buchhandlung es zuschickt.
+**Umfang.** Siehe `use-case-scope:` · **Ziel.** Ein bereits ausgesuchtes Buch selbstständig online kaufen und wissen, dass die Bestellung eingegangen ist.
 
 ## Begründung
 
@@ -43,7 +43,7 @@ Wer den Titel schon kennt, soll auch abends bestellen können und gleich Beschei
 
 1. [[STK-001-kaufer-in]] wählt ein bekanntes Buch aus dem [[DT-006-sortiment]] und bestellt es zur Lieferung ([[FR-002-buch-zur-lieferung-bestellen]]).
 2. [[EIF-001-payperback]] meldet dem Shop die erfolgreiche Zahlung.
-3. Der Shop legt die [[DT-003-bestellung]] an, bestätigt sie der bestellenden Person und zeigt sie in der [[DT-007-bestellubersicht]].
+3. Der Shop legt die [[DT-003-bestellung]] an, zeigt der bestellenden Person die [[DT-009-eingangsbestatigung]] und führt die Bestellung in der [[DT-007-bestellubersicht]].
 4. [[STK-002-inhaber-in]] sieht die Bestellung am Ladencomputer ein und findet alle Angaben für den Versand ([[FR-003-eingegangene-bestellung-einsehen]]).
 
 ## Extensions
@@ -57,11 +57,11 @@ Ohne erfolgreiche Zahlung gibt es keine Bestellung.
 
 ## Erfolgsgarantie
 
-Die bestellende Person hat eine Bestellbestätigung mit Versandzusage. Die Buchhandlung hat alle Angaben für den Versand.
+Die bestellende Person hat eine [[DT-009-eingangsbestatigung]]. Die Buchhandlung hat alle Angaben für den Versand.
 
 ## Hierarchie
 
 - **Untergeordnet:** [[FR-002-buch-zur-lieferung-bestellen]], [[FR-003-eingegangene-bestellung-einsehen]]
 
 > [!note] Offene Punkte
-> Keine.
+> Wie läuft die Bestellannahme nach dem MVP ab? [[ISS-033-wie-lauft-die-bestellannahme-ab]]

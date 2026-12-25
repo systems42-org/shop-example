@@ -42,7 +42,7 @@ Die Buchhandlung kann ein Buch nur ohne Rückfrage verschicken, wenn die Bestell
 
 ## Vorbedingungen
 
-- Die [[DT-003-bestellung]] ist bestätigt.
+- Die [[DT-003-bestellung]] ist eingegangen.
 - Die Person ist für die [[DT-007-bestellubersicht]] berechtigt.
 
 ## Auslöser
@@ -53,7 +53,7 @@ Die Buchhandlung kann ein Buch nur ohne Rückfrage verschicken, wenn die Bestell
 
 1. [[STK-002-inhaber-in]] meldet sich am Ladencomputer an.
 2. [[STK-002-inhaber-in]] öffnet die Bestellübersicht.
-3. Der Shop zeigt die bestätigten Bestellungen.
+3. Der Shop zeigt die eingegangenen Bestellungen.
 4. [[STK-002-inhaber-in]] sieht die gesuchte Bestellung ein.
 5. Der Shop zeigt Bestellnummer, Zeitpunkt, Titel mit Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und [[DT-004-lieferanschrift]].
 

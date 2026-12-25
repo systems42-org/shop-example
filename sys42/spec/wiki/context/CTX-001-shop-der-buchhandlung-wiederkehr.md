@@ -14,9 +14,9 @@ diagram: generated
 
 # Shop der Buchhandlung Wiederkehr
 
-**Im Umfang.** Bücher online bestellen und Onlinebestellungen am Ladencomputer bearbeiten. Der Shop bestätigt den Eingang und informiert über das weitere Vorgehen.
+**Im Umfang.** Bücher online bestellen und Onlinebestellungen am Ladencomputer bearbeiten. Der Shop zeigt eine [[DT-004-eingangsbestatigung]].
 
-**MVP.** Kundinnen und Kunden bestellen als Gast zur Lieferung; bestätigte Bestellungen können im Laden eingesehen werden. Die Zahlung erfolgt im Testbetrieb von [[EIF-001-payperback]]. Der Pilot verwendet erfundene Bestellungen und keine echten Zahlungsdaten.
+**MVP.** Kundinnen und Kunden bestellen als Gast zur Lieferung; eingegangene Bestellungen können im Laden eingesehen werden. Die Zahlung erfolgt im Testbetrieb von [[EIF-001-payperback]]. Der Pilot verwendet erfundene Bestellungen und keine echten Zahlungsdaten.
 
 **Außerhalb des MVP.** Pflege und Freigabe des Sortiments im Shop, Abholung, Bestellbearbeitung, E-Mail-Bestätigung, Echtzahlung, Storno, Rechtstexte und Behandlung ausbleibender Zahlungsrückmeldungen. Spätere Releases siehe [[RDM-001-mvp-pilot]].
 

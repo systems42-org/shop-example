@@ -31,13 +31,13 @@ Der Buchhändler findet die Angaben für den Versand einer bestätigten Bestellu
 
 ## Voraussetzungen
 
-Eine Bestellung wurde bestätigt. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen. Beide haben jeweils ein eigenes Konto mit Passwort; ein gemeinsames Konto gibt es nicht. Nach fünf Fehlversuchen wird die Anmeldung für das betroffene Konto 15 Minuten lang gesperrt: [[ISS-012-schwelle-und-dauer-der-anmeldesperre]].
+Eine Bestellung ist eingegangen. Nur Georg Navratil und Emre Aksoy dürfen die Übersicht nach Anmeldung öffnen. Beide haben jeweils ein eigenes Konto mit Passwort; ein gemeinsames Konto gibt es nicht. Nach fünf Fehlversuchen wird die Anmeldung für das betroffene Konto 15 Minuten lang gesperrt: [[ISS-012-schwelle-und-dauer-der-anmeldesperre]].
 
 ## Hauptablauf
 
 1. Der [[STK-002-inhaber-der-buchhandlung|Buchhändler]] meldet sich am Ladencomputer an.
 2. Der Buchhändler öffnet die Bestellübersicht.
-3. Der Shop zeigt die bestätigte Bestellung mit Bestellnummer, Zeitpunkt, Titeln, Mengen, Einzelpreisen, Versandpauschale, Gesamtbetrag und Lieferanschrift.
+3. Der Shop zeigt die eingegangene Bestellung mit Bestellnummer, Zeitpunkt, Titeln, Mengen, Einzelpreisen, Versandpauschale, Gesamtbetrag und Lieferanschrift.
 
 ## Erweiterungen
 

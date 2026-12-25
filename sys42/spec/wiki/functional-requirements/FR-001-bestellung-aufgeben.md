@@ -44,7 +44,7 @@ Die [[STK-001-kaufer-in|Kundin]] möchte einen bekannten Titel bestellen.
 3. Die Kundin gibt als Gast Empfängername, Straße und Hausnummer, Postleitzahl und Ort ein. Die Lieferung erfolgt nur nach Österreich.
 4. Der Shop zeigt den Gesamtbetrag aus Buchpreisen und 5 EUR Versandpauschale je Bestellung.
 5. Die Kundin startet die Zahlung. Der Shop berechnet den Gesamtbetrag auf dem Server, speichert Warenkorb und Anschrift als Bezahlvorgang und legt bei [[EIF-001-payperback|Payperback]] eine Zahlung an. Die Kundin wird zur Bezahlseite geleitet.
-6. Payperback leitet die Kundin zum Shop zurück. Der Shop fragt das Ergebnis direkt bei Payperback ab. Bei Erfolg legt er die Bestellung an und zeigt sofort Bestellnummer und Versandzusage ohne Frist.
+6. Payperback leitet die Kundin zum Shop zurück. Der Shop fragt das Ergebnis direkt bei Payperback ab. Bei Erfolg legt er die Bestellung an und zeigt sofort die [[DT-004-eingangsbestatigung]] mit Bestellnummer und dem Text „Danke für Ihre Bestellung! Sie ist gut bei uns angekommen. Wir kümmern uns persönlich darum.“ Eine Bestellannahme gibt es im MVP nicht; siehe [[DT-005-bestellannahme]].
 
 ## Erweiterungen
 

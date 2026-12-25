@@ -5,6 +5,8 @@
 - [[DT-001-buch]]
 - [[DT-002-warenkorb]]
 - [[DT-003-bestellung]]
+- [[DT-004-eingangsbestatigung]]
+- [[DT-005-bestellannahme]]
 
 ## Goals
 
@@ -104,6 +106,8 @@
 - [[DR-003-sqlite-als-datenbank-verwenden]]
 
 ## Issues
+
+- [[ISS-018-bestellannahme-vor-go-live-klaren]]
 
 - [[ISS-010-standort-des-sicherungsspeichers]]
 - [[ISS-011-verlust-bestatigter-bestellungen-bei-ausfall]]

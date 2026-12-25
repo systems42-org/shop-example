@@ -5,7 +5,7 @@ title: Shop Example online shop
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]", "[[SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct]]"]
 related: []
 tags: [context]
 kind: business
@@ -28,9 +28,10 @@ user roles' `provides:`/`receives:` edges; not hand-maintained here.
 **User roles.**
 - [[STK-001-buyer]] — browses, orders, enquires, collects.
 - [[STK-002-shop-owner]] — processes confirmed orders on the shop computer, decides assortment and launch.
+- [[STK-004-shop-colleague]] — works in the shop and processes orders together with the owner.
 - [[STK-003-technical-support-provider]] — builds and maintains the shop technically.
 
-**Explanation.** The shop today answers availability enquiries by phone, e-mail or contact form and puts books aside for collection; the online shop moves the ordering of already-chosen titles online while the in-shop advice stays a human service.
+**Explanation.** The shop today answers availability enquiries by phone, e-mail or contact form and puts books aside for collection — mapped as-is in [[DIA-001-current-enquiry-process-in-the-shop]]; the online shop moves the ordering of already-chosen titles online while the in-shop advice stays a human service.
 
 > [!note] Open points
 > - Who updates content such as opening hours in the online shop — owner or support — is not settled.

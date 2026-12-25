@@ -5,7 +5,7 @@ title: Shop Example vision
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
+sources: ["[[SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct]]"]
 related: []
 tags: [goal]
 stereotype: vision
@@ -17,9 +17,8 @@ short-title:
 
 ## Vision
 
-For **customers** who **would like to buy products online**, **Shop
-Example** is a **simple online shop** in which they can **find and order
-products**.
+For **customers** of **Buchhandlung Wiederkehr** who **would like to buy books online**, the **online shop** is a **simple online shop** in which they can **find and order
+books**.
 
 **Objectives.** see `parent:` backlinks.
 

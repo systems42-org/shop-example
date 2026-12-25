@@ -5,7 +5,7 @@ title: Introduction budget and staff time
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]", "[[SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct]]"]
 related: ["[[CON-003-budget-limits-for-introduction-and-operation]]"]
 tags: [resource]
 kind: budget

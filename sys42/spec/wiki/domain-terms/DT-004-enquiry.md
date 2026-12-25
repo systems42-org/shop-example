@@ -21,4 +21,4 @@ stereotype:
 
 **In context.** In Shop Example, enquiries arrive by phone, e-mail or contact form and are answered by the shop; when the customer has already chosen a title, the online shop turns the request into an [[DT-003-order]] order.
 
-**Distinguish from.** Unlike an [[DT-003-order]] order, an enquiry is not a submitted purchase and creates no purchase record; unlike a [[DT-001-product]] product, it is a request, not an article offered for sale.
+**Distinguish from.** Unlike an [[DT-003-order]] order, an enquiry is not a submitted purchase and creates no purchase record; unlike a [[DT-001-book]] product, it is a request, not an article offered for sale.

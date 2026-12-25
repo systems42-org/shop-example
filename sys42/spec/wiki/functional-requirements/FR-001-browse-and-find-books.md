@@ -41,7 +41,7 @@ Customers arrive with a chosen title (often in the evening) or while looking for
 
 ## Preconditions
 
-- The catalogue of offered [[DT-001-product]] products is available online.
+- The catalogue of offered [[DT-001-book]] books is available online.
 
 ## Trigger
 
@@ -50,7 +50,7 @@ The buyer opens the online shop to look for a book.
 ## Main flow
 
 1. The buyer browses the catalogue or searches by title.
-2. The system shows the matching products with their details.
+2. The system shows the matching books with their details.
 3. The buyer selects the book they want.
 
 ## Extensions

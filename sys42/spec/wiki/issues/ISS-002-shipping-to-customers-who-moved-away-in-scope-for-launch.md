@@ -5,7 +5,7 @@ title: "Launch scope of collection and shipment"
 status: open
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]", "[[SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct]]"]
 related: ["[[FR-002-order-a-chosen-book-online]]", "[[FR-003-collect-an-ordered-book-in-the-shop]]", "[[CTX-001-shop-example-online-shop]]"]
 tags: [issue]
 severity: minor
@@ -22,7 +22,7 @@ resolved: null
 
 **Affects.** [[FR-002-order-a-chosen-book-online]], [[FR-003-collect-an-ordered-book-in-the-shop]], [[CTX-001-shop-example-online-shop]].
 
-**Context / evidence.** [[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]: "A few regular customers have moved away by now. I'd like to be able to send them their books." and "I work out postage and packaging for each shipment." Closing round: both collection and shipment, as in the interview; launch scope left open.
+**Context / evidence.** [[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]: "A few regular customers have moved away by now. I'd like to be able to send them their books." and "I work out postage and packaging for each shipment." Closing round: both collection and shipment, as in the interview; launch scope left open. Reaffirmed by [[SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct]]: the online shop should also reach people who have moved away.
 
 **Options.**
 1. Launch with both collection and shipment.

@@ -21,4 +21,4 @@ stereotype:
 
 **In context.** In Shop Example, once the contents of a [[DT-002-basket]] basket have been submitted as a purchase request.
 
-**Distinguish from.** Unlike a [[DT-002-basket]] basket, an order is submitted and recorded; unlike a [[DT-001-product]] product, it is a purchase record, not an article offered for sale.
+**Distinguish from.** Unlike a [[DT-002-basket]] basket, an order is submitted and recorded; unlike a [[DT-001-book]] product, it is a purchase record, not an article offered for sale.

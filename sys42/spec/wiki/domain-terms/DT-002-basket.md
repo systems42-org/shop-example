@@ -19,6 +19,6 @@ stereotype:
 
 **Definition.** A basket holds the products and quantities that someone selects before ordering.
 
-**In context.** In Shop Example, between browsing [[DT-001-product]] products and submitting an [[DT-003-order]] order.
+**In context.** In Shop Example, between browsing [[DT-001-book]] products and submitting an [[DT-003-order]] order.
 
-**Distinguish from.** Unlike an [[DT-003-order]] order, a basket is not yet submitted; unlike a [[DT-001-product]] product, it is a selection of products with quantities, not an article offered for sale.
+**Distinguish from.** Unlike an [[DT-003-order]] order, a basket is not yet submitted; unlike a [[DT-001-book]] product, it is a selection of products with quantities, not an article offered for sale.

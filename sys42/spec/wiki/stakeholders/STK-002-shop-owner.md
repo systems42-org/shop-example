@@ -5,8 +5,8 @@ title: Shop owner
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
-related: []
+sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]", "[[SRC-002-bookseller-s-follow-up-e-mail-have-you-understood-me-correct]]"]
+related: ["[[STK-004-shop-colleague]]"]
 tags: [stakeholder]
 aliases: [Georg Navratil, Buchhandlung Wiederkehr]
 translations: {}
@@ -25,6 +25,7 @@ context-role: User role of the online shop (order processing)
 
 **Goals.**
 - [[GOAL-002-ten-website-orders-per-week-within-three-months-of-launch]] — an average of ten orders a week directly through the website three months after launch.
+- [[GOAL-003-fewer-back-and-forth-messages-per-ordinary-order]] — less writing back and forth about title, address or collection before an ordinary order.
 - Let customers who have already chosen a book order in the evening, with immediate confirmation.
 - Send books to regular customers who have moved away.
 - Keep enough time in the shop for personal advice and browsing.
@@ -37,4 +38,5 @@ context-role: User role of the online shop (order processing)
 **Interactions.**
 - [[FR-002-order-a-chosen-book-online]], [[FR-003-collect-an-ordered-book-in-the-shop]], [[FR-004-process-confirmed-online-orders-in-the-shop]]
 - [[QR-001-confirmed-orders-survive-an-outage]]
-- [[CON-002-order-data-and-backups-stay-within-the-country-gdpr]], [[CON-004-domain-and-important-accounts-in-the-shop-s-name]], [[CON-005-test-data-only-for-development-and-testing]]
+- [[CON-002-order-data-and-backups-stay-within-the-country-gdpr]], [[CON-004-domain-and-important-accounts-in-the-shop-s-name]], [[CON-005-test-data-only-for-development-and-testing]], [[CON-006-online-shop-presents-the-name-buchhandlung-wiederkehr]]
+- [[DIA-001-current-enquiry-process-in-the-shop]] — the as-is process he wants mapped so he and [[STK-004-shop-colleague]] can see what changes.

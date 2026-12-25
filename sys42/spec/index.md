@@ -72,23 +72,51 @@
 
 ## Building blocks
 
+- [BB-001 Titelliste](wiki/building-blocks/BB-001-titelliste.md)
+- [BB-002 Warenkorb und Bestellung](wiki/building-blocks/BB-002-warenkorb-und-bestellung.md)
+- [BB-003 Zahlungsanbindung](wiki/building-blocks/BB-003-zahlungsanbindung.md)
+- [BB-004 Bestellübersicht](wiki/building-blocks/BB-004-bestellubersicht.md)
+- [BB-005 Anmeldung](wiki/building-blocks/BB-005-anmeldung.md)
+- [BB-006 Großhändler-Katalog](wiki/building-blocks/BB-006-grohandler-katalog.md)
+
 ## Solution strategy
+
+- [SOL-001 Shop Example als eine server-gerenderte Webanwendung](wiki/solution-strategy/SOL-001-shop-example-als-eine-server-gerenderte-webanwendung.md)
 
 ## Runtime scenarios
 
+- [RS-001 Zahlung über Payperback](wiki/runtime-scenarios/RS-001-zahlung-uber-payperback.md)
+
 ## Deployment nodes
+
+- [DN-001 Virtueller Server in Wien](wiki/deployment-nodes/DN-001-virtueller-server-in-wien.md)
+- [DN-002 Testumgebung](wiki/deployment-nodes/DN-002-testumgebung.md)
+- [DN-003 Sicherungsspeicher in Finnland](wiki/deployment-nodes/DN-003-sicherungsspeicher-in-finnland.md)
+- [DN-004 Domain und Überwachung](wiki/deployment-nodes/DN-004-domain-und-uberwachung.md)
 
 ## Crosscutting concepts
 
+- [CC-001 Geldbeträge in ganzen Cent](wiki/crosscutting-concepts/CC-001-geldbetrage-in-ganzen-cent.md)
+- [CC-002 Protokolle ohne personenbezogene Daten](wiki/crosscutting-concepts/CC-002-protokolle-ohne-personenbezogene-daten.md)
+- [CC-003 Verständliche Fehlermeldungen](wiki/crosscutting-concepts/CC-003-verstandliche-fehlermeldungen.md)
+- [CC-004 Automatische Tests vor jeder Version](wiki/crosscutting-concepts/CC-004-automatische-tests-vor-jeder-version.md)
+
 ## Decisions
+
+- [DR-001 Eine einzige Webanwendung](wiki/decisions/DR-001-eine-einzige-webanwendung.md)
+- [DR-002 TypeScript, auf dem Server gerendert](wiki/decisions/DR-002-typescript-auf-dem-server-gerendert.md)
+- [DR-003 SQLite statt PostgreSQL](wiki/decisions/DR-003-sqlite-statt-postgresql.md)
 
 ## Issues
 
 - [ISS-001 Ist die Eingangsbestätigung bereits Kaufabschluss?](wiki/issues/ISS-001-ist-die-eingangsbestatigung-bereits-kaufabschluss.md)
 - [ISS-002 Zugriffsschutz auf Bestelldaten ungeklärt](wiki/issues/ISS-002-zugriffsschutz-auf-bestelldaten-ungeklart.md)
+- [ISS-003 Datenstandort Sicherungsspeicher Finnland vs. Inland](wiki/issues/ISS-003-datenstandort-sicherungsspeicher-finnland-vs-inland.md)
+- [ISS-004 Restrisiko: Verlust der letzten Bestellung bei Ausfall in der Übertragungsverzögerung](wiki/issues/ISS-004-restrisiko-verlust-der-letzten-bestellung-bei-ausfall-in-der.md)
 
 ## Sources
 
 - [SRC-001 Interview mit dem Inhaber einer kleinen Buchhandlung](archive/sources/SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung.md)
 - [SRC-002 Feedback des Buchhändlers per E-Mail](archive/sources/SRC-002-feedback-des-buchhandlers-per-e-mail.md)
 - [SRC-003 MVP-Briefing für Shop Example](archive/sources/SRC-003-mvp-briefing-fur-shop-example.md)
+- [SRC-004 Technisches Konzept für Shop Example](archive/sources/SRC-004-technisches-konzept-fur-shop-example.md)

@@ -2,18 +2,18 @@
 id: ISS-002
 type: issue
 title: Zugriffsschutz auf Bestelldaten ungeklärt
-status: open
+status: resolved
 created: 2026-12-24
-updated: 2026-12-24
-sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [CON-003, QR-001, FR-002]
+updated: 2026-12-25
+sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]', '[[SRC-004-technisches-konzept-fur-shop-example]]']
+related: [CON-003, QR-001, FR-002, BB-005]
 tags: [issue]
 severity: major
 kind: gap
 category: security
 raised-by:
 owner:
-resolved: null
+resolved: 2026-12-25
 ---
 
 # Zugriffsschutz auf Bestelldaten ungeklärt
@@ -28,4 +28,4 @@ resolved: null
 1. Zugriffsschutz über definierte Rollen und starke Authentifizierung der Betreuenden.
 2. Allgemeine Sicherheitsanforderung ohne Messgröße (untestable, nicht empfohlen).
 
-**Resolution.** Offen.
+**Resolution.** Gelöst durch [[SRC-004-technisches-konzept-fur-shop-example]]: Die Anmeldung ([[BB-005-anmeldung]]) prüft, wer die Bestellübersicht öffnen darf. Georg Navratil und Emre Aksoy haben je ein eigenes Konto mit Passwort; ein gemeinsames Konto gibt es nicht. Nach mehreren Fehlversuchen ist die Anmeldung vorübergehend gesperrt. Beschlossen in der Closing Round der Capture von SRC-004.

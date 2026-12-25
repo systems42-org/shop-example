@@ -5,8 +5,8 @@ title: Warenkorb
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
-related: ["[[DT-001-produkt]]", "[[DT-003-bestellung]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+related: ["[[DT-001-buch]]", "[[DT-003-bestellung]]"]
 tags: [domain-term]
 aliases: []
 translations: {}
@@ -17,4 +17,4 @@ stereotype:
 
 # Warenkorb
 
-**Definition.** Die Produkte ([[DT-001-produkt]]) und Mengen, die jemand vor der Bestellung ([[DT-003-bestellung]]) auswählt.
+**Definition.** Die Bücher ([[DT-001-buch]]) und Mengen, die jemand vor der Bestellung ([[DT-003-bestellung]]) auswählt.

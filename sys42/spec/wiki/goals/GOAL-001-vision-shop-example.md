@@ -5,11 +5,11 @@ title: Vision Shop Example
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
-related: ["[[STK-001-kaufer-in]]"]
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+related: ["[[STK-004-technische-ansprechperson]]"]
 tags: [goal]
 stereotype: vision
-beneficiary: []
+beneficiary: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]"]
 short-title:
 ---
 
@@ -17,7 +17,7 @@ short-title:
 
 ## Vision
 
-Für **Kundinnen und Kunden**, die **Produkte online kaufen möchten**, ist **Shop Example** ein **einfacher Online-Shop**, in dem sie **Produkte finden und bestellen können**.
+Für **Kundinnen und Kunden der Buchhandlung Wiederkehr** ([[STK-001-kaufer-in]]), die **ihr Buch schon ausgesucht haben**, ist **Shop Example** ein **einfacher Online-Shop**, in dem sie **dieses Buch finden und auch außerhalb der Öffnungszeiten bestellen können**. Persönliche Beratung und Stöbern bleiben im Laden.
 
 **Teilziele.** Siehe Rückverweise über `parent:`.
 
@@ -27,4 +27,4 @@ Für **Kundinnen und Kunden**, die **Produkte online kaufen möchten**, ist **Sh
 - **Umgesetzt durch:** projiziert aus den funktionalen Anforderungen, die dieses Ziel nennen.
 
 > [!note] Offene Punkte
-> Sind die „Kundinnen und Kunden“ der Vision dieselbe Rolle wie [[STK-001-kaufer-in]]? Bis dahin bleibt `beneficiary:` leer.
+> Keine.

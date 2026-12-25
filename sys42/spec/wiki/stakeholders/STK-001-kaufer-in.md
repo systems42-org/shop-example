@@ -5,25 +5,33 @@ title: Käufer:in
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
-related: []
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+related: ["[[GOAL-001-vision-shop-example]]", "[[STK-002-inhaber-in]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
 role:
 influence:
 interest:
-provides: []
-receives: []
+provides: [Bestellung]
+receives: [Rückmeldung zum Eingang und zum weiteren Ablauf]
 nature: person
 context-role:
 ---
 
 # Käufer:in
 
-**Kurzbild.** Eine Person, die Produkte ansieht und online bestellen möchte.
+**Kurzbild.** Eine Person, die ein Buch schon ausgesucht hat und es online bei der Buchhandlung Wiederkehr bestellen möchte.
+
+**Ausprägungen.**
+- **Langjährige Stammkund:innen:** kennen die Buchhandlung seit Jahren.
+- **Weggezogene Stammkund:innen:** sollen Bücher zugeschickt bekommen können.
+- **Zugezogene Familien:** suchen Geschenke oder Schulbücher. Viele arbeiten tagsüber in Wien und schreiben erst abends.
 
 **Ziele.**
-- Produkte ansehen und online bestellen. Weitere Ziele sind offen.
+- Ein ausgesuchtes Buch auch abends bestellen, auch am Handy.
+- Gleich wissen, dass die Bestellung eingegangen ist und wie es weitergeht.
 
-**Anliegen / Probleme.** Offen.
+**Anliegen / Probleme.**
+- Wer abends anfragt, erfährt heute frühestens am nächsten Öffnungstag, ob alles klappt.
+- Als das Geschäftspostfach ausfiel, blieben Anfragen tagelang ohne Antwort.

@@ -1,0 +1,31 @@
+---
+id: ISS-007
+type: issue
+title: Wohin versendet der Shop?
+status: open
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+related: ["[[CTX-001-kontext-shop-example]]", "[[GOAL-002-bestellungen-direkt-uber-die-website]]", "[[STK-001-kaufer-in]]"]
+tags: [issue]
+severity: minor
+kind: gap
+category: requirements
+raised-by: agent
+owner: "[[STK-002-inhaber-in]]"
+resolved: null
+---
+
+# Wohin versendet der Shop?
+
+**Was offen ist.** In welche Länder oder Gebiete verschickt die Buchhandlung Bücher?
+
+**Betrifft.** [[CTX-001-kontext-shop-example]], [[GOAL-002-bestellungen-direkt-uber-die-website]], [[STK-001-kaufer-in]]
+
+**Kontext / Belege.** [[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]] möchte weggezogenen Stammkund:innen Bücher zuschicken, nennt aber kein Versandgebiet. Porto und Verpackung werden pro Sendung kalkuliert.
+
+**Optionen.**
+1. Nur Österreich: einheitlicheres Porto, Stammkund:innen im Ausland sind ausgeschlossen.
+2. Auch andere Länder: das Porto hängt vom Zielland ab.
+
+**Entscheidung.** Offen.

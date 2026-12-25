@@ -1,0 +1,32 @@
+---
+id: STK-004
+type: stakeholder
+title: Technische Ansprechperson
+status: draft
+created: 2026-12-25
+updated: 2026-12-25
+sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]"]
+related: ["[[STK-002-inhaber-in]]"]
+tags: [stakeholder]
+aliases: []
+translations: {}
+role: Entwicklung und technische Betreuung des Shops
+influence:
+interest:
+provides: []
+receives: []
+nature: person
+context-role: none
+---
+
+# Technische Ansprechperson
+
+**Kurzbild.** Die feste Ansprechperson der Buchhandlung für den Shop. Sie bespricht mit [[STK-002-inhaber-in]], was der Shop können soll, baut ihn und kümmert sich nach dem Start um die Technik. Die Rolle ist noch nicht besetzt.
+
+**Ziele.** Offen, solange die Rolle nicht besetzt ist.
+
+**Rahmen der Zusammenarbeit.**
+- Sie darf KI verwenden.
+- Leistungen der laufenden Betreuung und Erreichbarkeit bei Störungen werden vorab vereinbart ([[RES-003-monatsbudget-fur-die-technische-betreuung]]).
+- Größere Arbeiten beginnen erst nach einem Angebot.
+- Über Angebot und Starttermin entscheidet [[STK-002-inhaber-in]].

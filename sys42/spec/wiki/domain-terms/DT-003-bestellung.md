@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: []
-related: []
+related: ["[[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

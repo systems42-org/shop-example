@@ -1,40 +1,50 @@
 # Shop Example
 
-[![shop-example: A worked example: the spec for a small bookshop's online shop (in German)](.github/social-preview.png)](https://dashboard.systems42.org/demo-shop/)
+[![shop-example: A worked example: the spec for a small bookshop's online shop](.github/social-preview.png)](https://dashboard.systems42.org/demo-shop/)
 
-Die kleine Buchhandlung Wiederkehr bekommt einen Online-Shop. Dieses Beispiel zu [Systems42](https://github.com/systems42-org/systems42) zeigt, wie aus einem Interview, einer E-Mail, einem Briefing und einem technischen Konzept eine Spezifikation entsteht: mit Zielen, Use Cases, Qualitätsanforderungen, Architektur, Entscheidungen und Roadmap. Buchhandlung, Personen und Quellen sind erfunden.
+The small bookshop Buchhandlung Wiederkehr gets an online shop. This example for [Systems42](https://github.com/systems42-org/systems42) shows how an interview, an email, a brief and a technical concept become a specification: with goals, use cases, quality requirements, architecture, decisions and a roadmap. The bookshop, the people and the sources are fictional.
 
-Drei KI-Modelle haben dieselben vier Quellen erfasst. Jedes Ergebnis liegt auf einem eigenen Branch:
+Three AI models captured the same four sources. Each result is on a branch of its own:
 
-| Linie | Modell | Ansehen | Branch |
+| Line | Model | View | Branch |
 | --- | --- | --- | --- |
-| **Opus**, die Referenz | Claude Opus 5.6 in Claude Code | [Live-Demo](https://dashboard.systems42.org/demo-shop/) | [`line/opus`](https://github.com/systems42-org/shop-example/tree/line/opus) |
-| Terra | GPT-6.1 Terra in Codex | [Live-Demo](https://dashboard.systems42.org/demo-shop-terra/) | [`line/terra`](https://github.com/systems42-org/shop-example/tree/line/terra) |
-| Mistral | Mistral Large 4 in Vibe | [Live-Demo](https://dashboard.systems42.org/demo-shop-mistral/) | [`line/mistral`](https://github.com/systems42-org/shop-example/tree/line/mistral) |
+| **Opus**, the reference | Claude Opus 5.6 in Claude Code | [Live demo](https://dashboard.systems42.org/demo-shop/) | [`line/opus-en`](https://github.com/systems42-org/shop-example/tree/line/opus-en) |
+| Terra | GPT-6.1 Terra in Codex | [Live demo](https://dashboard.systems42.org/demo-shop-terra/) | [`line/terra-en`](https://github.com/systems42-org/shop-example/tree/line/terra-en) |
+| Mistral | Mistral Large 4 in Vibe | [Live demo](https://dashboard.systems42.org/demo-shop-mistral/) | [`line/mistral-en`](https://github.com/systems42-org/shop-example/tree/line/mistral-en) |
 
-## So sind die Linien entstanden
+## Auf Deutsch
 
-1. **Capture:** Das Modell liest eine Quelle, stellt Fragen und schreibt die Seiten.
-2. **Inspect:** Es prüft das Wiki und hält Widersprüche und Lücken als Issues fest.
-3. **Resolve:** Ein Mensch entscheidet, und das Modell arbeitet die Entscheidung ein.
+Dieselben drei Modelle haben auch die deutschen Quellen erfasst. Es sind eigene Läufe, keine Übersetzungen:
 
-Alle Linien starten mit demselben Stand von Systems42. Fragt ein Modell nach etwas nicht, bleibt die Lücke stehen: Sie gehört zum Ergebnis.
+| Linie | Ansehen | Branch |
+| --- | --- | --- |
+| **Opus**, die Referenz | [Live-Demo](https://dashboard.systems42.org/demo-shop-de/) | [`line/opus`](https://github.com/systems42-org/shop-example/tree/line/opus) |
+| Terra | [Live-Demo](https://dashboard.systems42.org/demo-shop-terra-de/) | [`line/terra`](https://github.com/systems42-org/shop-example/tree/line/terra) |
+| Mistral | [Live-Demo](https://dashboard.systems42.org/demo-shop-mistral-de/) | [`line/mistral`](https://github.com/systems42-org/shop-example/tree/line/mistral) |
 
-## Lokal starten
+## How the lines were made
+
+1. **Capture:** The model reads a source, asks questions and writes the pages.
+2. **Inspect:** It checks the wiki and records contradictions and gaps as Issues.
+3. **Resolve:** A human decides, and the model works the decision into the wiki.
+
+All lines start from the same state of Systems42. If a model does not ask about something, the gap stays: it is part of the result.
+
+## Run it locally
 
 ```bash
-git clone -b line/opus https://github.com/systems42-org/shop-example.git
+git clone -b line/opus-en https://github.com/systems42-org/shop-example.git
 cd shop-example
 ./sys42/dashboard.sh
 ```
 
-Das Dashboard braucht Docker oder Podman. Ohne Container startet es mit `./sys42/dashboard.sh uv`.
+The dashboard needs Docker or Podman. Without a container, start it with `./sys42/dashboard.sh uv`.
 
-## Frühere Stände
+## Earlier versions, in German
 
-- [`archive/2026-12-systems42-0.8`](https://github.com/systems42-org/shop-example/tree/archive/2026-12-systems42-0.8): das erste Beispiel, mit Systems42 0.8
-- [`archive/2026-12-systems42-0.8-mistral`](https://github.com/systems42-org/shop-example/tree/archive/2026-12-systems42-0.8-mistral): derselbe Stoff, erfasst mit Mistral Large 4
+- [`archive/2026-12-systems42-0.8`](https://github.com/systems42-org/shop-example/tree/archive/2026-12-systems42-0.8): the first example, with Systems42 0.8
+- [`archive/2026-12-systems42-0.8-mistral`](https://github.com/systems42-org/shop-example/tree/archive/2026-12-systems42-0.8-mistral): the same material, captured with Mistral Large 4
 
-## Lizenz
+## Licence
 
-Siehe [`LICENSE`](LICENSE).
+See [`LICENSE`](LICENSE).

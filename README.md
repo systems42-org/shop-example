@@ -1,5 +1,7 @@
 # Shop Example
 
+[![shop-example: A worked example: the spec for a small bookshop's online shop (in German)](.github/social-preview.png)](https://dashboard.systems42.org/demo-shop/)
+
 Das Beispiel-Wiki zu [Systems42](https://github.com/systems42-org/systems42): die Spezifikation für den Online-Shop einer kleinen Buchhandlung, mit Zielen, Use Cases, Randbedingungen und Qualitätsanforderungen. Interview und Buchhandlung sind erfunden.
 
 **Ansehen, ohne zu installieren:** [dashboard.systems42.org/demo-shop/](https://dashboard.systems42.org/demo-shop/)

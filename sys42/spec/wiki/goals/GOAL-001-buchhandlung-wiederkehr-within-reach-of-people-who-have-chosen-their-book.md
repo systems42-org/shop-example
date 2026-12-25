@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
-related: ["[[STK-002-shop-owner]]", "[[ISS-008-does-the-online-shop-replace-the-current-website]]"]
+related: ["[[STK-002-bookshop-owner]]", "[[ISS-008-does-the-online-shop-replace-the-current-website]]"]
 tags: [goal]
 aliases: [A simple online shop for finding and ordering products]
 stereotype: vision
@@ -22,7 +22,7 @@ For **customers** who **have already chosen their book**, **Shop Example** is th
 **online shop of Buchhandlung Wiederkehr** in which **they can order it, in the evening
 too and also if they have moved away**.
 
-In the shop, there is still enough time for people who want a recommendation or to
+In the bookshop, there is still enough time for people who want a recommendation or to
 browse in peace.
 
 **Objectives.** see `parent:` backlinks.

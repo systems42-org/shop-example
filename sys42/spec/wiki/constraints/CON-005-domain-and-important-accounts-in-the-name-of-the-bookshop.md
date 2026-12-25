@@ -1,7 +1,8 @@
 ---
 id: CON-005
 type: constraint
-title: Domain and important accounts in the name of the shop
+title: Domain and important accounts in the name of the bookshop
+aliases: ["Domain and important accounts in the name of the shop"]
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
@@ -11,10 +12,10 @@ tags: [constraint]
 category: organizational
 ---
 
-# Domain and important accounts in the name of the shop
+# Domain and important accounts in the name of the bookshop
 
 **Constraint.** The domain and all important accounts of the online shop are registered in the name of the bookshop.
 
-**Rationale / origin.** Set by the [[STK-002-shop-owner]]. The domain and hosting were once under a former maintainer's account, and getting the access details took weeks.
+**Rationale / origin.** Set by the [[STK-002-bookshop-owner]]. The domain and hosting were once under a former maintainer's account, and getting the access details took weeks.
 
 **Impact.** The [[STK-004-technical-contact-person]] does not register the domain, hosting or other important accounts in their own name.

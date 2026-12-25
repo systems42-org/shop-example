@@ -12,7 +12,7 @@ severity: major
 kind: question
 category: commons
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 

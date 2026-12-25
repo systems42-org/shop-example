@@ -13,15 +13,15 @@ tier: support
 short-title:
 flows: 
   - {data: total amount of the purchase, direction: outbound, trigger: the customer starts the payment, label: payment}
-  - {data: address of the payment page, direction: inbound, trigger: the shop has created a payment, label: payment page}
-  - {data: "payment result, successful or declined", direction: inbound, trigger: the shop queries the result after the customer returns, label: result}
+  - {data: address of the payment page, direction: inbound, trigger: the online shop has created a payment, label: payment page}
+  - {data: "payment result, successful or declined", direction: inbound, trigger: the online shop queries the result after the customer returns, label: result}
 ---
 
 # Payperback
 
-**Purpose.** Payperback takes the payment for a purchase and tells the shop whether it succeeded. The shop creates an [[DT-003-order]] only after a successful payment.
+**Purpose.** Payperback takes the payment for a purchase and tells the online shop whether it succeeded. The online shop creates an [[DT-003-order]] only after a successful payment.
 
-**Flows.** When the customer starts the payment, the shop passes on the total amount it has shown and receives the address of the payment page. The customer pays there and is directed back to the shop. The shop then queries the result directly from Payperback, which reports that the payment was successful or was declined. [[RS-001-pay-for-an-order]] shows the order of the steps.
+**Flows.** When the customer starts the payment, the online shop passes on the total amount it has shown and receives the address of the payment page. The customer pays there and is directed back to the online shop. The online shop then queries the result directly from Payperback, which reports that the payment was successful or was declined. [[RS-001-pay-for-an-order]] shows the order of the steps.
 
 **Modes.** Payperback has a test mode and a live mode. Both report the result in the same way, but test mode takes no money. [[RDM-001-mvp]] uses only test mode, live mode comes with [[RDM-003-go-live]].
 

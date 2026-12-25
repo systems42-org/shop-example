@@ -17,4 +17,4 @@ members: []
 
 # Budget for the introduction
 
-**Resource.** The [[STK-002-shop-owner]] has set aside 5,000 euros for the introduction. It covers setup and training together.
+**Resource.** The [[STK-002-bookshop-owner]] has set aside 5,000 euros for the introduction. It covers setup and training together.

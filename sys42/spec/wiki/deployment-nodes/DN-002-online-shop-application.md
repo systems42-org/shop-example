@@ -1,7 +1,8 @@
 ---
 id: DN-002
 type: deployment-node
-title: Shop application
+title: Online shop application
+aliases: ["Shop application"]
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
@@ -15,15 +16,15 @@ connects:
   - {to: "[[DN-004-backup-storage]]", note: "Litestream, continuous transfer of database changes"}
   - {to: "[[EIF-001-payperback]]", note: "payments and their results"}
 technology: Node.js, Fastify, SQLite
-decisions: ["[[DR-001-one-web-application-for-the-whole-shop]]", "[[DR-002-typescript-with-pages-rendered-on-the-server]]", "[[DR-003-sqlite-stores-all-data]]"]
+decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]", "[[DR-002-typescript-with-pages-rendered-on-the-server]]", "[[DR-003-sqlite-stores-all-data]]"]
 state: planned
 superseded-by:
 ---
 
-# Shop application
+# Online shop application
 
 > follows [[arc42]] (section 7)
 
 ## Purpose
 
-Runs all components of the shop as one application, with its SQLite file alongside. Changes in the database go continuously to the [[DN-004-backup-storage]].
+Runs all components of the online shop as one application, with its SQLite file alongside. Changes in the database go continuously to the [[DN-004-backup-storage]].

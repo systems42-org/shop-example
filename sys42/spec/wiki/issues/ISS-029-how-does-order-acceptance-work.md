@@ -12,7 +12,7 @@ severity: major
 kind: question
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
@@ -26,11 +26,11 @@ resolved: null
 
 **Affects.** [[DT-009-order-acceptance]], [[RDM-003-go-live]], [[DT-003-order]], [[EIF-001-payperback]], [[FR-002-order-a-book]]
 
-**Context / evidence.** The bookshop makes a binding commitment to deliver only with the [[DT-009-order-acceptance]], once availability is confirmed ([[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]). The shop takes the payment before that. The go-live brings an "order confirmation by email", and the brief does not say whether it acknowledges receipt or accepts the order. Availability comes from the wholesaler with [[RDM-002-wholesaler]]. Source: [[SRC-003-mvp-brief-for-shop-example]].
+**Context / evidence.** The bookshop makes a binding commitment to deliver only with the [[DT-009-order-acceptance]], once availability is confirmed ([[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]). The online shop takes the payment before that. The go-live brings an "order confirmation by email", and the brief does not say whether it acknowledges receipt or accepts the order. Availability comes from the wholesaler with [[RDM-002-wholesaler]]. Source: [[SRC-003-mvp-brief-for-shop-example]].
 
 **Options.** They are suggestions and have no source. The legal question needs expert advice in each case.
 1. The bookshop team checks each order and accepts it by hand. This needs no reliable stock figures, but it takes time, and the customer waits for the commitment.
-2. The shop accepts an order automatically if the wholesaler reports all books as available. This is quick, but relies on the wholesaler's figures.
+2. The online shop accepts an order automatically if the wholesaler reports all books as available. This is quick, but relies on the wholesaler's figures.
 3. As option 1 or 2, but the payment is collected only on acceptance. This separates payment and acceptance clearly, but the sources do not say whether Payperback can do it.
 
 **Resolution.** Open.

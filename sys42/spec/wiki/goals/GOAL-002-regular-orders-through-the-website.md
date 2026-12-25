@@ -9,7 +9,7 @@ sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003
 related: ["[[DT-003-order]]", "[[DT-004-enquiry]]", "[[RDM-003-go-live]]"]
 tags: [goal]
 stereotype: objective
-beneficiary: ["[[STK-002-shop-owner]]"]
+beneficiary: ["[[STK-002-bookshop-owner]]"]
 short-title:
 parent: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]"]
 metric: Average number of orders per week received directly through the website, over the last four complete weeks before the cut-off date
@@ -25,7 +25,7 @@ horizon: three months after launch
 > follows [[PAM]]
 
 - **Purpose.** Customers order directly through the website, in the evening too.
-- **Advantage.** The [[STK-002-shop-owner]] can tell that the online shop is worthwhile. What comes in through the website today is only an [[DT-004-enquiry]].
+- **Advantage.** The [[STK-002-bookshop-owner]] can tell that the online shop is worthwhile. What comes in through the website today is only an [[DT-004-enquiry]].
 - **Metric.** Average number of orders per week received directly through the website. The cut-off date is three months after the public launch ([[RDM-003-go-live]]), and the last four complete weeks before it count ([[SRC-001-interview-with-the-owner-of-a-small-bookshop|SRC-001, closing round 3]]).
 
 **Parent.** see `parent:`.

@@ -12,7 +12,7 @@ severity: major
 kind: ambiguity
 category: architecture
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
@@ -22,7 +22,7 @@ resolved: null
 
 **Affects.** [[EIF-001-payperback]], [[RDM-001-mvp]], [[BB-003-payment-integration]], [[DN-003-test-environment]]
 
-**Context / evidence.** The MVP brief says that Payperback has a test mode and that the MVP uses only this mode. The technical concept also mentions test mode, but plans a small Payperback test service of its own "for development and the pilot". The test service is not part of the shop. Sources: [[SRC-003-mvp-brief-for-shop-example]], [[SRC-004-technical-concept-for-shop-example]].
+**Context / evidence.** The MVP brief says that Payperback has a test mode and that the MVP uses only this mode. The technical concept also mentions test mode, but plans a small Payperback test service of its own "for development and the pilot". The test service is not part of the online shop. Sources: [[SRC-003-mvp-brief-for-shop-example]], [[SRC-004-technical-concept-for-shop-example]].
 
 **Options.**
 1. The test service stands in for Payperback. The pilot does not depend on Payperback, but the real connection is first tested before the go-live.

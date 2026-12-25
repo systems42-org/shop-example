@@ -12,13 +12,13 @@ severity: major
 kind: gap
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
 # What happens when a customer abandons the payment?
 
-**What's unresolved.** What the shop does when the customer cancels the payment or leaves it without a result.
+**What's unresolved.** What the online shop does when the customer cancels the payment or leaves it without a result.
 
 **Affects.** [[FR-002-order-a-book]], steps 6 to 8
 

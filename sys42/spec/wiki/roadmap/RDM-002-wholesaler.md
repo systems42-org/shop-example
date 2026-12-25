@@ -19,6 +19,6 @@ uses: []
 
 # Wholesaler
 
-**Deliverable.** The shop gets its catalogue and availability from a book wholesaler, and the bookshop can order missing books there. It follows [[RDM-001-mvp]]. [[BB-006-wholesaler-catalogue]] replaces [[BB-001-title-list]].
+**Deliverable.** The online shop gets its catalogue and availability from a book wholesaler, and the bookshop can order missing books there. It follows [[RDM-001-mvp]]. [[BB-006-wholesaler-catalogue]] replaces [[BB-001-title-list]].
 
 This entry is an outlook that extends [[FR-001-buy-a-chosen-book]]. Its requirements and date are not set yet.

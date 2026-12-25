@@ -10,7 +10,7 @@ related: ["[[DT-001-book]]", "[[RDM-002-wholesaler]]"]
 tags: [building-block]
 parent:
 drivers: ["[[FR-001-buy-a-chosen-book]]"]
-decisions: ["[[DR-001-one-web-application-for-the-whole-shop]]"]
+decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]"]
 uses: []
 location:
 state: target

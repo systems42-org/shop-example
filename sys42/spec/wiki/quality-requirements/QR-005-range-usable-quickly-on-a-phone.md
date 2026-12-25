@@ -24,7 +24,7 @@ testable: true
 - **Source.** A [[STK-001-customer]].
 - **Stimulus.** They open the range.
 - **Environment.** On a phone on the mobile network (4G).
-- **Response.** The shop shows the range, and the customer can use it.
+- **Response.** The online shop shows the range, and the customer can use it.
 - **Measure.** The range is visible and usable in at most 2 seconds.
 
 **Applies to.** [[FR-002-order-a-book]], step 1.

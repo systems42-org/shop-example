@@ -9,7 +9,7 @@ sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002
 related: ["[[DT-003-order]]", "[[GOAL-002-regular-orders-through-the-website]]", "[[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]"]
 tags: [goal]
 stereotype: objective
-beneficiary: ["[[STK-002-shop-owner]]"]
+beneficiary: ["[[STK-002-bookshop-owner]]"]
 short-title:
 parent: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]"]
 metric:
@@ -25,7 +25,7 @@ horizon:
 > follows [[PAM]]
 
 - **Purpose.** An ordinary order arrives complete, with title, address or collection settled.
-- **Advantage.** The [[STK-002-shop-owner]] writes back and forth less often, which leaves more time for personal advice in the shop. This matters to the shop owner as much as [[GOAL-002-regular-orders-through-the-website]].
+- **Advantage.** The [[STK-002-bookshop-owner]] writes back and forth less often, which leaves more time for personal advice in the bookshop. This matters to the bookshop owner as much as [[GOAL-002-regular-orders-through-the-website]].
 - **Metric.** Not set yet, and the follow-up messages have never been counted, see [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]].
 
 **Parent.** see `parent:`.

@@ -37,34 +37,34 @@ Today a customer can only send an enquiry through the website and waits for an a
 ## Stakeholders & interests
 
 - [[STK-001-customer]]: order on their own, without a customer account.
-- [[STK-002-shop-owner]]: receive only complete and paid orders.
+- [[STK-002-bookshop-owner]]: receive only complete and paid orders.
 
 ## Preconditions
 
-- The [[STK-004-technical-contact-person]] has imported the books chosen by the [[STK-002-shop-owner]], with their prices. All books offered count as available for delivery.
+- The [[STK-004-technical-contact-person]] has imported the books chosen by the [[STK-002-bookshop-owner]], with their prices. All books offered count as available for delivery.
 
 ## Trigger
 
-The customer wants to buy a book they already know and opens the shop.
+The customer wants to buy a book they already know and opens the online shop.
 
 ## Main flow
 
 1. The [[STK-001-customer]] opens the range on their phone and finds the [[DT-001-book]] in a list. There is no search for now.
-2. The shop shows the title, author and price.
+2. The online shop shows the title, author and price.
 3. The customer adds the book to the [[DT-002-basket]] and checks the books and quantities there.
 4. The customer starts ordering as a guest and enters the [[DT-006-delivery-address]], which is in Austria.
-5. The shop shows the total amount: the book prices plus a flat shipping fee of EUR 5 per order.
-6. The customer starts the payment. The shop saves the [[DT-007-checkout]].
-7. The shop passes the total amount shown to [[EIF-001-payperback]].
+5. The online shop shows the total amount: the book prices plus a flat shipping fee of EUR 5 per order.
+6. The customer starts the payment. The online shop saves the [[DT-007-checkout]].
+7. The online shop passes the total amount shown to [[EIF-001-payperback]].
 8. [[EIF-001-payperback]] reports that the payment was successful.
-9. The shop creates the [[DT-003-order]] and immediately shows the customer the [[DT-008-acknowledgement-of-receipt]] with the order number and the text "Thank you for your order! It has reached us safely. We will take care of it personally." It makes no shipping commitment ([[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]).
+9. The online shop creates the [[DT-003-order]] and immediately shows the customer the [[DT-008-acknowledgement-of-receipt]] with the order number and the text "Thank you for your order! It has reached us safely. We will take care of it personally." It makes no shipping commitment ([[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]).
 
 ## Extensions
 
-- *1a.* The book is not in the range → the shop points out that it is not offered. The basket stays unchanged. The customer continues at step 1 or ends.
-- *4a.* The basket is empty → the shop does not allow an order and points this out. The customer continues at step 1.
-- *4b.* The delivery address is incomplete → the shop names the missing details and allows payment only once they have been added. The flow resumes at step 5. The shop does not check whether the address exists.
-- *8a.* [[EIF-001-payperback]] reports that the payment was declined → the shop shows this and keeps the basket and the delivery address. The customer can try again from step 6. If the payment then succeeds, there is exactly one order. Only one payment is open at a time per checkout.
+- *1a.* The book is not in the range → the online shop points out that it is not offered. The basket stays unchanged. The customer continues at step 1 or ends.
+- *4a.* The basket is empty → the online shop does not allow an order and points this out. The customer continues at step 1.
+- *4b.* The delivery address is incomplete → the online shop names the missing details and allows payment only once they have been added. The flow resumes at step 5. The online shop does not check whether the address exists.
+- *8a.* [[EIF-001-payperback]] reports that the payment was declined → the online shop shows this and keeps the basket and the delivery address. The customer can try again from step 6. If the payment then succeeds, there is exactly one order. Only one payment is open at a time per checkout.
 - *9a.* The customer reloads the page → there is still only this one order.
 
 ## Minimal guarantee
@@ -85,10 +85,10 @@ Exactly one [[DT-003-order]] exists, and it appears in the order overview ([[FR-
 - **Parent:** see `parent:`.
 
 > [!note] Open points
-> - When the shop says that a book is not offered, and whether a search follows later: [[ISS-014-how-do-customers-find-a-book-in-the-range]].
+> - When the online shop says that a book is not offered, and whether a search follows later: [[ISS-014-how-do-customers-find-a-book-in-the-range]].
 > - What happens when the customer abandons the payment: [[ISS-015-what-happens-when-a-customer-abandons-the-payment]].
 > - The time limit for the acknowledgement of receipt: [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]].
 > - How long delivery is limited to Austria, and how customers learn about it: [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]].
 > - The [[DT-009-order-acceptance]] from the go-live onwards: [[ISS-029-how-does-order-acceptance-work]].
 > - The shipping fee after the MVP: [[ISS-013-what-shipping-fee-applies-after-the-mvp]].
-> - The MVP does not handle a missing response from Payperback. The shop handles it from [[RDM-003-go-live]] onwards.
+> - The MVP does not handle a missing response from Payperback. The online shop handles it from [[RDM-003-go-live]] onwards.

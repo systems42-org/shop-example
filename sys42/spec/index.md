@@ -11,6 +11,7 @@
 - [[DT-007-checkout]]: a saved purchase attempt, from the start of the payment until it succeeds
 - [[DT-008-acknowledgement-of-receipt]]: the order has been received, without a shipping commitment
 - [[DT-009-order-acceptance]]: the binding commitment to deliver, not in the MVP
+- [[DT-010-online-shop]]: the website for ordering books, as opposed to the bookshop
 
 ## Goals
 
@@ -21,7 +22,7 @@
 ## Stakeholders
 
 - [[STK-001-customer]]: would like to order online, or comes into the bookshop
-- [[STK-002-shop-owner]]: decides on range, launch and spending, and looks after the orders
+- [[STK-002-bookshop-owner]]: decides on range, launch and spending, and looks after the orders
 - [[STK-003-sales-assistant]]: helps with sales three days a week
 - [[STK-004-technical-contact-person]]: builds the online shop and maintains it after launch
 
@@ -57,26 +58,26 @@
 
 - [[CON-001-project-language-is-british-english]]: all pages use British spelling
 - [[CON-002-order-data-and-backups-stay-in-austria]]: no storage of order data outside Austria
-- [[CON-003-customer-data-is-handled-under-the-gdpr]]: the shop owner has an overview of which providers get customer data and what for
+- [[CON-003-customer-data-is-handled-under-the-gdpr]]: the bookshop owner has an overview of which providers get customer data and what for
 - [[CON-004-development-and-testing-use-made-up-orders]]: no real order data in development or testing
-- [[CON-005-domain-and-important-accounts-in-the-name-of-the-shop]]: no accounts in the name of a maintainer
-- [[CON-006-launch-only-after-a-test-by-the-shop-owner]]: includes a test order and a restore from a backup
+- [[CON-005-domain-and-important-accounts-in-the-name-of-the-bookshop]]: no accounts in the name of a maintainer
+- [[CON-006-launch-only-after-a-test-by-the-bookshop-owner]]: includes a test order and a restore from a backup
 
 ## Resources
 
 - [[RES-001-budget-for-the-introduction]]: 5,000 euros for setup and training
 - [[RES-002-monthly-budget-for-hosting-and-software]]: up to 50 euros a month
 - [[RES-003-monthly-budget-for-technical-support]]: up to 200 euros a month
-- [[RES-004-time-of-the-shop-owner-for-training]]: one afternoon
-- [[RES-005-time-of-the-shop-owner-for-technical-maintenance]]: at most one hour a week
-- [[RES-006-shop-laptop]]: used for emails, enquiries and online orders
+- [[RES-004-time-of-the-bookshop-owner-for-training]]: one afternoon
+- [[RES-005-time-of-the-bookshop-owner-for-technical-maintenance]]: at most one hour a week
+- [[RES-006-bookshop-laptop]]: used for emails, enquiries and online orders
 
 ## Roadmap
 
 - [[RDM-001-mvp]]: pilot with made-up orders and test payments
 - [[RDM-002-wholesaler]]: catalogue, availability and ordering through a book wholesaler
 - [[RDM-003-go-live]]: the public launch, with live payment
-- [[RDM-004-collection-and-order-processing]]: collection from the bookshop and processing orders in the shop
+- [[RDM-004-collection-and-order-processing]]: collection from the bookshop and processing orders in the online shop
 
 ## Building blocks
 
@@ -98,7 +99,7 @@
 ## Deployment nodes
 
 - [[DN-001-virtual-server]]: in a data centre in Vienna
-  - [[DN-002-shop-application]]: the application with all components and its database
+  - [[DN-002-online-shop-application]]: the application with all components and its database
   - [[DN-003-test-environment]]: separate, with its own database
 - [[DN-004-backup-storage]]: object storage for the backups, in Austria
 
@@ -112,18 +113,18 @@
 
 ## Decisions
 
-- [[DR-001-one-web-application-for-the-whole-shop]]: instead of separate services or a shop platform
+- [[DR-001-one-web-application-for-the-whole-online-shop]]: instead of separate services or an online shop platform
 - [[DR-002-typescript-with-pages-rendered-on-the-server]]: instead of a purely browser-based application
 - [[DR-003-sqlite-stores-all-data]]: instead of PostgreSQL, with conditions for a switch
 
 ## Issues
 
-- [[ISS-001-what-does-the-shop-promise-straight-after-ordering]]: resolved: only that the order has been received
+- [[ISS-001-what-does-the-online-shop-promise-straight-after-ordering]]: resolved: only that the order has been received
 - [[ISS-002-how-do-customers-pay]]: open for collection only
 - [[ISS-003-how-is-a-drop-in-follow-up-messages-measured]]: metric and target are missing
 - [[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]: the time limit for "straight away"
 - [[ISS-005-how-long-may-recovery-after-an-outage-take]]: resolved: by the next trading day
-- [[ISS-006-does-the-sales-assistant-process-online-orders]]: only the shop owner, or both
+- [[ISS-006-does-the-sales-assistant-process-online-orders]]: only the bookshop owner, or both
 - [[ISS-007-who-can-have-books-sent]]: resolved: every customer, within Austria only
 - [[ISS-008-does-the-online-shop-replace-the-current-website]]: who looks after opening hours and contact form
 - [[ISS-009-what-does-the-online-shop-offer-and-who-maintains-the-range]]: resolved: a chosen selection, later the wholesaler's catalogue
@@ -131,18 +132,18 @@
 - [[ISS-011-who-keeps-the-overview-of-service-providers]]: and when it must be ready
 - [[ISS-012-when-does-the-phone-trial-take-place]]: before the launch, open whether passing it is a condition
 - [[ISS-013-what-shipping-fee-applies-after-the-mvp]]: the flat fee applies to the MVP only
-- [[ISS-014-how-do-customers-find-a-book-in-the-range]]: for now a list without a search, open when the shop says that a book is not offered
+- [[ISS-014-how-do-customers-find-a-book-in-the-range]]: for now a list without a search, open when the online shop says that a book is not offered
 - [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
 - [[ISS-016-what-messages-does-the-order-overview-show]]: while sign-in is locked, and without orders
 - [[ISS-017-where-are-the-backups-stored]]: resolved: in Austria only
 - [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: resolved: yes, those from the few seconds of the transfer, and the payment is refunded
 - [[ISS-019-what-does-the-pilot-use-for-test-payments]]: Payperback's test mode or a separate test service
-- [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]: resolved: after 5 failed attempts, for 15 minutes, per account
+- [[ISS-020-when-does-the-online-shop-lock-sign-in-and-for-how-long]]: resolved: after 5 failed attempts, for 15 minutes, per account
 - [[ISS-021-what-happens-when-a-payment-succeeds-but-no-order-is-created]]: the customer does not return, or the order cannot be saved
 - [[ISS-022-which-price-applies-when-it-changes-during-the-payment]]: the start of the payment or the creation of the order
 - [[ISS-023-which-component-shows-the-range-to-customers]]: no building block has this task
 - [[ISS-024-what-runs-in-the-test-environment]]: components, and where the pilot runs
-- [[ISS-025-what-do-shop-range-and-trading-day-mean]]: terms without a definition
+- [[ISS-025-what-do-shop-range-and-trading-day-mean]]: "shop" is settled, "range" and "trading day" have no definition
 - [[ISS-026-which-provenance-links-and-open-points-need-correcting]]: bookkeeping corrections from the inspection
 - [[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]: counting period and reset of the counter
 - [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]]: permanent or for now, and where customers see it

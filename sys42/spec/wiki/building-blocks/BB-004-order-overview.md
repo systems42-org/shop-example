@@ -10,7 +10,7 @@ related: ["[[DT-003-order]]", "[[ISS-016-what-messages-does-the-order-overview-s
 tags: [building-block]
 parent:
 drivers: ["[[FR-003-view-an-order]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]"]
-decisions: ["[[DR-001-one-web-application-for-the-whole-shop]]", "[[DR-002-typescript-with-pages-rendered-on-the-server]]"]
+decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]", "[[DR-002-typescript-with-pages-rendered-on-the-server]]"]
 uses: ["[[BB-002-basket-and-order]]", "[[BB-005-sign-in]]"]
 location:
 state: planned

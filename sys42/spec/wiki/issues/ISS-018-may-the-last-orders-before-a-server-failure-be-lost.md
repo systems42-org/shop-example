@@ -12,7 +12,7 @@ severity: major
 kind: contradiction
 category: architecture
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: 2026-12-25
 ---
 
@@ -29,7 +29,7 @@ resolved: 2026-12-25
 2. Keep the requirement and confirm an order only once it has reached the backup storage. No confirmed order is lost, but the confirmation takes longer and depends on the backup storage.
 3. Relax the requirement by a few seconds. The planned backup is then enough, but with real payments a paid order can disappear.
 
-**Resolution.** Option 1 with a distinction, decided by Georg Navratil ([[STK-002-shop-owner]]).
+**Resolution.** Option 1 with a distinction, decided by Georg Navratil ([[STK-002-bookshop-owner]]).
 
 - **Two terms.** The [[DT-008-acknowledgement-of-receipt]] says that the order has been received and makes no shipping commitment. It replaces the shipping commitment in [[SRC-003-mvp-brief-for-shop-example]]. The [[DT-009-order-acceptance]] is the binding commitment to deliver. The MVP has none. How it works is open, see [[ISS-029-how-does-order-acceptance-work]].
 - **Outage.** All orders received are back by the next trading day at the latest. Only an order received in the few seconds of the transfer before the outage may be missing. This relaxes the requirement, which option 1 had kept. An accepted order is never lost.

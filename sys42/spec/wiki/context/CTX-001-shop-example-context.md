@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[EIF-001-payperback]]", "[[STK-001-customer]]", "[[STK-002-shop-owner]]", "[[STK-003-sales-assistant]]", "[[STK-004-technical-contact-person]]", "[[RDM-001-mvp]]", "[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[DT-008-acknowledgement-of-receipt]]"]
+related: ["[[EIF-001-payperback]]", "[[STK-001-customer]]", "[[STK-002-bookshop-owner]]", "[[STK-003-sales-assistant]]", "[[STK-004-technical-contact-person]]", "[[RDM-001-mvp]]", "[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chosen-their-book]]", "[[DT-008-acknowledgement-of-receipt]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -28,10 +28,10 @@ user roles' `provides:`/`receives:` edges; not hand-maintained here.
 
 **User roles.**
 - [[STK-001-customer]]: orders books and receives the [[DT-008-acknowledgement-of-receipt]].
-- [[STK-002-shop-owner]] and [[STK-003-sales-assistant]]: view orders after signing in.
+- [[STK-002-bookshop-owner]] and [[STK-003-sales-assistant]]: view orders after signing in.
 - [[STK-004-technical-contact-person]]: imports the range with its prices.
 
-**Explanation.** The shop is the link between the customer's phone and the bookshop computer. An order exists only once [[EIF-001-payperback]] has reported a successful payment.
+**Explanation.** The online shop is the link between the customer's phone and the bookshop computer. An order exists only once [[EIF-001-payperback]] has reported a successful payment.
 
 > [!note] Open points
 > None.

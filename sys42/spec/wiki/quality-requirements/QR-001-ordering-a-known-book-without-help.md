@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[ISS-012-when-does-the-phone-trial-take-place]]", "[[STK-001-customer]]", "[[CON-006-launch-only-after-a-test-by-the-shop-owner]]", "[[FR-002-order-a-book]]", "[[RDM-001-mvp]]"]
+related: ["[[ISS-012-when-does-the-phone-trial-take-place]]", "[[STK-001-customer]]", "[[CON-006-launch-only-after-a-test-by-the-bookshop-owner]]", "[[FR-002-order-a-book]]", "[[RDM-001-mvp]]"]
 tags: [quality-requirement]
 dimensions: [usable]
 priority: must

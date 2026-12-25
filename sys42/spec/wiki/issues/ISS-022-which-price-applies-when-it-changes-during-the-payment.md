@@ -12,7 +12,7 @@ severity: minor
 kind: contradiction
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
@@ -31,6 +31,6 @@ If a price changes in between, the order items plus the shipping fee no longer a
 
 **Options.**
 1. The checkout saves the unit prices together with the total amount, and the order takes them from there. The order always matches what the customer saw and paid. An old checkout keeps an old price.
-2. As option 1, but a new payment after a declined one uses current prices. The shop then has to show the customer the new total amount first.
+2. As option 1, but a new payment after a declined one uses current prices. The online shop then has to show the customer the new total amount first.
 
 **Resolution.** Open.

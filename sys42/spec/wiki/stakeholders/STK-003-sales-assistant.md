@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[STK-002-shop-owner]]", "[[ISS-006-does-the-sales-assistant-process-online-orders]]", "[[FR-003-view-an-order]]"]
+related: ["[[STK-002-bookshop-owner]]", "[[ISS-006-does-the-sales-assistant-process-online-orders]]", "[[FR-003-view-an-order]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
@@ -21,7 +21,7 @@ context-role:
 
 # Sales assistant
 
-**Snapshot.** Emre Aksoy helps with sales in the bookshop three days a week. Like the [[STK-002-shop-owner]], he can use the till.
+**Snapshot.** Emre Aksoy helps with sales in the bookshop three days a week. Like the [[STK-002-bookshop-owner]], he can use the till.
 
 **Goals.** The source names none.
 

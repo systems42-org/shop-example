@@ -15,6 +15,6 @@ category: organizational
 
 **Constraint.** Order data and all its backups are kept in Austria only.
 
-**Rationale / origin.** Set by the [[STK-002-shop-owner]]. It is stricter than the GDPR, which does not require storage in Austria.
+**Rationale / origin.** Set by the [[STK-002-bookshop-owner]]. It is stricter than the GDPR, which does not require storage in Austria.
 
 **Impact.** Rules out hosting and backup providers that store this data outside Austria. Narrows what the [[RES-002-monthly-budget-for-hosting-and-software]] can pay for. The [[DN-004-backup-storage]] is therefore in Austria.

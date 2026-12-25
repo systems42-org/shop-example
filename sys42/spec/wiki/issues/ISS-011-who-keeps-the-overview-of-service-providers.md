@@ -12,7 +12,7 @@ severity: minor
 kind: question
 category: commons
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
@@ -28,6 +28,6 @@ A list of all accounts is kept ready for a handover. It does not say who gets cu
 
 **Options.**
 1. The technical contact person hands it over before the launch and updates it whenever a provider changes. They set up the services and know the providers.
-2. The shop owner keeps it. This takes part of his one hour a week.
+2. The bookshop owner keeps it. This takes part of his one hour a week.
 
 **Resolution.** Open.

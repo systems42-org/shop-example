@@ -31,7 +31,7 @@ context-role:
 - Order books online.
 - Order a book they have already chosen in the evening too, also on a phone.
 - Know straight away that the order has been received and what happens next.
-- Collect the book in the shop or have it sent. Every customer can have books sent, within Austria only ([[ISS-007-who-can-have-books-sent]]).
+- Collect the book in the bookshop or have it sent. Every customer can have books sent, within Austria only ([[ISS-007-who-can-have-books-sent]]).
 
 **Concerns / pains.**
 - Someone who writes in the evening finds out on the next trading day at the earliest whether the book is available.

@@ -22,4 +22,4 @@ superseded-by:
 
 ## Concept
 
-The shop shows errors in plain language and says what happens next. Technical details appear only in the log ([[CC-002-logging]]).
+The online shop shows errors in plain language and says what happens next. Technical details appear only in the log ([[CC-002-logging]]).

@@ -27,7 +27,7 @@ relationships:
 
 **In context.** Every [[DT-003-order]] holds one or more order items.
 
-**Distinguish from.** [[DT-001-book]]: a book is what the shop offers, an order item records what was bought and at which price.
+**Distinguish from.** [[DT-001-book]]: a book is what the bookshop offers, an order item records what was bought and at which price.
 
 **Attributes.** The unit price is copied from the book when the order is created.
 

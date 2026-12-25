@@ -19,7 +19,7 @@ goal: ["[[GOAL-001-buchhandlung-wiederkehr-within-reach-of-people-who-have-chose
 delivery:
 delivery-checked:
 primary-actor: "[[STK-001-customer]]"
-supporting-actors: ["[[STK-002-shop-owner]]", "[[EIF-001-payperback]]"]
+supporting-actors: ["[[STK-002-bookshop-owner]]", "[[EIF-001-payperback]]"]
 use-case-scope: "[[CTX-001-shop-example-context]]"
 ---
 
@@ -37,13 +37,13 @@ Customers can order in the evening too, or when they have moved away. The booksh
 ## Stakeholders & interests
 
 - [[STK-001-customer]]: order on their own and know that the order has been received.
-- [[STK-002-shop-owner]]: find complete orders without writing back and forth.
+- [[STK-002-bookshop-owner]]: find complete orders without writing back and forth.
 
 ## Main flow
 
 1. The [[STK-001-customer]] orders the book on their phone and pays through [[EIF-001-payperback]] ([[FR-002-order-a-book]]).
-2. The shop creates the [[DT-003-order]], shows the customer the [[DT-008-acknowledgement-of-receipt]] and lists the order in the order overview.
-3. The [[STK-002-shop-owner]] views the order on the bookshop computer and finds the details needed for shipping ([[FR-003-view-an-order]]).
+2. The online shop creates the [[DT-003-order]], shows the customer the [[DT-008-acknowledgement-of-receipt]] and lists the order in the order overview.
+3. The [[STK-002-bookshop-owner]] views the order on the bookshop computer and finds the details needed for shipping ([[FR-003-view-an-order]]).
 
 ## Extensions
 

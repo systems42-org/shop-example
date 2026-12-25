@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[DR-001-one-web-application-for-the-whole-shop]]"]
+related: ["[[DR-001-one-web-application-for-the-whole-online-shop]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -43,4 +43,4 @@ Chosen option: **TypeScript on Node.js and Fastify, rendered on the server**, be
 
 ## Pros and Cons of the Options
 
-- **A purely browser-based application** would be more complex than this shop needs.
+- **A purely browser-based application** would be more complex than this online shop needs.

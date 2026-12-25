@@ -15,14 +15,14 @@ steps:
   - {from: "[[EIF-001-payperback]]", to: "[[BB-003-payment-integration]]", message: "address of the payment page"}
   - {from: "[[BB-002-basket-and-order]]", to: "[[STK-001-customer]]", message: "direct to the payment page"}
   - {from: "[[STK-001-customer]]", to: "[[EIF-001-payperback]]", message: "pay", note: "in test mode, select 'successful' or 'declined' without entering payment details"}
-  - {from: "[[EIF-001-payperback]]", to: "[[STK-001-customer]]", message: "direct back to the shop"}
-  - {from: "[[STK-001-customer]]", to: "[[BB-002-basket-and-order]]", message: "open the shop again"}
+  - {from: "[[EIF-001-payperback]]", to: "[[STK-001-customer]]", message: "direct back to the online shop"}
+  - {from: "[[STK-001-customer]]", to: "[[BB-002-basket-and-order]]", message: "open the online shop again"}
   - {from: "[[BB-002-basket-and-order]]", to: "[[BB-003-payment-integration]]", message: "ask for the payment result"}
   - {from: "[[BB-003-payment-integration]]", to: "[[EIF-001-payperback]]", message: "query the payment result", note: "information from the browser is not trusted"}
   - {from: "[[EIF-001-payperback]]", to: "[[BB-003-payment-integration]]", message: "payment result"}
   - {from: "[[BB-002-basket-and-order]]", to: "[[STK-001-customer]]", message: "show the acknowledgement of receipt", note: "only after a successful payment, and after the order is saved"}
 realizes: ["[[FR-002-order-a-book]]"]
-decisions: ["[[DR-001-one-web-application-for-the-whole-shop]]"]
+decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]"]
 state: planned
 superseded-by:
 ---

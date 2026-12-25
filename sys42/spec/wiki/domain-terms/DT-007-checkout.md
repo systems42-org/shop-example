@@ -19,7 +19,7 @@ stereotype:
 
 **Definition.** A saved purchase attempt with the basket, the delivery address and the total amount, from the start of the payment until it succeeds.
 
-**In context.** The shop saves the checkout when the customer starts the payment.
+**In context.** The online shop saves the checkout when the customer starts the payment.
 
 - After a declined payment, the checkout stays open and the customer can start a new payment.
 - Only one payment is open at a time per checkout.

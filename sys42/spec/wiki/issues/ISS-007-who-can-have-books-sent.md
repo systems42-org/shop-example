@@ -12,7 +12,7 @@ severity: major
 kind: question
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: 2026-12-25
 ---
 
@@ -31,4 +31,4 @@ In the MVP, customers order as guests, and all orders are delivered. The deliver
 2. Every customer, abroad too. Postage and legal rules become more complex.
 3. Only regular customers who have moved away. The online shop has to recognise them.
 
-**Resolution.** Option 1, decided by Georg Navratil ([[STK-002-shop-owner]]): every customer, but only within Austria. The reason is the new packaging regulation. Applied in [[STK-001-customer]], [[FR-002-order-a-book]] and [[DT-006-delivery-address]]. Whether this applies permanently and how customers learn about it is open, see [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]].
+**Resolution.** Option 1, decided by Georg Navratil ([[STK-002-bookshop-owner]]): every customer, but only within Austria. The reason is the new packaging regulation. Applied in [[STK-001-customer]], [[FR-002-order-a-book]] and [[DT-006-delivery-address]]. Whether this applies permanently and how customers learn about it is open, see [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]].

@@ -12,7 +12,7 @@ severity: minor
 kind: question
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
@@ -22,7 +22,7 @@ resolved: null
 
 **Affects.** [[FR-002-order-a-book]], step 4, [[DT-006-delivery-address]] and [[STK-001-customer]]
 
-**Context / evidence.** The bookshop delivers within Austria only, because of the new packaging regulation ([[ISS-007-who-can-have-books-sent]]). The delivery address has no country, and the shop checks only that it is complete. A customer could therefore enter an address abroad and pay. Source: [[SRC-003-mvp-brief-for-shop-example]].
+**Context / evidence.** The bookshop delivers within Austria only, because of the new packaging regulation ([[ISS-007-who-can-have-books-sent]]). The delivery address has no country, and the online shop checks only that it is complete. A customer could therefore enter an address abroad and pay. Source: [[SRC-003-mvp-brief-for-shop-example]].
 
 **Options.**
 

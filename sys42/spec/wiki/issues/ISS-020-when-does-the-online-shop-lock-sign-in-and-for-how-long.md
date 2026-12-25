@@ -1,7 +1,8 @@
 ---
 id: ISS-020
 type: issue
-title: When does the shop lock sign-in, and for how long?
+title: When does the online shop lock sign-in, and for how long?
+aliases: ["When does the shop lock sign-in, and for how long?"]
 status: resolved
 created: 2026-12-25
 updated: 2026-12-25
@@ -12,13 +13,13 @@ severity: minor
 kind: gap
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: 2026-12-25
 ---
 
-# When does the shop lock sign-in, and for how long?
+# When does the online shop lock sign-in, and for how long?
 
-**What's unresolved.** After how many failed attempts the shop locks sign-in, and for how long.
+**What's unresolved.** After how many failed attempts the online shop locks sign-in, and for how long.
 
 **Affects.** [[FR-003-view-an-order]], extension 1c, and [[BB-005-sign-in]]
 

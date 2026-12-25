@@ -22,17 +22,17 @@ uses: []
 
 **Deliverable.** A pilot in which customers order a book they have already chosen on their phone for delivery, and the bookshop views the order on its computer. It tests [[FR-001-buy-a-chosen-book]] with made-up orders and [[EIF-001-payperback]] in test mode, and is not public. What the pilot uses for test payments is open, see [[ISS-019-what-does-the-pilot-use-for-test-payments]].
 
-**Before the pilot.** The [[STK-002-shop-owner]] decides which books the pilot offers. The [[STK-004-technical-contact-person]] imports them with their prices.
+**Before the pilot.** The [[STK-002-bookshop-owner]] decides which books the pilot offers. The [[STK-004-technical-contact-person]] imports them with their prices.
 
 **Not included.**
 - Everything in [[RDM-002-wholesaler]], [[RDM-003-go-live]] and [[RDM-004-collection-and-order-processing]].
-- Maintenance and approval of the range in the shop.
-- Order confirmation by email. The [[DT-008-acknowledgement-of-receipt]] appears only in the shop.
+- Maintenance and approval of the range in the online shop.
+- Order confirmation by email. The [[DT-008-acknowledgement-of-receipt]] appears only in the online shop.
 - [[DT-009-order-acceptance]], because all orders are made up.
 - Handling of missing responses from Payperback.
 
 **Sign-off.** The pilot is signed off when all three points are met:
 
 1. Two regular customers, Ingrid Moser and Paul Adler, and Fiona Ashworth, who has recently moved to the area, each order a book they know on a phone without help and can tell that their order has been received ([[QR-001-ordering-a-known-book-without-help]]).
-2. The shop owner goes through an order and finds all details needed for shipping.
+2. The bookshop owner goes through an order and finds all details needed for shipping.
 3. After a payment that is declined and then successful, there is exactly one order.

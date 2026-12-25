@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[DR-001-one-web-application-for-the-whole-shop]]", "[[CC-005-backup-and-recovery]]", "[[RES-002-monthly-budget-for-hosting-and-software]]"]
+related: ["[[DR-001-one-web-application-for-the-whole-online-shop]]", "[[CC-005-backup-and-recovery]]", "[[RES-002-monthly-budget-for-hosting-and-software]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -25,7 +25,7 @@ superseded-by: []
 
 ## Context and Problem Statement
 
-The shop stores its titles, checkouts and orders. At about ten orders a week the volume is small, and operation has to stay simple. Where is the data stored?
+The online shop stores its titles, checkouts and orders. At about ten orders a week the volume is small, and operation has to stay simple. Where is the data stored?
 
 ## Considered Options
 
@@ -36,7 +36,7 @@ The shop stores its titles, checkouts and orders. At about ten orders a week the
 
 Chosen option: **SQLite**, because it is enough for this volume and needs no database server.
 
-The shop switches to PostgreSQL as soon as one of these applies:
+The online shop switches to PostgreSQL as soon as one of these applies:
 
 - The application has to run on several servers.
 - Writes at the same time slow things down noticeably.

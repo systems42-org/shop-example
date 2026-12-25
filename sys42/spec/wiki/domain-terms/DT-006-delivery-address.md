@@ -33,4 +33,4 @@ relationships: []
 **Invariants / rules.**
 - The address is in Austria, because the bookshop delivers within Austria only ([[ISS-007-who-can-have-books-sent]]). How long this applies and how customers learn about it is open, see [[ISS-028-how-long-is-delivery-limited-to-austria-and-how-do-customers]].
 - A purchase can be paid for only once the delivery address is complete.
-- The shop checks that the address is complete, not that it exists.
+- The online shop checks that the address is complete, not that it exists.

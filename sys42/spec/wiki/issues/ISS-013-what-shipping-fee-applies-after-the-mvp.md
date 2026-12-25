@@ -12,13 +12,13 @@ severity: major
 kind: question
 category: requirements
 raised-by: agent
-owner: "[[STK-002-shop-owner]]"
+owner: "[[STK-002-bookshop-owner]]"
 resolved: null
 ---
 
 # What shipping fee applies after the MVP?
 
-**What's unresolved.** How the shop sets the shipping fee once real parcels are sent, from [[RDM-003-go-live]] onwards.
+**What's unresolved.** How the online shop sets the shipping fee once real parcels are sent, from [[RDM-003-go-live]] onwards.
 
 **Affects.** [[FR-002-order-a-book]], [[DT-003-order]], [[RDM-003-go-live]]
 
@@ -26,7 +26,7 @@ resolved: null
 
 **Options.**
 1. Keep the flat fee. The customer knows the total before paying, but the bookshop carries the difference on heavy parcels.
-2. Graduate the fee by weight or number of books. This is closer to the real cost, but the shop needs weights or a rule.
+2. Graduate the fee by weight or number of books. This is closer to the real cost, but the online shop needs weights or a rule.
 3. Work it out for each shipment. This matches today's practice, but the total is not known at payment.
 
 **Resolution.** Open.

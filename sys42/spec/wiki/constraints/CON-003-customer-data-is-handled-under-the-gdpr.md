@@ -13,8 +13,8 @@ category: legal
 
 # Customer data is handled under the GDPR
 
-**Constraint.** The online shop handles customer data in line with the GDPR. The shop owner has an overview of which service providers get customer data and what for.
+**Constraint.** The online shop handles customer data in line with the GDPR. The bookshop owner has an overview of which service providers get customer data and what for.
 
-**Rationale / origin.** Legal requirement, and a stated concern of the [[STK-002-shop-owner]].
+**Rationale / origin.** Legal requirement, and a stated concern of the [[STK-002-bookshop-owner]].
 
-**Impact.** Every service provider that gets customer data is named to the shop owner with its purpose. Who keeps the overview is open, see [[ISS-011-who-keeps-the-overview-of-service-providers]]. Whether these providers may process the data outside Austria is open, see [[ISS-010-may-service-providers-process-customer-data-outside-austria]]. For storage, [[CON-002-order-data-and-backups-stay-in-austria]] applies.
+**Impact.** Every service provider that gets customer data is named to the bookshop owner with its purpose. Who keeps the overview is open, see [[ISS-011-who-keeps-the-overview-of-service-providers]]. Whether these providers may process the data outside Austria is open, see [[ISS-010-may-service-providers-process-customer-data-outside-austria]]. For storage, [[CON-002-order-data-and-backups-stay-in-austria]] applies.

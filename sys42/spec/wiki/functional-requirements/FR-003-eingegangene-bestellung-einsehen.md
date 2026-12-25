@@ -59,7 +59,7 @@ Die Buchhandlung kann ein Buch nur ohne Rückfrage verschicken, wenn die Bestell
 
 ## Extensions
 
-- *1a.* Die Anmeldung ist falsch → Der Shop verweigert den Zugang ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 5]]). Der Ablauf endet ohne Einsicht in Bestellungen.
+- *1a.* Die Anmeldung ist falsch → Der Shop verweigert den Zugang ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 5]]) und meldet „Name oder Passwort stimmt nicht.“ Die Meldung ist bei falschem Namen und bei falschem Passwort dieselbe ([[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]). Der Ablauf endet ohne Einsicht in Bestellungen.
 - *1b.* Die Anmeldung war so oft falsch, dass die Sperre aus [[QR-006-bestellubersicht-nur-fur-berechtigte]] greift → Der Shop sperrt das Konto vorübergehend. Der Ablauf endet ohne Einsicht in Bestellungen.
 
 ## Mindestgarantie
@@ -80,4 +80,4 @@ Die Bestellung bleibt unverändert. Ohne Anmeldung zeigt der Shop keine Kundenda
 - **Übergeordnet:** siehe `parent:`.
 
 > [!note] Offene Punkte
-> Welche Meldungen zeigt der Shop bei falscher Anmeldung (Schritt 1) und ohne Bestellungen (Schritt 3)? [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]
+> Welche Meldung zeigt der Shop während einer Sperre (Schritt 1b), und welchen Hinweis ohne Bestellungen (Schritt 3)? [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]

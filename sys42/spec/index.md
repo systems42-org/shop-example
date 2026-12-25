@@ -130,7 +130,7 @@
 - [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
 - [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: Abbruch bei Payperback ist nicht geregelt
 - [[ISS-010-lasst-sich-der-warenkorb-andern]]: Mengen ändern und Titel entfernen
-- [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: falsche Anmeldung und leere Übersicht
+- [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: teilweise entschieden, offen sind Sperre und leere Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: Gerät und Bedingungen für QR-004
 - [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
 - [[ISS-014-wo-liegen-die-sicherungen]]: gelöst, ausschließlich in Österreich

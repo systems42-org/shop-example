@@ -1,5 +1,5 @@
 system_name: Shop Example
-tagline: Ein einfacher Online-Shop als Systems42-Beispiel für Cockburn-Use-Cases.
+tagline: "Online-Shop der Buchhandlung Wiederkehr, spezifiziert mit GPT-6.1 Terra"
 language: de
 dashboard_version: 0.33.0
 default_stereotypes:

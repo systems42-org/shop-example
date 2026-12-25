@@ -2,7 +2,7 @@
 id: ISS-006
 type: issue
 title: "Backup storage location: Finland vs Austria only"
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
@@ -13,7 +13,7 @@ kind: contradiction
 category: architecture
 raised-by: capture
 owner: "[[STK-002-shop-owner]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 # Backup storage location: Finland vs Austria only
@@ -29,4 +29,4 @@ resolved: null
 2. Relax CON-002 to "within the EU" for backups and keep Finland.
 3. Keep Austria-only and treat Finland as a recorded exception with the owner's explicit sign-off.
 
-**Resolution.** Open.
+**Resolution.** Option 1, decided by [[STK-002-shop-owner]] (Georg Navratil) on 2026-12-25: backups stay in Austria only, so [[CON-002-order-data-and-backups-stay-within-the-country-gdpr]] is unchanged and [[DN-003-backup-storage]] moves to object storage in a data centre in Austria at 19 EUR per month instead of 4 EUR in Finland; total operating costs rise from 22 to 37 EUR per month ([[RES-002-operating-costs-and-maintenance-time]]), still within the 50 EUR cap of [[CON-003-budget-limits-for-introduction-and-operation]].

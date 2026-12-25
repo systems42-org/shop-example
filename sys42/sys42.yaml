@@ -1,5 +1,6 @@
-system_name: "Systems42"
-tagline: ""
+system_name: "Shop Example (Opus)"
+tagline: "The online shop of Buchhandlung Wiederkehr, specified with Claude Opus 5.6"
 language: "en"
 dashboard_version: "0.33.0"
 brand: custom/brand/
+default_stereotypes: {functional-requirement: use-case}

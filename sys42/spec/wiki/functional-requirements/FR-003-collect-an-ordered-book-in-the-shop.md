@@ -5,8 +5,8 @@ title: Collect an ordered book in the shop
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
-related: ["[[FR-002-order-a-chosen-book-online]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[FR-002-order-a-chosen-book-online]]", "[[RDM-004-release-4-collection-and-order-processing]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -32,7 +32,7 @@ use-case-scope: "[[CTX-001-shop-example-online-shop]]"
 
 ## Rationale
 
-The shop today already puts books aside for collection after an enquiry; the online shop keeps that model for online orders.
+The shop today already puts books aside for collection after an enquiry; the online shop keeps that model for online orders. Per [[SRC-003-mvp-brief-for-shop-example]], collection is not part of the MVP pilot (which is delivery-only) but belongs to release 4 ([[RDM-004-release-4-collection-and-order-processing]]).
 
 ## Stakeholders & interests
 
@@ -75,4 +75,4 @@ None beyond the parent use case.
 - **Children:** rely on `parent:` backlinks.
 
 > [!note] Open points
-> - Shipment is the alternative fulfilment option; launch scope of both: [[ISS-002-shipping-to-customers-who-moved-away-in-scope-for-launch]].
+> None.

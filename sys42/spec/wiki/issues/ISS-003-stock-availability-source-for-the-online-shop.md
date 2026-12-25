@@ -2,18 +2,18 @@
 id: ISS-003
 type: issue
 title: Stock availability source for the online shop
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]"]
-related: ["[[FR-001-browse-and-find-books]]", "[[FR-002-order-a-chosen-book-online]]", "[[CTX-001-shop-example-online-shop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-buchhandlung-wiederkehr]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[FR-001-browse-and-find-books]]", "[[FR-002-order-a-chosen-book-online]]", "[[CTX-001-shop-example-online-shop]]", "[[RDM-002-release-2-wholesaler]]"]
 tags: [issue]
 severity: major
 kind: question
 category: functional
 raised-by: capture
 owner: [[STK-002-shop-owner]]
-resolved: null
+resolved: 2026-12-25
 ---
 
 # Stock availability source for the online shop
@@ -29,4 +29,4 @@ resolved: null
 2. Show stock plus "can be ordered" and let the staff confirm per order.
 3. Integrate the book trade's catalogue/availability live — most convenient for buyers, but adds an external interface.
 
-**Resolution.** Open.
+**Resolution.** For the MVP, no stock source is queried: all items offered in the pilot are treated as available for delivery, and the catalogue is imported by the [[STK-003-technical-support-provider]]. Catalogue and availability from a book wholesaler come with release 2 ([[RDM-002-release-2-wholesaler]]); their detailed requirements will be described in separate sources. Decided in the closing round of [[SRC-003-mvp-brief-for-shop-example]].

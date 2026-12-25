@@ -5,8 +5,8 @@ title: Basket
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: []
-related: []
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
+related: ["[[FR-002-order-a-chosen-book-online]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

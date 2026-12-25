@@ -5,13 +5,13 @@ title: Order a book
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[FR-003-view-an-order]]", "[[DT-001-book]]", "[[DT-002-basket]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-002-immediate-feedback-after-ordering]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[RDM-001-mvp]]", "[[RDM-003-go-live]]", "[[ISS-013-what-shipping-fee-applies-after-the-mvp]]", "[[ISS-014-how-do-customers-find-a-book-in-the-range]]", "[[ISS-015-what-happens-when-a-customer-abandons-the-payment]]", "[[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]", "[[ISS-007-who-can-have-books-sent]]"]
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
+related: ["[[FR-003-view-an-order]]", "[[DT-001-book]]", "[[DT-002-basket]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-002-immediate-feedback-after-ordering]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[RDM-001-mvp]]", "[[RDM-003-go-live]]", "[[ISS-013-what-shipping-fee-applies-after-the-mvp]]", "[[ISS-014-how-do-customers-find-a-book-in-the-range]]", "[[ISS-015-what-happens-when-a-customer-abandons-the-payment]]", "[[ISS-004-how-quickly-must-the-customer-see-that-the-order-was-receive]]", "[[ISS-007-who-can-have-books-sent]]", "[[DT-007-checkout]]", "[[RS-001-pay-for-an-order]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-001-buy-a-chosen-book]]"]
-building-blocks: []
+building-blocks: ["[[BB-001-title-list]]", "[[BB-002-basket-and-order]]", "[[BB-003-payment-integration]]"]
 priority: Must
 lane: backbone
 order: 1
@@ -54,7 +54,7 @@ The customer wants to buy a book they already know and opens the shop.
 3. The customer adds the book to the [[DT-002-basket]] and checks the books and quantities there.
 4. The customer starts ordering as a guest and enters the [[DT-006-delivery-address]].
 5. The shop shows the total amount: the book prices plus a flat shipping fee of EUR 5 per order.
-6. The customer starts the payment.
+6. The customer starts the payment. The shop saves the [[DT-007-checkout]].
 7. The shop passes the total amount shown to [[EIF-001-payperback]].
 8. [[EIF-001-payperback]] reports that the payment was successful.
 9. The shop creates the [[DT-003-order]] and immediately shows the customer an order confirmation with the order number and a shipping commitment: the bookshop will send the books. The commitment names no date ([[SRC-003-mvp-brief-for-shop-example|SRC-003, closing round 4]]).
@@ -64,7 +64,8 @@ The customer wants to buy a book they already know and opens the shop.
 - *1a.* The book is not in the range → the shop points out that it is not offered. The basket stays unchanged. The customer continues at step 1 or ends.
 - *4a.* The basket is empty → the shop does not allow an order and points this out. The customer continues at step 1.
 - *4b.* The delivery address is incomplete → the shop names the missing details and allows payment only once they have been added. The flow resumes at step 5. The shop does not check whether the address exists.
-- *8a.* [[EIF-001-payperback]] reports that the payment was declined → the shop shows this and keeps the basket and the delivery address. The customer can try again from step 6. If the payment then succeeds, there is exactly one order.
+- *8a.* [[EIF-001-payperback]] reports that the payment was declined → the shop shows this and keeps the basket and the delivery address. The customer can try again from step 6. If the payment then succeeds, there is exactly one order. Only one payment is open at a time per checkout.
+- *9a.* The customer reloads the page → there is still only this one order.
 
 ## Minimal guarantee
 

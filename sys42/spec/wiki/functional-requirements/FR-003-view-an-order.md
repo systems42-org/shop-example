@@ -5,13 +5,13 @@ title: View an order
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[RDM-001-mvp]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-016-what-messages-does-the-order-overview-show]]"]
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
+related: ["[[FR-002-order-a-book]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[QR-003-confirmed-orders-survive-an-outage]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[RDM-001-mvp]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-016-what-messages-does-the-order-overview-show]]", "[[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-001-buy-a-chosen-book]]"]
-building-blocks: []
+building-blocks: ["[[BB-002-basket-and-order]]", "[[BB-004-order-overview]]", "[[BB-005-sign-in]]"]
 priority: Must
 lane: backbone
 order: 2
@@ -57,6 +57,7 @@ The shop owner wants to see which orders have come in.
 
 - *1a.* The [[STK-003-sales-assistant]] signs in instead of the shop owner → the flow continues at step 2 in the same way.
 - *1b.* The sign-in is incorrect → the shop refuses access and shows no orders. The use case ends.
+- *1c.* Several sign-ins have failed → the shop locks sign-in temporarily.
 
 ## Minimal guarantee
 
@@ -76,4 +77,5 @@ The shop owner has all details needed for shipping.
 
 > [!note] Open points
 > - The messages after an incorrect sign-in and for an empty order overview: [[ISS-016-what-messages-does-the-order-overview-show]].
+> - The number of failed sign-ins and the length of the lock: [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]].
 > - Processing orders in the shop comes with [[RDM-004-collection-and-order-processing]].

@@ -8,6 +8,7 @@
 - [[DT-004-enquiry]]: a question to the bookshop about a book, before any order
 - [[DT-005-order-item]]: one book in an order, with quantity and unit price
 - [[DT-006-delivery-address]]: where the bookshop sends an order
+- [[DT-007-checkout]]: a saved purchase attempt, from the start of the payment until it succeeds
 
 ## Goals
 
@@ -77,15 +78,41 @@
 
 ## Building blocks
 
+- [[BB-001-title-list]]: the books offered in the MVP
+- [[BB-002-basket-and-order]]: basket, address, total amount and order
+- [[BB-003-payment-integration]]: the only connection to Payperback
+- [[BB-004-order-overview]]: shows the orders to the bookshop team
+- [[BB-005-sign-in]]: checks who may open the order overview
+- [[BB-006-wholesaler-catalogue]]: later replaces the Title List and adds availability
+
 ## Solution strategy
+
+- [[SOL-001-shop-example]]: as few parts as possible, easy to hand over
 
 ## Runtime scenarios
 
+- [[RS-001-pay-for-an-order]]: from the start of the payment to the order confirmation
+
 ## Deployment nodes
+
+- [[DN-001-virtual-server]]: in a data centre in Vienna
+  - [[DN-002-shop-application]]: the application with all components and its database
+  - [[DN-003-test-environment]]: separate, with its own database
+- [[DN-004-backup-storage]]: object storage for the backups, location open
 
 ## Crosscutting concepts
 
+- [[CC-001-amounts-of-money-in-whole-cents]]: how amounts are stored and calculated
+- [[CC-002-logging]]: no names, addresses or passwords
+- [[CC-003-error-messages]]: plain language, and what happens next
+- [[CC-004-automated-tests]]: every process of the MVP, before every new version
+- [[CC-005-backup-and-recovery]]: continuous transfer, daily copies and practised recovery
+
 ## Decisions
+
+- [[DR-001-one-web-application-for-the-whole-shop]]: instead of separate services or a shop platform
+- [[DR-002-typescript-with-pages-rendered-on-the-server]]: instead of a purely browser-based application
+- [[DR-003-sqlite-stores-all-data]]: instead of PostgreSQL, with conditions for a switch
 
 ## Issues
 
@@ -105,9 +132,14 @@
 - [[ISS-014-how-do-customers-find-a-book-in-the-range]]: search or list only
 - [[ISS-015-what-happens-when-a-customer-abandons-the-payment]]: basket and address kept or not
 - [[ISS-016-what-messages-does-the-order-overview-show]]: after an incorrect sign-in, and without orders
+- [[ISS-017-where-are-the-backups-stored]]: Austria or Finland
+- [[ISS-018-may-the-last-orders-before-a-server-failure-be-lost]]: the backup is a few seconds behind
+- [[ISS-019-what-does-the-pilot-use-for-test-payments]]: Payperback's test mode or a separate test service
+- [[ISS-020-when-does-the-shop-lock-sign-in-and-for-how-long]]: number of failed attempts and length of the lock
 
 ## Sources
 
 - [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]: interview with Georg Navratil, owner of Buchhandlung Wiederkehr
 - [[SRC-002-have-you-understood-me-correctly]]: feedback by email from Georg Navratil on the first draft
 - [[SRC-003-mvp-brief-for-shop-example]]: product brief by Miriam Steinbacher, with the MVP and an outlook on three releases
+- [[SRC-004-technical-concept-for-shop-example]]: technical concept by Amina Hodžić, with decisions, components, payment process and operations

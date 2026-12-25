@@ -5,8 +5,8 @@ title: MVP
 status: draft
 created: 2026-12-25
 updated: 2026-12-25
-sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[CTX-001-shop-example-context]]", "[[FR-001-buy-a-chosen-book]]", "[[EIF-001-payperback]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[CON-004-development-and-testing-use-made-up-orders]]", "[[RDM-002-wholesaler]]", "[[RDM-003-go-live]]", "[[RDM-004-collection-and-order-processing]]"]
+sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
+related: ["[[CTX-001-shop-example-context]]", "[[FR-001-buy-a-chosen-book]]", "[[EIF-001-payperback]]", "[[QR-001-ordering-a-known-book-without-help]]", "[[QR-005-range-usable-quickly-on-a-phone]]", "[[QR-006-accessible-ordering-process]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]", "[[CON-004-development-and-testing-use-made-up-orders]]", "[[RDM-002-wholesaler]]", "[[RDM-003-go-live]]", "[[RDM-004-collection-and-order-processing]]", "[[ISS-019-what-does-the-pilot-use-for-test-payments]]", "[[CC-004-automated-tests]]"]
 tags: [roadmap-entry]
 kind: release
 release-key: "mvp"
@@ -20,7 +20,7 @@ uses: []
 
 # MVP
 
-**Deliverable.** A pilot in which customers order a book they have already chosen on their phone for delivery, and the bookshop views the order on its computer. It tests [[FR-001-buy-a-chosen-book]] with made-up orders and [[EIF-001-payperback]] in test mode, and is not public.
+**Deliverable.** A pilot in which customers order a book they have already chosen on their phone for delivery, and the bookshop views the order on its computer. It tests [[FR-001-buy-a-chosen-book]] with made-up orders and [[EIF-001-payperback]] in test mode, and is not public. What the pilot uses for test payments is open, see [[ISS-019-what-does-the-pilot-use-for-test-payments]].
 
 **Before the pilot.** The [[STK-002-shop-owner]] decides which books the pilot offers. The [[STK-004-technical-contact-person]] imports them with their prices.
 

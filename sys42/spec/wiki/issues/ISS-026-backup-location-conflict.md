@@ -2,7 +2,7 @@
 id: ISS-026
 type: issue
 title: Backup location conflict
-status: open
+status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
@@ -13,7 +13,7 @@ kind: question
 category:
 raised-by: agent
 owner: "[[STK-002-bookshop-owner]]"
-resolved: null
+resolved: 2026-12-25
 ---
 
 # Backup location conflict
@@ -24,4 +24,4 @@ resolved: null
 
 **Context / evidence.** The concept proposes Finland; the constraint requires all order data copies in Austria. See [[SRC-004-technical-concept-for-shop-example]].
 
-**Resolution.** Open.
+**Resolution.** Georg Navratil decided that all backups containing order data stay in Austria. Austrian backup storage costs EUR 19 per month; the total for server, backup storage, domain and monitoring is EUR 37 per month.

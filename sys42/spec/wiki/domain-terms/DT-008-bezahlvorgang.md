@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RS-001-warenkorb-bezahlen]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RS-001-warenkorb-bezahlen]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[CC-005-sicherung-und-wiederherstellung]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]"]
 tags: [domain-term]
 aliases: []
 translations: {}
@@ -41,6 +41,8 @@ source-of-truth: Shop Example
 - Ändern sich danach Warenkorb oder Lieferanschrift, beginnt ein neuer Bezahlvorgang, und der alte wird geschlossen ([[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]).
 - Aus einem Bezahlvorgang entsteht höchstens eine Bestellung, auch wenn die Seite neu geladen wird.
 - Es gelten die Preise beim Start der Zahlung ([[SRC-004-technisches-konzept-fur-shop-example#Closing round|Antwort 1]]).
+- Entsteht keine Bestellung, löscht der Shop den Bezahlvorgang 7 Tage nach dem letzten Zahlungsversuch. In den täglichen Kopien darf er bis zu 30 Tage länger bleiben ([[CC-005-sicherung-und-wiederherstellung]]).
+- Einen bezahlten Bezahlvorgang ohne Bestellung löscht der Shop erst, wenn die Zahlung geklärt ist ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
 
 > [!note] Offene Punkte
-> Wie lange bleiben echte Bezahlvorgänge ohne Bestellung gespeichert? [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]
+> Wie löscht der Shop abgelaufene Bezahlvorgänge nach einer Wiederherstellung wieder? [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]

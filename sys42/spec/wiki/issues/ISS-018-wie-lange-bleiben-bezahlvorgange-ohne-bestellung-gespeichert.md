@@ -18,10 +18,7 @@ resolved: null
 
 # Wie lange bleiben Bezahlvorgänge ohne Bestellung gespeichert?
 
-**Was offen ist.** Nach welcher Frist löscht der Shop echte Bezahlvorgänge, aus denen keine Bestellung entstanden ist? Dazu gehört:
-- Ab wann zählt die Frist, zum Beispiel ab dem letzten Zahlungsversuch?
-- Dürfen die Daten in den täglichen Kopien bis zu 30 Tage länger bleiben, und wie werden abgelaufene Vorgänge nach einer Wiederherstellung wieder gelöscht?
-- Bleiben bezahlte Vorgänge ohne Bestellung gespeichert, bis die Zahlung geklärt ist ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]])?
+**Was offen ist.** Wie löscht der Shop abgelaufene Bezahlvorgänge nach einer Wiederherstellung wieder? Eine zurückgespielte Sicherung kann Vorgänge enthalten, deren Frist schon abgelaufen ist. Frist, Beginn, tägliche Kopien und bezahlte Vorgänge sind entschieden.
 
 **Betrifft.** [[DT-008-bezahlvorgang]], [[CON-003-kundendaten-nach-dsgvo-verarbeiten]], [[CC-005-sicherung-und-wiederherstellung]], [[BB-002-warenkorb-und-bestellung]], [[RDM-003-go-live]]
 
@@ -31,4 +28,10 @@ resolved: null
 1. Löschung nach 7 Tagen: Die Daten bleiben nur kurz gespeichert. Das ist die Empfehlung.
 2. Eine andere Frist: Sie braucht eine Begründung nach [[CON-003-kundendaten-nach-dsgvo-verarbeiten]].
 
-**Entscheidung.** Teilweise entschieden von [[STK-002-inhaber-in]]: Die erfundenen Daten aus dem Pilot werden vor [[RDM-003-go-live]] gelöscht. Die Frist für echte Bezahlvorgänge ist offen.
+**Entscheidung.** Teilweise entschieden von [[STK-002-inhaber-in]]:
+- Die erfundenen Daten aus dem Pilot werden vor [[RDM-003-go-live]] gelöscht.
+- Option 1: Echte Bezahlvorgänge ohne Bestellung löscht der Shop 7 Tage nach dem letzten Zahlungsversuch.
+- In den täglichen Kopien dürfen sie bis zu 30 Tage länger bleiben.
+- Bezahlte Vorgänge ohne Bestellung werden erst gelöscht, wenn die Zahlung geklärt ist ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
+
+Offen ist das Löschen nach einer Wiederherstellung.

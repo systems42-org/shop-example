@@ -140,7 +140,7 @@
 - [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: gelöst, kleine Lücke zulässig, Abgleich mit Payperback
 - [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: gelöst, Testumgebung auf dem Server in Wien
 - [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: gelöst, neuer Bezahlvorgang, der alte wird geschlossen
-- [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: teilweise entschieden, offen ist die Löschfrist für echte Vorgänge
+- [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: teilweise entschieden, 7 Tage, offen ist das Löschen nach einer Wiederherstellung
 - [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: gelöst, 5 Fehlversuche, 15 Minuten, je Konto
 - [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: gelöst, Testbetrieb von Payperback
 - [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: gelöst, Behandlung erst ab dem Go-live

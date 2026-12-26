@@ -2,7 +2,7 @@
 id: ISS-036
 type: issue
 title: Wie erreichen die Testpersonen die Testumgebung?
-status: open
+status: resolved
 created: 2026-12-26
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
@@ -13,7 +13,7 @@ kind: gap
 category: architecture
 raised-by: agent
 owner: "[[STK-004-technische-ansprechperson]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Wie erreichen die Testpersonen die Testumgebung?
@@ -28,4 +28,6 @@ resolved: null
 1. Eigene Adresse über [[DN-002-webserver]], mit einem gemeinsamen Zugangsschutz für den Pilot: Fremde bleiben draußen. Die Testpersonen brauchen vor dem Test die Zugangsdaten. Das ist die Empfehlung.
 2. Eigene Adresse ohne Schutz: Der Test beginnt ohne Zusatzschritt, aber wer die Adresse kennt, kann bestellen.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Option 1, entschieden von [[STK-004-technische-ansprechperson]]:
+- **Zugang:** Die Testumgebung bekommt eine eigene Adresse über [[DN-002-webserver]], mit einem gemeinsamen Zugangsschutz für den Pilot.
+- **Zugangsdaten:** Die Testpersonen bekommen sie vor dem Test.

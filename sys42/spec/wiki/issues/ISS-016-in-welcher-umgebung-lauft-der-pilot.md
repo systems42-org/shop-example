@@ -32,4 +32,4 @@ resolved: 2026-12-26
 - **Begründung:** Die Testpersonen bestellen am eigenen Handy, und die Ladezeit wird über 4G gemessen. Der Entwicklungsrechner genügt deshalb nur für Entwicklung und automatische Tests.
 - **Wiederherstellung:** Sie wird getrennt vom Pilot vor dem Go-live ([[RDM-003-go-live]]) geprobt.
 
-Wie die Testpersonen die Testumgebung erreichen, ist offen: [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]
+Wie die Testpersonen die Testumgebung erreichen, regelt [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]].

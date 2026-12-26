@@ -97,7 +97,7 @@
 ## Deployment nodes
 
 - [[DN-001-server]]: virtueller Server in Wien
-- [[DN-002-webserver]]: verschlüsselte Verbindung
+- [[DN-002-webserver]]: verschlüsselte Verbindung, Zugangsschutz für die Testumgebung
 - [[DN-003-shop-anwendung]]: Shop mit allen Bausteinen und SQLite-Datei
 - [[DN-004-testumgebung]]: getrennt vom Shop, mit eigener Datenbank, Ort des Piloten
 - [[DN-005-testanwendung]]: dieselben Bausteine in der Testumgebung
@@ -158,7 +158,7 @@
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: teilweise entschieden, Annahme von Hand, zuerst die offene Rechtsfrage
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: teilweise entschieden, erst messen, offen ist der Wert
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: teilweise entschieden, Amina Hodžić gleicht ab, Georg Navratil gibt frei, offen sind die Fristen
-- [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot
+- [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: gelöst, eigene Adresse mit gemeinsamem Zugangsschutz
 - [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: Voraussetzungen für den Testbetrieb im Pilot
 - [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb
 - [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]: nachträglich anlegen oder zurückzahlen, ab dem Go-live

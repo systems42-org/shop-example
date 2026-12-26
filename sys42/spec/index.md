@@ -150,7 +150,7 @@
 - [[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]: gelöst, eigene Seiten im MVP, Nachweis für die Bezahlseite vor dem Go-live
 - [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: gelöst, Beobachtung ohne Einfluss auf die Abnahme
 - [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: gelöst, „Titel“ ist nur das Attribut
-- [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
+- [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: gelöst, beide Personen befragt
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: gelöst, nur Fehlversuche in Folge
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: gelöst, Land fest auf Österreich, Postleitzahl mit vier Ziffern

@@ -6,13 +6,13 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]", "[[RES-001-budget-fur-die-einfuhrung]]", "[[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]"]
+related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]", "[[RES-001-budget-fur-die-einfuhrung]]", "[[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]", "[[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]", "[[QR-003-betreuung-an-eine-andere-person-ubergeben]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
 role: Entwicklung und technische Betreuung des Shops
-influence:
-interest:
+influence: high
+interest: medium
 provides: []
 receives: []
 nature: person
@@ -23,7 +23,12 @@ context-role: none
 
 **Kurzbild.** Die feste Ansprechperson der Buchhandlung für den Shop. Sie bespricht mit [[STK-002-inhaber-in]], was der Shop können soll, baut ihn und kümmert sich nach dem Start um die Technik. Amina Hodžić hat diese Rolle ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 9]]). Für den Pilot spielt Amina Hodžić das [[DT-006-sortiment]] mit Preisen ein.
 
-**Ziele.** Offen.
+**Ziele.**
+- Ein Shop, der wenig Betreuung braucht ([[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]).
+- Ein Shop, den auch jemand anderer übernehmen kann ([[QR-003-betreuung-an-eine-andere-person-ubergeben]]).
+
+**Anliegen / Probleme.**
+- Ausfälle, für die keine Zeit vereinbart ist ([[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]).
 
 **Rahmen der Zusammenarbeit.**
 - Sie darf KI verwenden.

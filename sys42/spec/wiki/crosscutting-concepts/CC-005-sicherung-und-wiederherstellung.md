@@ -4,9 +4,9 @@ type: crosscutting-concept
 title: Sicherung und Wiederherstellung
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[RDM-003-go-live]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
@@ -30,10 +30,9 @@ superseded-by:
 
 **Abgleich.** Nach der Wiederherstellung werden die Zahlungen bei [[EIF-001-payperback]] mit den Bestellungen verglichen. Fehlt zu einer Zahlung die Bestellung, wird die Zahlung zurückgezahlt ([[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]).
 
-**Übung.** Die Wiederherstellung wird vor dem Start mit einer Testbestellung geübt, danach einmal im Quartal.
+**Übung.** Die Wiederherstellung wird vor dem Go-live ([[RDM-003-go-live]]) mit einer Testbestellung geübt, danach einmal im Quartal.
 
 ## Offene Punkte
 
 - Wie viele Sekunden darf die Verzögerung höchstens betragen? [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
 - Wer gleicht die Zahlungen ab und zahlt zurück, und bis wann? [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]
-- Vor welchem Start wird geübt? [[ISS-013-welcher-start-ist-gemeint]]

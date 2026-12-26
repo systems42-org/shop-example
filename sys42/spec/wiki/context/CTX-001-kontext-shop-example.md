@@ -4,9 +4,9 @@ type: context
 title: Kontext Shop Example
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]"]
+related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -21,6 +21,7 @@ diagram: generated
 **Im MVP** ([[RDM-001-mvp]]) bestellen Kund:innen als Gast zur Lieferung, und die Buchhandlung sieht Bestellungen nur ein. Noch nicht enthalten sind:
 - Katalog, Verfügbarkeit und Nachbestellung über einen Großhändler: [[RDM-002-grohandler]]
 - Echtbetrieb der Zahlung, Bestellbestätigung per E-Mail, Storno, Rechtstexte und ausbleibende Rückmeldungen von Payperback: [[RDM-003-go-live]]
+- Wiederherstellung nach einem Ausfall ([[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]). Sie wird vor [[RDM-003-go-live]] gezeigt.
 - [[DT-010-bestellannahme]]. Ihr Ablauf ist vor [[RDM-003-go-live]] zu klären.
 - Abholung im Laden und Bearbeitung von Bestellungen: [[RDM-004-abholung-und-bestellbearbeitung]]
 - Pflege und Freigabe des Sortiments ([[DT-006-sortiment]]) im Shop. Ein Release dafür ist nicht festgelegt.

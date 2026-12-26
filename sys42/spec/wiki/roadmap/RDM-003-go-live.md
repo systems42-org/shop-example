@@ -4,9 +4,9 @@ type: roadmap-entry
 title: Go-live
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]"]
+related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[ISS-013-welcher-start-ist-gemeint]]"]
 tags: [roadmap-entry]
 kind: deliverable
 release-key:
@@ -27,6 +27,7 @@ uses: []
 
 **Bedingungen.**
 - [[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]
+- Die Wiederherstellung einer Testbestellung aus einer Sicherung ist [[STK-002-inhaber-in]] vorgeführt ([[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]).
 - Der Ablauf der [[DT-010-bestellannahme]] ist geklärt, auch rechtlich ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
 - Die erfundenen Daten aus dem Pilot sind gelöscht ([[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]).
 

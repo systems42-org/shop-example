@@ -16,7 +16,7 @@
 ## Goals
 
 - [[GOAL-001-vision-shop-example]]: Vision, ein einfacher Online-Shop der Buchhandlung Wiederkehr für bereits ausgesuchte Bücher
-- [[GOAL-002-bestellungen-direkt-uber-die-website]]: im Schnitt zehn Direktbestellungen pro Woche, drei Monate nach dem Start
+- [[GOAL-002-bestellungen-direkt-uber-die-website]]: im Schnitt zehn Direktbestellungen pro Woche, drei Monate nach dem Go-live
 - [[GOAL-003-weniger-ruckfragen-vor-einer-bestellung]]: seltener Rückfragen zu Titel, Adresse oder Abholung
 
 ## Stakeholders
@@ -134,7 +134,7 @@
 - [[ISS-010-lasst-sich-der-warenkorb-andern]]: gelöst, Mengen ändern und Bücher entfernen
 - [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: teilweise entschieden, offen sind Sperre und leere Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: teilweise entschieden, offen sind Zahl der Messungen und Umfang des Sortiments
-- [[ISS-013-welcher-start-ist-gemeint]]: Pilot oder Go-live bei QR-002 und GOAL-002
+- [[ISS-013-welcher-start-ist-gemeint]]: gelöst, in beiden Fällen der Go-live
 - [[ISS-014-wo-liegen-die-sicherungen]]: gelöst, ausschließlich in Österreich
 - [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: gelöst, kleine Lücke zulässig, Abgleich mit Payperback
 - [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: Testumgebung oder spätere Umgebung

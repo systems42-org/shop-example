@@ -4,9 +4,9 @@ type: roadmap-entry
 title: MVP
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[QR-001-bekanntes-buch-allein-am-handy-bestellen]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[EIF-001-payperback]]", "[[CTX-001-kontext-shop-example]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]"]
+related: ["[[QR-001-bekanntes-buch-allein-am-handy-bestellen]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[EIF-001-payperback]]", "[[CTX-001-kontext-shop-example]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]", "[[ISS-013-welcher-start-ist-gemeint]]"]
 tags: [roadmap-entry]
 kind: release
 release-key: "mvp"
@@ -20,7 +20,7 @@ uses: []
 
 # MVP
 
-**Lieferumfang.** Ein Pilot, in dem Kund:innen ein bekanntes Buch am Handy zur Lieferung bestellen und die Buchhandlung die Bestellung am Ladencomputer einsieht. Was das MVP nicht enthält, steht in [[CTX-001-kontext-shop-example]]. Der gesamte Umfang samt Qualitätsanforderungen ist Muss ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 6]]).
+**Lieferumfang.** Ein Pilot, in dem Kund:innen ein bekanntes Buch am Handy zur Lieferung bestellen und die Buchhandlung die Bestellung am Ladencomputer einsieht. Was das MVP nicht enthält, steht in [[CTX-001-kontext-shop-example]]. Der gesamte Umfang samt Qualitätsanforderungen ist Muss ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 6]]). Ausgenommen ist die Wiederherstellung nach einem Ausfall ([[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]): Sie gehört nicht zum MVP und wird vor [[RDM-003-go-live]] gezeigt ([[ISS-013-welcher-start-ist-gemeint]]).
 
 **Rahmen.**
 - [[STK-002-inhaber-in]] legt vor dem Test fest, welche Titel der Pilot anbietet. [[STK-004-technische-ansprechperson]] spielt sie mit Preisen ein.

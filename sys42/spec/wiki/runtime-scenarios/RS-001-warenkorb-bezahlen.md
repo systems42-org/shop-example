@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-009-eingangsbestatigung]]", "[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]"]
+related: ["[[DT-009-eingangsbestatigung]]", "[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]"]
 tags: [runtime-scenario]
 steps:
   - {from: "[[STK-001-kaufer-in]]", to: "[[BB-002-warenkorb-und-bestellung]]", message: "Zahlung starten", note: "Der Baustein berechnet den Gesamtbetrag auf dem Server und speichert den Bezahlvorgang"}
@@ -39,7 +39,7 @@ superseded-by:
 
 **Neu geladene Seite.** Lädt [[STK-001-kaufer-in]] die Seite neu, bleibt es bei einer Bestellung.
 
-**Keine Rückkehr zum Shop.** Kehrt [[STK-001-kaufer-in]] nach der Zahlung nicht zurück, fragt der Shop das Ergebnis nicht ab. Er behandelt den Fall erst ab [[RDM-003-go-live]] ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]).
+**Keine Rückkehr zum Shop.** Kehrt [[STK-001-kaufer-in]] nach der Zahlung nicht zurück, fragt der Shop das Ergebnis im MVP nicht ab ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]). Ab [[RDM-003-go-live]] fragt er offene Zahlungen regelmäßig ab und legt die Bestellung nachträglich an ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
 
 **Testbetrieb.** Der Pilot läuft über den Testbetrieb von Payperback. In der Entwicklung antwortet [[DN-006-payperback-testdienst]] anstelle von Payperback.
 

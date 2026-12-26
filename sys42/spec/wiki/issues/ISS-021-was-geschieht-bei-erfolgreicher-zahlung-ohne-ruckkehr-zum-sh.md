@@ -30,4 +30,4 @@ resolved: 2026-12-26
 
 **Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: Der Shop behandelt den Fall erst ab [[RDM-003-go-live]], wie eine ausbleibende Rückmeldung.
 
-Was der Shop dann tut, ist offen: [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]
+Was der Shop dann tut, regelt [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]].

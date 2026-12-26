@@ -20,7 +20,7 @@ uses: []
 # Go-live
 
 **Lieferumfang.** Der Shop öffnet für echte Kundschaft. Dazu kommen:
-- Echtbetrieb der Zahlung, einschließlich ausbleibender Rückmeldungen von [[EIF-001-payperback]] und erfolgreicher Zahlungen ohne Rückkehr zum Shop ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]). Wie der Shop damit umgeht, ist offen ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
+- Echtbetrieb der Zahlung, einschließlich ausbleibender Rückmeldungen von [[EIF-001-payperback]] und erfolgreicher Zahlungen ohne Rückkehr zum Shop ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]). Der Shop fragt offene Zahlungen regelmäßig ab und legt eine fehlende Bestellung nachträglich an. Einzelheiten sind offen ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
 - Bestellbestätigung per E-Mail
 - [[DT-010-bestellannahme]] von Hand durch [[STK-002-inhaber-in]], per E-Mail bis [[RDM-004-abholung-und-bestellbearbeitung]]
 - Storno

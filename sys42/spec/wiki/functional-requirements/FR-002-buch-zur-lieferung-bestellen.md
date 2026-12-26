@@ -69,7 +69,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 - *8a.* [[EIF-001-payperback]] lehnt die Zahlung ab → Der Shop zeigt die Ablehnung an und behält Warenkorb und Lieferanschrift. Es entsteht keine Bestellung. Weiter mit Schritt 6, oder der Ablauf endet ohne Bestellung.
 - *8b.* [[STK-001-kaufer-in]] bricht die Zahlung bei [[EIF-001-payperback]] ab → Der Abbruch wirkt wie eine Ablehnung ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]). Weiter wie in 8a.
 - *8c.* [[STK-001-kaufer-in]] ändert nach einer Ablehnung oder einem Abbruch den Warenkorb oder die Lieferanschrift → Ein neuer [[DT-008-bezahlvorgang]] beginnt, der alte wird geschlossen ([[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]). Weiter mit Schritt 5.
-- *8d.* [[STK-001-kaufer-in]] bezahlt erfolgreich, kehrt aber nicht zum Shop zurück → Im MVP entsteht keine Bestellung. Der Shop behandelt den Fall erst ab [[RDM-003-go-live]], wie eine ausbleibende Rückmeldung ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]).
+- *8d.* [[STK-001-kaufer-in]] bezahlt erfolgreich, kehrt aber nicht zum Shop zurück → Im MVP entsteht keine Bestellung. Ab [[RDM-003-go-live]] fragt der Shop offene Zahlungen regelmäßig ab und legt die Bestellung nachträglich an ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]], [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
 
 ## Mindestgarantie
 
@@ -94,4 +94,4 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebro
 > [!note] Offene Punkte
 > Meldet Payperback einen Abbruch der Zahlung (Schritt 8b)? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]
 > Gibt es ab dem Go-live eine Höchstmenge je Buch (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
-> Was tut der Shop ab dem Go-live mit einer bezahlten, aber fehlenden Bestellung (Schritt 8d)? [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]
+> Wie oft fragt der Shop ab dem Go-live offene Zahlungen ab, und wie erfährt die Kundschaft von der nachträglichen Bestellung (Schritt 8d)? [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]

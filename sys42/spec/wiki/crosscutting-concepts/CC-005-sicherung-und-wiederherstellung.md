@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[STK-002-inhaber-in]]", "[[RDM-003-go-live]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[DT-008-bezahlvorgang]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]", "[[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[STK-002-inhaber-in]]", "[[RDM-003-go-live]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[DT-008-bezahlvorgang]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]", "[[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
@@ -38,3 +38,4 @@ superseded-by:
 - Wie viele Sekunden darf die Verzögerung höchstens betragen? [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
 - Welche Reaktionszeit und Erreichbarkeit gelten, und wer vertritt? [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]
 - Bis wann wird abgeglichen und zurückgezahlt, und wer löst die Rückzahlung aus? [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]
+- Wie verträgt sich die Rückzahlung mit der regelmäßigen Abfrage, die eine fehlende Bestellung nachträglich anlegt? [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]

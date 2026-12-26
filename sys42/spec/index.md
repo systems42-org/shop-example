@@ -157,7 +157,7 @@
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: teilweise entschieden, im MVP keine, offen ist der Go-live
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: teilweise entschieden, erst messen, offen ist der Wert
-- [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: Zuständigkeit und Frist für Abgleich und Rückzahlung
+- [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: teilweise entschieden, Amina Hodžić gleicht ab, Georg Navratil gibt frei, offen sind die Fristen
 - [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot
 - [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: Voraussetzungen für den Testbetrieb im Pilot
 - [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb

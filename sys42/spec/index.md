@@ -160,7 +160,7 @@
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: teilweise entschieden, Amina Hodžić gleicht ab, Georg Navratil gibt frei, offen sind die Fristen
 - [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: gelöst, eigene Adresse mit gemeinsamem Zugangsschutz
 - [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: teilweise entschieden, nötiges Konto auf die Buchhandlung, offen sind die Voraussetzungen
-- [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb
+- [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: teilweise entschieden, Amina Hodžić prüft vor dem Bau der Zahlungsanbindung, offen ist das Ergebnis
 - [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]: nachträglich anlegen oder zurückzahlen, ab dem Go-live
 - [[ISS-040-beginnt-die-zahlung-nach-einer-sperre-bei-null]]: Zählung nach Ablauf der Sperre für QR-006
 - [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]: Abgrenzung von CON-002 bei Zahlungs- und Maildienst

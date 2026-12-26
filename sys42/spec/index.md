@@ -133,7 +133,7 @@
 - [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
 - [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: gelöst, wirkt wie eine Ablehnung
 - [[ISS-010-lasst-sich-der-warenkorb-andern]]: gelöst, Mengen ändern und Bücher entfernen
-- [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: teilweise entschieden, offen sind Sperre und leere Übersicht
+- [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: gelöst, kurze Hinweise bei Sperre und leerer Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: teilweise entschieden, offen sind Zahl der Messungen und Umfang des Sortiments
 - [[ISS-013-welcher-start-ist-gemeint]]: gelöst, in beiden Fällen der Go-live
 - [[ISS-014-wo-liegen-die-sicherungen]]: gelöst, ausschließlich in Österreich

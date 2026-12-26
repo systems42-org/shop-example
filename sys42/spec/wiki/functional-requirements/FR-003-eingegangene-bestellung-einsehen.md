@@ -4,7 +4,7 @@ type: functional-requirement
 title: Eingegangene Bestellung einsehen
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-003-bestellung]]", "[[DT-007-bestellubersicht]]", "[[STK-003-verkaufsmitarbeiter-in]]"]
 tags: [functional-requirement]
@@ -60,7 +60,8 @@ Die Buchhandlung kann ein Buch nur ohne Rückfrage verschicken, wenn die Bestell
 ## Extensions
 
 - *1a.* Die Anmeldung ist falsch → Der Shop verweigert den Zugang ([[SRC-003-mvp-briefing-fur-shop-example#Closing round|Antwort 5]]) und meldet „Name oder Passwort stimmt nicht.“ Die Meldung ist bei falschem Namen und bei falschem Passwort dieselbe ([[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]). Der Ablauf endet ohne Einsicht in Bestellungen.
-- *1b.* Die Anmeldung war so oft falsch, dass die Sperre aus [[QR-006-bestellubersicht-nur-fur-berechtigte]] greift → Der Shop sperrt das Konto vorübergehend. Der Ablauf endet ohne Einsicht in Bestellungen.
+- *1b.* Die Anmeldung war so oft falsch, dass die Sperre aus [[QR-006-bestellubersicht-nur-fur-berechtigte]] greift → Der Shop sperrt das Konto vorübergehend und zeigt einen kurzen Hinweis auf die Sperre. Der Hinweis verrät nicht, ob es das Konto gibt ([[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]). Der Ablauf endet ohne Einsicht in Bestellungen.
+- *3a.* Es ist noch keine Bestellung eingegangen → Der Shop zeigt einen kurzen Hinweis darauf ([[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]). Der Ablauf endet.
 
 ## Mindestgarantie
 
@@ -80,4 +81,4 @@ Die Bestellung bleibt unverändert. Ohne Anmeldung zeigt der Shop keine Kundenda
 - **Übergeordnet:** siehe `parent:`.
 
 > [!note] Offene Punkte
-> Welche Meldung zeigt der Shop während einer Sperre (Schritt 1b), und welchen Hinweis ohne Bestellungen (Schritt 3)? [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]
+> Keine.

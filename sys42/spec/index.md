@@ -130,7 +130,7 @@
 - [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: gelöst, Einsicht im MVP, Bearbeitung ab Release 4
 - [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: gelöst, online über Payperback vor der Bestellung
 - [[ISS-007-wohin-versendet-der-shop]]: gelöst, nur nach Österreich
-- [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
+- [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: teilweise entschieden, Amina Hodžić führt sie, offen ist der Zeitpunkt
 - [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: gelöst, wirkt wie eine Ablehnung
 - [[ISS-010-lasst-sich-der-warenkorb-andern]]: gelöst, Mengen ändern und Bücher entfernen
 - [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: gelöst, kurze Hinweise bei Sperre und leerer Übersicht

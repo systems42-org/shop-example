@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]", "[[RES-001-budget-fur-die-einfuhrung]]", "[[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]", "[[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]", "[[QR-003-betreuung-an-eine-andere-person-ubergeben]]"]
+related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]", "[[RES-001-budget-fur-die-einfuhrung]]", "[[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]", "[[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]", "[[QR-003-betreuung-an-eine-andere-person-ubergeben]]", "[[CON-004-dienstleister-mit-kundendaten-offenlegen]]", "[[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
@@ -32,6 +32,7 @@ context-role: none
 
 **Rahmen der Zusammenarbeit.**
 - Sie darf KI verwenden.
+- Sie führt für [[STK-002-inhaber-in]] die Übersicht der Dienstleister, die Kundendaten erhalten ([[CON-004-dienstleister-mit-kundendaten-offenlegen]]).
 - Leistungen der laufenden Betreuung und Erreichbarkeit bei Störungen werden vorab vereinbart ([[RES-003-monatsbudget-fur-die-technische-betreuung]]).
 - Größere Arbeiten beginnen erst nach einem Angebot. Das gilt auch für Entwicklung, Einrichtung und Einschulung ([[RES-001-budget-fur-die-einfuhrung]]).
 - Über Angebot und Starttermin entscheidet [[STK-002-inhaber-in]].

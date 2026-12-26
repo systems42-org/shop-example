@@ -2,9 +2,9 @@
 id: ISS-008
 type: issue
 title: Wer führt die Übersicht der Dienstleister?
-status: open
+status: in-progress
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-002-haben-sie-mich-richtig-verstanden]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
 related: ["[[CON-004-dienstleister-mit-kundendaten-offenlegen]]", "[[STK-004-technische-ansprechperson]]"]
 tags: [issue]
@@ -18,7 +18,7 @@ resolved: null
 
 # Wer führt die Übersicht der Dienstleister?
 
-**Was offen ist.** Wer führt die Übersicht der Dienstleister, die Kundendaten erhalten, und wann muss sie vorliegen?
+**Was offen ist.** Wann muss die Übersicht der Dienstleister, die Kundendaten erhalten, vorliegen? Die Zuständigkeit ist entschieden.
 
 **Betrifft.** [[CON-004-dienstleister-mit-kundendaten-offenlegen]], [[STK-004-technische-ansprechperson]]
 
@@ -28,4 +28,4 @@ resolved: null
 1. [[STK-004-technische-ansprechperson]] führt sie, legt sie vor dem öffentlichen Start vor und aktualisiert sie bei jeder Änderung: die Rolle richtet die Dienste ein.
 2. [[STK-002-inhaber-in]] führt sie: das braucht einen Teil der knappen Zeit für Technik ([[RES-004-zeit-des-inhabers-fur-den-shop]]).
 
-**Entscheidung.** Offen.
+**Entscheidung.** Teilweise entschieden von [[STK-002-inhaber-in]]: [[STK-004-technische-ansprechperson]] führt die Übersicht. Offen ist, wann sie vorliegen muss und wann sie aktualisiert wird.

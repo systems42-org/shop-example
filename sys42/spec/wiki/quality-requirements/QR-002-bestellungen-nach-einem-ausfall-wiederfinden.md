@@ -31,5 +31,5 @@ testable: true
 **Spannungen.** [[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]] schränkt die Speicherorte der Sicherungen ein, [[RES-002-monatsbudget-fur-hosting-und-software]] die Kosten.
 
 > [!note] Offene Punkte
-> Wie viele Sekunden darf die Lücke höchstens umfassen? [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
+> Wie viele Sekunden darf die Lücke höchstens umfassen? Der Wert wird nach der Messung bei der Übung festgelegt ([[CC-005-sicherung-und-wiederherstellung]]). [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
 > Welche Reaktionszeit und Erreichbarkeit gelten, und wer vertritt? [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]

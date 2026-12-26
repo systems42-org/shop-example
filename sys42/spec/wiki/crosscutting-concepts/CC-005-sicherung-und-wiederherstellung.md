@@ -30,7 +30,7 @@ superseded-by:
 
 **Abgleich.** Nach der Wiederherstellung werden die Zahlungen bei [[EIF-001-payperback]] mit den Bestellungen verglichen. Fehlt zu einer Zahlung die Bestellung, wird die Zahlung zurückgezahlt ([[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]).
 
-**Übung.** Die Wiederherstellung wird vor dem Go-live ([[RDM-003-go-live]]) mit einer Testbestellung geübt, danach einmal im Quartal. Die erste Übung ist vom Pilot getrennt, denn der läuft in [[DN-004-testumgebung]] ([[ISS-016-in-welcher-umgebung-lauft-der-pilot]]).
+**Übung.** Die Wiederherstellung wird vor dem Go-live ([[RDM-003-go-live]]) mit einer Testbestellung geübt, danach einmal im Quartal. Bei der Übung wird die Verzögerung der Übertragung gemessen. Danach wird festgelegt, wie groß die Lücke in [[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]] höchstens sein darf ([[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]). Die erste Übung ist vom Pilot getrennt, denn der läuft in [[DN-004-testumgebung]] ([[ISS-016-in-welcher-umgebung-lauft-der-pilot]]).
 
 ## Offene Punkte
 

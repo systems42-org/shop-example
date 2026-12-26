@@ -38,9 +38,9 @@ source-of-truth: Shop Example
 **Regeln.**
 - Je Bezahlvorgang ist höchstens eine Zahlung offen.
 - Nach einer abgelehnten Zahlung bleibt der Bezahlvorgang offen, und eine neue Zahlung ist möglich. Ein Abbruch wirkt wie eine Ablehnung ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]).
+- Ändern sich danach Warenkorb oder Lieferanschrift, beginnt ein neuer Bezahlvorgang, und der alte wird geschlossen ([[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]).
 - Aus einem Bezahlvorgang entsteht höchstens eine Bestellung, auch wenn die Seite neu geladen wird.
 - Es gelten die Preise beim Start der Zahlung ([[SRC-004-technisches-konzept-fur-shop-example#Closing round|Antwort 1]]).
 
 > [!note] Offene Punkte
-> Was geschieht bei Änderungen nach einer abgelehnten Zahlung? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]
 > Wie lange bleiben echte Bezahlvorgänge ohne Bestellung gespeichert? [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]

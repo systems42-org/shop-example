@@ -144,7 +144,7 @@
 - [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: gelöst, 5 Fehlversuche, 15 Minuten, je Konto
 - [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: gelöst, Testbetrieb von Payperback
 - [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: bezahlt, aber keine Bestellung
-- [[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]: Entwicklungskosten sind nicht beziffert
+- [[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]: teilweise entschieden, Angebot vor Beginn, offen sind die Kosten
 - [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]: Zuständigkeit und Erreichbarkeit für QR-002
 - [[ISS-024-woran-erkennen-wir-eine-gelungene-ubergabe-der-betreuung]]: Prüfung und Zeitpunkt für QR-003
 - [[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]: Reichweite von QR-005

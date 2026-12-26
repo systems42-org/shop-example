@@ -4,9 +4,9 @@ type: stakeholder
 title: Technische Ansprechperson
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]"]
+related: ["[[STK-002-inhaber-in]]", "[[DT-006-sortiment]]", "[[RES-001-budget-fur-die-einfuhrung]]", "[[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]"]
 tags: [stakeholder]
 aliases: []
 translations: {}
@@ -28,5 +28,5 @@ context-role: none
 **Rahmen der Zusammenarbeit.**
 - Sie darf KI verwenden.
 - Leistungen der laufenden Betreuung und Erreichbarkeit bei Störungen werden vorab vereinbart ([[RES-003-monatsbudget-fur-die-technische-betreuung]]).
-- Größere Arbeiten beginnen erst nach einem Angebot.
+- Größere Arbeiten beginnen erst nach einem Angebot. Das gilt auch für Entwicklung, Einrichtung und Einschulung ([[RES-001-budget-fur-die-einfuhrung]]).
 - Über Angebot und Starttermin entscheidet [[STK-002-inhaber-in]].

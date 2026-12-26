@@ -4,9 +4,9 @@ type: decision-record
 title: Den Shop selbst bauen
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[RES-002-monatsbudget-fur-hosting-und-software]]", "[[RES-004-zeit-des-inhabers-fur-den-shop]]", "[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]"]
+related: ["[[RES-002-monatsbudget-fur-hosting-und-software]]", "[[RES-004-zeit-des-inhabers-fur-den-shop]]", "[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]", "[[RES-001-budget-fur-die-einfuhrung]]", "[[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -40,3 +40,4 @@ Gewählt: **eigene Anwendung**, weil die Buchhandlung den Ablauf und die Anbindu
 
 - Gut: Ablauf und Anbindungen richten sich nach der Buchhandlung.
 - Schlecht: Entwicklung, Aktualisierung und Fehlerbehebung liegen beim eigenen Projekt statt bei einem Anbieter ([[SRC-004-technisches-konzept-fur-shop-example#Closing round|Antwort 6]]).
+- Offen: Die Kosten der Entwicklung sind erst mit dem Angebot bekannt ([[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]).

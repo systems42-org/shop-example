@@ -13,11 +13,11 @@ category: organizational
 
 # Bestelldaten und Sicherungen nur in Österreich
 
-**Randbedingung.** Bestelldaten und ihre Sicherungen liegen ausschließlich in Österreich ([[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung#Decisions in the opening round|Entscheidung]]).
+**Randbedingung.** Bestelldaten und ihre Sicherungen liegen ausschließlich in Österreich ([[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung#Decisions in the opening round|Entscheidung]]). Das gilt für die Datenbank des Shops und ihre Sicherungen ([[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]).
 
 **Begründung / Herkunft.** Vorgabe von [[STK-002-inhaber-in]].
 
-**Auswirkung.** Hosting und Sicherungsspeicher kommen nur an Standorten in Österreich infrage.
+**Auswirkung.** Hosting und Sicherungsspeicher kommen nur an Standorten in Österreich infrage. Welche Daten Dienstleister erhalten, regelt [[CON-004-dienstleister-mit-kundendaten-offenlegen]].
 
 > [!note] Offene Punkte
-> Welche Bestelldaten dürfen Dienstleister im Ausland erhalten? [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]
+> Keine.

@@ -28,4 +28,4 @@ resolved: 2026-12-26
 1. Ja, wenn die DSGVO eingehalten wird und Dienstleister und Zweck bekannt sind: größere Auswahl.
 2. Nein: auch Mail- und Zahlungsdienst verarbeiten Kundendaten nur in Österreich, die Auswahl wird kleiner.
 
-**Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: Ja, wenn die DSGVO eingehalten wird und Dienstleister und Zweck bekannt sind. Bestelldaten und Sicherungen bleiben ausschließlich in Österreich. Offen bleibt, welche Bestelldaten Dienstleister im Ausland erhalten dürfen ([[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]).
+**Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: Ja, wenn die DSGVO eingehalten wird und Dienstleister und Zweck bekannt sind. Bestelldaten und Sicherungen bleiben ausschließlich in Österreich. Welche Bestelldaten Dienstleister im Ausland erhalten dürfen, regelt [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]].

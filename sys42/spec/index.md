@@ -58,7 +58,7 @@
 - [[CON-001-projektsprache-deutsch]]: Anforderungsseiten sind auf Deutsch geschrieben
 - [[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]: Speicherort von Bestelldaten und Sicherungen
 - [[CON-003-kundendaten-nach-dsgvo-verarbeiten]]: Verarbeitung von Kundendaten nach DSGVO
-- [[CON-004-dienstleister-mit-kundendaten-offenlegen]]: Dienstleister und Zweck stehen in einer Übersicht
+- [[CON-004-dienstleister-mit-kundendaten-offenlegen]]: Dienstleister und Zweck stehen in einer Übersicht, nur nötige Daten
 - [[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]: keine echten Bestelldaten in Entwicklung, Test und KI-Werkzeugen
 - [[CON-006-domain-und-wichtige-konten-laufen-auf-die-buchhandlung]]: keine Konten im Namen der Betreuung
 - [[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]: Freigabe nach eigener Probebestellung
@@ -163,7 +163,7 @@
 - [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: teilweise entschieden, Amina Hodžić prüft vor dem Bau der Zahlungsanbindung, offen ist das Ergebnis
 - [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]: teilweise entschieden, Bestellung nachträglich anlegen, offen sind Wiederherstellung, Häufigkeit und Nachricht
 - [[ISS-040-beginnt-die-zahlung-nach-einer-sperre-bei-null]]: gelöst, ja, wieder 5 Versuche
-- [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]: Abgrenzung von CON-002 bei Zahlungs- und Maildienst
+- [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]: gelöst, nur die für ihren Zweck nötigen, CON-002 gilt für Datenbank und Sicherungen
 
 ## Sources
 

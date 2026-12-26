@@ -29,11 +29,10 @@ flows:
 
 **Barrierefreiheit.** Vor [[RDM-003-go-live]] verlangt die Buchhandlung einen Nachweis für die Bezahlseite ([[QR-005-barrierefreier-bestellablauf]]).
 
-**Kundendaten.** Für den Verarbeitungsort gilt [[CON-004-dienstleister-mit-kundendaten-offenlegen]].
+**Kundendaten.** Für Umfang und Verarbeitungsort der Daten gilt [[CON-004-dienstleister-mit-kundendaten-offenlegen]].
 
 **Gehört zu.** [[CTX-001-kontext-shop-example]]
 
 > [!note] Offene Punkte
-> Welche Bestelldaten darf Payperback im Ausland erhalten? [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]
 > Meldet Payperback einen Abbruch der Zahlung? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]
 > Was setzt der Testbetrieb voraus, und braucht er ein Konto? [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]

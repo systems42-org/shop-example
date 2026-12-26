@@ -12,7 +12,7 @@ severity: major
 kind: question
 category: functional
 raised-by: capture
-owner: [[STK-002-shop-owner]]
+owner: "[[STK-002-shop-owner]]"
 resolved: 2026-12-25
 ---
 

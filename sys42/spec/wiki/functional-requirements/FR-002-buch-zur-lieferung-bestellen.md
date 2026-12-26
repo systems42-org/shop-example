@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]", "[[ISS-032-gibt-es-eine-hochstmenge-je-titel]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -85,6 +85,7 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebro
 - [[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]
 - Der Shop liefert nur an Anschriften in Österreich ([[ISS-007-wohin-versendet-der-shop]]).
 - Der Shop prüft nicht, ob es die Lieferanschrift wirklich gibt.
+- Im MVP gibt es keine Höchstmenge je Titel ([[ISS-032-gibt-es-eine-hochstmenge-je-titel]]).
 
 ## Hierarchie
 
@@ -92,5 +93,5 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebro
 
 > [!note] Offene Punkte
 > Meldet Payperback einen Abbruch der Zahlung (Schritt 8b)? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]
-> Gibt es eine Höchstmenge je Titel (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
+> Gibt es ab dem Go-live eine Höchstmenge je Titel (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
 > Was tut der Shop ab dem Go-live mit einer bezahlten, aber fehlenden Bestellung (Schritt 8d)? [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]

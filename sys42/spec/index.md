@@ -154,7 +154,7 @@
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: Zeitraum und Neubeginn der Zählung für QR-006
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: gelöst, Land fest auf Österreich, Postleitzahl mit vier Ziffern
-- [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: Obergrenze im Warenkorb
+- [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: teilweise entschieden, im MVP keine, offen ist der Go-live
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: Obergrenze in Sekunden für QR-002
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: Zuständigkeit und Frist für Abgleich und Rückzahlung

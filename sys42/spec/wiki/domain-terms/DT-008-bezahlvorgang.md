@@ -4,9 +4,9 @@ type: domain-term
 title: Bezahlvorgang
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RS-001-warenkorb-bezahlen]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RS-001-warenkorb-bezahlen]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]"]
 tags: [domain-term]
 aliases: []
 translations: {}
@@ -37,7 +37,7 @@ source-of-truth: Shop Example
 
 **Regeln.**
 - Je Bezahlvorgang ist höchstens eine Zahlung offen.
-- Nach einer abgelehnten Zahlung bleibt der Bezahlvorgang offen, und eine neue Zahlung ist möglich.
+- Nach einer abgelehnten Zahlung bleibt der Bezahlvorgang offen, und eine neue Zahlung ist möglich. Ein Abbruch wirkt wie eine Ablehnung ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]).
 - Aus einem Bezahlvorgang entsteht höchstens eine Bestellung, auch wenn die Seite neu geladen wird.
 - Es gelten die Preise beim Start der Zahlung ([[SRC-004-technisches-konzept-fur-shop-example#Closing round|Antwort 1]]).
 

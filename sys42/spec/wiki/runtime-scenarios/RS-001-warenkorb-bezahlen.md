@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-009-eingangsbestatigung]]", "[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]"]
+related: ["[[DT-009-eingangsbestatigung]]", "[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]"]
 tags: [runtime-scenario]
 steps:
   - {from: "[[STK-001-kaufer-in]]", to: "[[BB-002-warenkorb-und-bestellung]]", message: "Zahlung starten", note: "Der Baustein berechnet den Gesamtbetrag auf dem Server und speichert den Bezahlvorgang"}
@@ -33,10 +33,10 @@ superseded-by:
 
 ## Hinweise
 
-**Ablehnung.** Lehnt [[EIF-001-payperback]] die Zahlung ab, bleibt der [[DT-008-bezahlvorgang]] offen. [[STK-001-kaufer-in]] kann eine neue Zahlung starten, und der Ablauf beginnt wieder mit der Anforderung der Zahlung.
+**Ablehnung.** Lehnt [[EIF-001-payperback]] die Zahlung ab, bleibt der [[DT-008-bezahlvorgang]] offen. [[STK-001-kaufer-in]] kann eine neue Zahlung starten, und der Ablauf beginnt wieder mit der Anforderung der Zahlung. Ein Abbruch auf der Bezahlseite wirkt wie eine Ablehnung ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]).
 
 **Neu geladene Seite.** Lädt [[STK-001-kaufer-in]] die Seite neu, bleibt es bei einer Bestellung.
 
 **Testbetrieb.** Der Pilot läuft über den Testbetrieb von Payperback. In der Entwicklung antwortet [[DN-006-payperback-testdienst]] anstelle von Payperback.
 
-**Offene Punkte.** Der Abbruch auf der Bezahlseite ist nicht geregelt ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]).
+**Offene Punkte.** Meldet Payperback einen Abbruch? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]

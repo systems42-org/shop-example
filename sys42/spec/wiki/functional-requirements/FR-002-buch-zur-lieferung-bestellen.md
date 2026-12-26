@@ -4,9 +4,9 @@ type: functional-requirement
 title: Buch zur Lieferung bestellen
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -66,14 +66,15 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 - *4a.* Der Warenkorb ist leer → Der Shop lässt keine Bestellung zu und weist darauf hin. Weiter mit Schritt 1.
 - *4b.* Die Lieferanschrift ist unvollständig → Der Shop nennt die fehlenden Angaben und lässt die Zahlung erst zu, wenn sie ergänzt sind. Weiter mit Schritt 4.
 - *8a.* [[EIF-001-payperback]] lehnt die Zahlung ab → Der Shop zeigt die Ablehnung an und behält Warenkorb und Lieferanschrift. Es entsteht keine Bestellung. Weiter mit Schritt 6, oder der Ablauf endet ohne Bestellung.
+- *8b.* [[STK-001-kaufer-in]] bricht die Zahlung bei [[EIF-001-payperback]] ab → Der Abbruch wirkt wie eine Ablehnung ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]). Weiter wie in 8a.
 
 ## Mindestgarantie
 
-Ohne erfolgreiche Zahlung entsteht keine Bestellung. Nach einer abgelehnten Zahlung bleiben Warenkorb und Lieferanschrift erhalten.
+Ohne erfolgreiche Zahlung entsteht keine Bestellung. Nach einer abgelehnten oder abgebrochenen Zahlung bleiben Warenkorb und Lieferanschrift erhalten.
 
 ## Erfolgsgarantie
 
-Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder die Seite neu geladen wird. Ihr Eingang ist bestätigt, und sie erscheint in der [[DT-007-bestellubersicht]].
+Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebrochen wurden oder die Seite neu geladen wird. Ihr Eingang ist bestätigt, und sie erscheint in der [[DT-007-bestellubersicht]].
 
 ## Besondere Anforderungen
 
@@ -87,7 +88,7 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt wurden oder 
 - **Übergeordnet:** siehe `parent:`.
 
 > [!note] Offene Punkte
-> Was geschieht bei einem Abbruch der Zahlung (Schritt 8)? [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]
+> Meldet Payperback einen Abbruch der Zahlung (Schritt 8b)? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]
 > Gibt es eine Höchstmenge je Titel (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
 > Wie erfährt die Kundschaft, dass der Shop nur nach Österreich liefert (Schritt 4)? [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]
 > Was geschieht bei Änderungen nach einer abgelehnten Zahlung (Schritt 8a)? [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]

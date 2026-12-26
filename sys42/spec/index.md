@@ -131,7 +131,7 @@
 - [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: gelöst, online über Payperback vor der Bestellung
 - [[ISS-007-wohin-versendet-der-shop]]: gelöst, nur nach Österreich
 - [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]: Zuständigkeit und Zeitpunkt für CON-004
-- [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: Abbruch bei Payperback ist nicht geregelt
+- [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]: gelöst, wirkt wie eine Ablehnung
 - [[ISS-010-lasst-sich-der-warenkorb-andern]]: gelöst, Mengen ändern und Bücher entfernen
 - [[ISS-011-welche-meldungen-zeigt-die-bestellubersicht]]: teilweise entschieden, offen sind Sperre und leere Übersicht
 - [[ISS-012-unter-welchen-bedingungen-messen-wir-die-ladezeit]]: teilweise entschieden, offen sind Zahl der Messungen und Umfang des Sortiments
@@ -160,6 +160,7 @@
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: Zuständigkeit und Frist für Abgleich und Rückzahlung
 - [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot
 - [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: Voraussetzungen für den Testbetrieb im Pilot
+- [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb
 
 ## Sources
 

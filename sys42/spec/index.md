@@ -125,7 +125,7 @@
 
 - [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]: gelöst, ersetzt durch ISS-015, sofort nur Eingangsbestätigung
 - [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]: gelöst, ja nach DSGVO, wenn Firma und Zweck bekannt sind
-- [[ISS-003-woran-messen-wir-weniger-ruckfragen]]: Messgröße für GOAL-003 fehlt
+- [[ISS-003-woran-messen-wir-weniger-ruckfragen]]: teilweise entschieden, Anteil der Bestellungen mit Rückfrage, offen sind Zielwert und Zählweise
 - [[ISS-004-wie-schnell-mussen-bestellungen-nach-einem-ausfall-auffindba]]: gelöst, spätestens am nächsten Öffnungstag
 - [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: gelöst, Einsicht im MVP, Bearbeitung ab Release 4
 - [[ISS-006-wie-und-wann-wird-eine-bestellung-bezahlt]]: gelöst, online über Payperback vor der Bestellung

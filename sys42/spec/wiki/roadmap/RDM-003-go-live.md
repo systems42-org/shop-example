@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[ISS-032-gibt-es-eine-hochstmenge-je-titel]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]"]
+related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[ISS-032-gibt-es-eine-hochstmenge-je-titel]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]", "[[GOAL-003-weniger-ruckfragen-vor-einer-bestellung]]", "[[ISS-003-woran-messen-wir-weniger-ruckfragen]]"]
 tags: [roadmap-entry]
 kind: deliverable
 release-key:
@@ -31,6 +31,7 @@ uses: []
 - Der Ablauf der [[DT-010-bestellannahme]] ist geklärt, auch rechtlich ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
 - Für die Bezahlseite von [[EIF-001-payperback]] liegt ein Nachweis der Barrierefreiheit vor ([[QR-005-barrierefreier-bestellablauf]]). Fehlt er, ist das ein Grund, den Dienst zu wechseln.
 - Über eine Höchstmenge je Buch ist neu entschieden ([[ISS-032-gibt-es-eine-hochstmenge-je-titel]]).
+- Die Buchhandlung hat vier Wochen lang den Anteil der Bestellungen mit Rückfrage gezählt ([[GOAL-003-weniger-ruckfragen-vor-einer-bestellung]]).
 - Die erfundenen Daten aus dem Pilot sind gelöscht ([[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]).
 
 Das ist ein Ausblick. Die Anforderungen kommen aus einer eigenen Quelle.

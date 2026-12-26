@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]"]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-006-sortiment]]", "[[DT-008-bezahlvorgang]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -52,7 +52,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 1. [[STK-001-kaufer-in]] öffnet das Sortiment und findet den gesuchten Titel.
 2. Der Shop zeigt Titel, Autor und Preis.
 3. [[STK-001-kaufer-in]] legt das Buch in den [[DT-002-warenkorb]] und prüft dort Titel und Mengen.
-4. [[STK-001-kaufer-in]] bestellt als Gast und gibt die [[DT-004-lieferanschrift]] ein.
+4. [[STK-001-kaufer-in]] bestellt als Gast und gibt die [[DT-004-lieferanschrift]] ein. Der Shop zeigt dort fest „Land: Österreich“ ([[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]).
 5. Der Shop zeigt den Gesamtbetrag aus den Buchpreisen und der Versandpauschale von 5 EUR je Bestellung.
 6. [[STK-001-kaufer-in]] startet die Zahlung.
 7. Der Shop übergibt den angezeigten Gesamtbetrag an [[EIF-001-payperback]].
@@ -65,6 +65,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 - *3a.* Menge oder Buch im Warenkorb stimmt nicht → [[STK-001-kaufer-in]] ändert die Menge oder entfernt das Buch ([[ISS-010-lasst-sich-der-warenkorb-andern]]). Weiter mit Schritt 3.
 - *4a.* Der Warenkorb ist leer → Der Shop lässt keine Bestellung zu und weist darauf hin. Weiter mit Schritt 1.
 - *4b.* Die Lieferanschrift ist unvollständig → Der Shop nennt die fehlenden Angaben und lässt die Zahlung erst zu, wenn sie ergänzt sind. Weiter mit Schritt 4.
+- *4c.* Die Postleitzahl hat nicht vier Ziffern → Der Shop weist darauf hin und lässt die Zahlung erst zu, wenn sie vier Ziffern hat. Weiter mit Schritt 4.
 - *8a.* [[EIF-001-payperback]] lehnt die Zahlung ab → Der Shop zeigt die Ablehnung an und behält Warenkorb und Lieferanschrift. Es entsteht keine Bestellung. Weiter mit Schritt 6, oder der Ablauf endet ohne Bestellung.
 - *8b.* [[STK-001-kaufer-in]] bricht die Zahlung bei [[EIF-001-payperback]] ab → Der Abbruch wirkt wie eine Ablehnung ([[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]). Weiter wie in 8a.
 - *8c.* [[STK-001-kaufer-in]] ändert nach einer Ablehnung oder einem Abbruch den Warenkorb oder die Lieferanschrift → Ein neuer [[DT-008-bezahlvorgang]] beginnt, der alte wird geschlossen ([[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]). Weiter mit Schritt 5.
@@ -92,5 +93,4 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebro
 > [!note] Offene Punkte
 > Meldet Payperback einen Abbruch der Zahlung (Schritt 8b)? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]
 > Gibt es eine Höchstmenge je Titel (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
-> Wie erfährt die Kundschaft, dass der Shop nur nach Österreich liefert (Schritt 4)? [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]
 > Was tut der Shop ab dem Go-live mit einer bezahlten, aber fehlenden Bestellung (Schritt 8d)? [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]

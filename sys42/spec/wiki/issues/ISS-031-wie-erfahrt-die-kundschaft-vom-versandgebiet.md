@@ -2,18 +2,18 @@
 id: ISS-031
 type: issue
 title: Wie erfährt die Kundschaft vom Versandgebiet?
-status: open
+status: resolved
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-004-lieferanschrift]]", "[[ISS-007-wohin-versendet-der-shop]]"]
+related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-004-lieferanschrift]]", "[[ISS-007-wohin-versendet-der-shop]]", "[[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]"]
 tags: [issue]
 severity: minor
 kind: gap
 category: requirements
 raised-by: agent
 owner: "[[STK-002-inhaber-in]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Wie erfährt die Kundschaft vom Versandgebiet?
@@ -28,4 +28,7 @@ resolved: null
 1. Hinweis bei der Eingabe der Lieferanschrift: wenig Aufwand, eine falsche Eingabe bleibt möglich. Das ist die Empfehlung.
 2. Zusätzlich die Postleitzahl prüfen: fängt viele ausländische Anschriften ab, braucht aber eine eigene Regel und Fehlermeldung.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Eine erweiterte Option 2, entschieden von [[STK-002-inhaber-in]]:
+- Der Shop zeigt bei der [[DT-004-lieferanschrift]] fest „Land: Österreich“. Ein anderes Land lässt sich nicht angeben.
+- Der Shop verlangt eine Postleitzahl mit vier Ziffern.
+- Kommen später Länder dazu, wird aus der festen Angabe eine Auswahl. Ob das geschieht, klärt [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]].

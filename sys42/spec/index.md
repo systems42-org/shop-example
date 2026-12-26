@@ -153,7 +153,7 @@
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: Zeitraum und Neubeginn der Zählung für QR-006
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
-- [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: Hinweis oder Prüfung bei der Anschrift
+- [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: gelöst, Land fest auf Österreich, Postleitzahl mit vier Ziffern
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: Obergrenze im Warenkorb
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: Obergrenze in Sekunden für QR-002

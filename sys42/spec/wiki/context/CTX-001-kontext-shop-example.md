@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]"]
+related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]", "[[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -41,8 +41,7 @@ diagram: generated
 - [[STK-002-inhaber-in]]: sieht Onlinebestellungen am Ladencomputer ein und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
 - [[STK-003-verkaufsmitarbeiter-in]]: sieht Onlinebestellungen mit denselben Rechten ein und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
 
-**Erläuterung.** Der erste Test zeigt, welche Angaben die Buchhandlung zwischen Shop, E-Mail und Kasse von Hand übertragen muss. Erst danach wird entschieden, ob ein Nachbar angebunden wird.
+**Erläuterung.** Im Pilot notiert [[STK-002-inhaber-in]], welche Angaben die Buchhandlung zwischen Shop, E-Mail und Kasse von Hand übertragen muss ([[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]). Erst danach wird entschieden, ob ein Nachbar angebunden wird.
 
 > [!note] Offene Punkte
 > Wie lange gilt der Versand nur nach Österreich? [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]
-> Prüft der Pilot die Übertragung von Hand? [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]

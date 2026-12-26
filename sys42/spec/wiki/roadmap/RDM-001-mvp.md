@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[QR-001-bekanntes-buch-allein-am-handy-bestellen]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[EIF-001-payperback]]", "[[CTX-001-kontext-shop-example]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]", "[[ISS-013-welcher-start-ist-gemeint]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]"]
+related: ["[[QR-001-bekanntes-buch-allein-am-handy-bestellen]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[EIF-001-payperback]]", "[[CTX-001-kontext-shop-example]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]", "[[ISS-013-welcher-start-ist-gemeint]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]", "[[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]"]
 tags: [roadmap-entry]
 kind: release
 release-key: "mvp"
@@ -31,5 +31,7 @@ uses: []
 1. Ingrid Moser und Paul Adler aus der Stammkundschaft und die neu zugezogene Fiona Ashworth bestehen den Test aus [[QR-001-bekanntes-buch-allein-am-handy-bestellen]].
 2. [[STK-002-inhaber-in]] spielt selbst eine Bestellung durch und findet alle Angaben für den Versand vor.
 3. Nach einer abgelehnten und danach erfolgreichen Zahlung liegt genau eine Bestellung vor.
+
+**Beobachtung.** [[STK-002-inhaber-in]] notiert im Pilot, welche Angaben von Hand zu übertragen sind ([[CTX-001-kontext-shop-example]]). Auf die Abnahme hat das keinen Einfluss ([[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]).
 
 **Termin.** Noch nicht festgelegt.

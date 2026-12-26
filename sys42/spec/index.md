@@ -148,7 +148,7 @@
 - [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]: Zuständigkeit und Erreichbarkeit für QR-002
 - [[ISS-024-woran-erkennen-wir-eine-gelungene-ubergabe-der-betreuung]]: Prüfung und Zeitpunkt für QR-003
 - [[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]: gelöst, eigene Seiten im MVP, Nachweis für die Bezahlseite vor dem Go-live
-- [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: Wunsch des Inhabers fehlt in der Abnahme
+- [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: gelöst, Beobachtung ohne Einfluss auf die Abnahme
 - [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: ein Wort mit zwei Bedeutungen
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: gelöst, nur Fehlversuche in Folge

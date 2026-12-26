@@ -2,18 +2,18 @@
 id: ISS-026
 type: issue
 title: Prüft der Pilot die Übertragung von Hand?
-status: open
+status: resolved
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[CTX-001-kontext-shop-example]]", "[[RDM-001-mvp]]", "[[FR-003-eingegangene-bestellung-einsehen]]"]
+related: ["[[CTX-001-kontext-shop-example]]", "[[RDM-001-mvp]]", "[[FR-003-eingegangene-bestellung-einsehen]]", "[[STK-002-inhaber-in]]"]
 tags: [issue]
 severity: minor
 kind: gap
 category: requirements
 raised-by: agent
 owner: "[[STK-002-inhaber-in]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Prüft der Pilot die Übertragung von Hand?
@@ -29,4 +29,4 @@ resolved: null
 2. Eigener Punkt der Abnahme: [[RDM-001-mvp]] bekommt einen vierten Punkt.
 3. Erst nach dem Pilot: Die Entscheidung über Anbindungen in [[CTX-001-kontext-shop-example]] verschiebt sich.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: [[STK-002-inhaber-in]] notiert im Pilot, welche Angaben von Hand zu übertragen sind. Auf die Abnahme hat das keinen Einfluss.

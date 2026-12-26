@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: ["[[DR-001-eine-einzige-webanwendung]]", "[[SOL-001-shop-example-als-eine-server-gerenderte-webanwendung]]"]
+related: ["[[DR-001-eine-einzige-webanwendung]]", "[[SOL-001-shop-example-als-eine-server-gerenderte-webanwendung]]", "[[RES-001-zeitbudget-betreiber]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -14,7 +14,7 @@ decided: 2026-12
 decision-makers: [Amina Hodžić (STK-004)]
 consulted: []
 informed: []
-drivers: ["[[CON-002-budgetrahmen]]", "[[RES-001-zeitbudget-betreiber]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]"]
+drivers: ["[[CON-002-budgetrahmen]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]"]
 amends: []
 superseded-by: []
 ---

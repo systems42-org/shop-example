@@ -6,9 +6,9 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: ["[[CTX-001-online-shop-der-buchhandlung]]", "[[DR-001-eine-einzige-webanwendung]]", "[[DR-002-typescript-auf-dem-server-gerendert]]", "[[DR-003-sqlite-statt-postgresql]]"]
+related: ["[[CTX-001-online-shop-der-buchhandlung]]", "[[DR-001-eine-einzige-webanwendung]]", "[[DR-002-typescript-auf-dem-server-gerendert]]", "[[DR-003-sqlite-statt-postgresql]]", "[[RES-001-zeitbudget-betreiber]]"]
 tags: [solution-strategy]
-drivers: ["[[CON-002-budgetrahmen]]", "[[RES-001-zeitbudget-betreiber]]", "[[QR-003-bestellung-am-handy-ohne-hilfe]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]"]
+drivers: ["[[CON-002-budgetrahmen]]", "[[QR-003-bestellung-am-handy-ohne-hilfe]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]"]
 decisions: ["[[DR-001-eine-einzige-webanwendung]]", "[[DR-002-typescript-auf-dem-server-gerendert]]", "[[DR-003-sqlite-statt-postgresql]]"]
 state: current
 superseded-by:

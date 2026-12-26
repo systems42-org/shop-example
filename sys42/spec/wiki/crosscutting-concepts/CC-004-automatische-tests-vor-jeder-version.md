@@ -10,7 +10,7 @@ related: ["[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einseh
 tags: [crosscutting-concept]
 category: testing
 applies-to: []
-drivers: ["[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[QR-002-abnahme-durch-den-betreiber-vor-start]]"]
+drivers: ["[[QR-002-abnahme-durch-den-betreiber-vor-start]]"]
 decisions: []
 state: current
 superseded-by:

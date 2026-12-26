@@ -9,7 +9,7 @@ sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
 related: ["[[DT-001-produkt]]", "[[BB-001-titelliste]]", "[[RDM-002-grohandler]]"]
 tags: [building-block]
 parent: "[[CTX-001-online-shop-der-buchhandlung]]"
-drivers: ["[[RDM-002-grohandler]]"]
+drivers: []
 decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 uses: []
 location:

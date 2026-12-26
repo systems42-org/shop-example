@@ -28,4 +28,4 @@ resolved: 2026-12-26
 1. Nur Fehlversuche in Folge zählen, eine erfolgreiche Anmeldung setzt die Zählung zurück: einfach zu prüfen, braucht keinen Zeitraum. Das ist die Empfehlung.
 2. Fehlversuche innerhalb eines festen Zeitraums zählen, zum Beispiel 15 Minuten: Alte Tippfehler verfallen von selbst, langsame Rateversuche lösen aber keine Sperre aus.
 
-**Entscheidung.** Option 1, entschieden von [[STK-004-technische-ansprechperson]]: Es zählen nur Fehlversuche in Folge. Eine erfolgreiche Anmeldung setzt die Zählung zurück. Ob die Zählung auch nach einer Sperre bei null beginnt, ist offen: [[ISS-040-beginnt-die-zahlung-nach-einer-sperre-bei-null]]
+**Entscheidung.** Option 1, entschieden von [[STK-004-technische-ansprechperson]]: Es zählen nur Fehlversuche in Folge. Eine erfolgreiche Anmeldung setzt die Zählung zurück. Die Zählung nach einer Sperre regelt [[ISS-040-beginnt-die-zahlung-nach-einer-sperre-bei-null]].

@@ -2,7 +2,7 @@
 id: ISS-040
 type: issue
 title: Beginnt die Zählung nach einer Sperre bei null?
-status: open
+status: resolved
 created: 2026-12-26
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
@@ -13,7 +13,7 @@ kind: gap
 category: requirements
 raised-by: agent
 owner: "[[STK-004-technische-ansprechperson]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Beginnt die Zählung nach einer Sperre bei null?
@@ -28,4 +28,4 @@ resolved: null
 1. Die Zählung beginnt nach der Sperre bei null: Das Ladenteam hat wieder 5 Versuche. Das ist die Empfehlung.
 2. Die Zählung läuft weiter: Rateversuche werden stärker gebremst, aber auch ein einzelner Tippfehler sperrt das Konto wieder für 15 Minuten.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Option 1, entschieden von [[STK-004-technische-ansprechperson]]: Nach Ablauf der Sperre beginnt die Zählung bei null. Das Konto hat wieder 5 Versuche.

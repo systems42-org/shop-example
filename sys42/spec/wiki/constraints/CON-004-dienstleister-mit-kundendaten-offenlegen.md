@@ -4,9 +4,9 @@ type: constraint
 title: Dienstleister mit Kundendaten offenlegen
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]"]
-related: ["[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]", "[[CON-003-kundendaten-nach-dsgvo-verarbeiten]]"]
+related: ["[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]", "[[CON-003-kundendaten-nach-dsgvo-verarbeiten]]", "[[EIF-001-payperback]]", "[[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]"]
 tags: [constraint]
 category: organizational
 ---
@@ -18,6 +18,8 @@ category: organizational
 **Begründung / Herkunft.** Vorgabe von [[STK-002-inhaber-in]].
 
 **Auswirkung.** Jeder Dienstleister mit Zugang zu Kundendaten wird mit seinem Zweck benannt. Diese Angaben stehen in einer Übersicht für [[STK-002-inhaber-in]].
+
+**Verarbeitungsort.** Dienstleister dürfen Kundendaten auch außerhalb Österreichs verarbeiten, wenn sie die DSGVO einhalten ([[CON-003-kundendaten-nach-dsgvo-verarbeiten]]) und [[STK-002-inhaber-in]] Firma und Zweck kennt ([[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]). Für Bestelldaten und Sicherungen gilt [[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]].
 
 > [!note] Offene Punkte
 > Wer führt die Übersicht, und wann muss sie vorliegen? [[ISS-008-wer-fuhrt-die-ubersicht-der-dienstleister]]

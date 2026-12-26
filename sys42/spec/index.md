@@ -124,7 +124,7 @@
 ## Issues
 
 - [[ISS-001-was-sagt-der-shop-mit-einer-abgeschickten-bestellung-zu]]: gelöst, ersetzt durch ISS-015, sofort nur Eingangsbestätigung
-- [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]: Verarbeitungsort bei Dienstleistern
+- [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]: gelöst, ja nach DSGVO, wenn Firma und Zweck bekannt sind
 - [[ISS-003-woran-messen-wir-weniger-ruckfragen]]: Messgröße für GOAL-003 fehlt
 - [[ISS-004-wie-schnell-mussen-bestellungen-nach-einem-ausfall-auffindba]]: gelöst, spätestens am nächsten Öffnungstag
 - [[ISS-005-bearbeitet-der-verkauf-onlinebestellungen]]: gelöst, Einsicht im MVP, Bearbeitung ab Release 4
@@ -163,6 +163,7 @@
 - [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb
 - [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]: nachträglich anlegen oder zurückzahlen, ab dem Go-live
 - [[ISS-040-beginnt-die-zahlung-nach-einer-sperre-bei-null]]: Zählung nach Ablauf der Sperre für QR-006
+- [[ISS-041-welche-bestelldaten-durfen-dienstleister-im-ausland-erhalten]]: Abgrenzung von CON-002 bei Zahlungs- und Maildienst
 
 ## Sources
 

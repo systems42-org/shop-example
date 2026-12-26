@@ -151,7 +151,7 @@
 - [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: Wunsch des Inhabers fehlt in der Abnahme
 - [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: ein Wort mit zwei Bedeutungen
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
-- [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: Zeitraum und Neubeginn der Zählung für QR-006
+- [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: gelöst, nur Fehlversuche in Folge
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: gelöst, Land fest auf Österreich, Postleitzahl mit vier Ziffern
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: teilweise entschieden, im MVP keine, offen ist der Go-live
@@ -162,6 +162,7 @@
 - [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: Voraussetzungen für den Testbetrieb im Pilot
 - [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb
 - [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]: nachträglich anlegen oder zurückzahlen, ab dem Go-live
+- [[ISS-040-beginnt-die-zahlung-nach-einer-sperre-bei-null]]: Zählung nach Ablauf der Sperre für QR-006
 
 ## Sources
 

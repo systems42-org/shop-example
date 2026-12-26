@@ -99,7 +99,7 @@
 - [[DN-001-server]]: virtueller Server in Wien
 - [[DN-002-webserver]]: verschlüsselte Verbindung
 - [[DN-003-shop-anwendung]]: Shop mit allen Bausteinen und SQLite-Datei
-- [[DN-004-testumgebung]]: getrennt vom Shop, mit eigener Datenbank
+- [[DN-004-testumgebung]]: getrennt vom Shop, mit eigener Datenbank, Ort des Piloten
 - [[DN-005-testanwendung]]: dieselben Bausteine in der Testumgebung
 - [[DN-006-payperback-testdienst]]: ersetzt Payperback in Entwicklung und Pilot
 - [[DN-007-sicherungsspeicher]]: Objektspeicher in Österreich
@@ -137,7 +137,7 @@
 - [[ISS-013-welcher-start-ist-gemeint]]: gelöst, in beiden Fällen der Go-live
 - [[ISS-014-wo-liegen-die-sicherungen]]: gelöst, ausschließlich in Österreich
 - [[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]: gelöst, kleine Lücke zulässig, Abgleich mit Payperback
-- [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: Testumgebung oder spätere Umgebung
+- [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]: gelöst, Testumgebung auf dem Server in Wien
 - [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: neuer oder angepasster Bezahlvorgang
 - [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: teilweise entschieden, offen ist die Löschfrist für echte Vorgänge
 - [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: gelöst, 5 Fehlversuche, 15 Minuten, je Konto
@@ -157,6 +157,7 @@
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: Obergrenze in Sekunden für QR-002
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: Zuständigkeit und Frist für Abgleich und Rückzahlung
+- [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot
 
 ## Sources
 

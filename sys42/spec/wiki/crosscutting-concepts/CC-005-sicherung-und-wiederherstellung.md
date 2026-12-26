@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[RDM-003-go-live]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[RDM-003-go-live]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
@@ -30,7 +30,7 @@ superseded-by:
 
 **Abgleich.** Nach der Wiederherstellung werden die Zahlungen bei [[EIF-001-payperback]] mit den Bestellungen verglichen. Fehlt zu einer Zahlung die Bestellung, wird die Zahlung zurückgezahlt ([[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]).
 
-**Übung.** Die Wiederherstellung wird vor dem Go-live ([[RDM-003-go-live]]) mit einer Testbestellung geübt, danach einmal im Quartal.
+**Übung.** Die Wiederherstellung wird vor dem Go-live ([[RDM-003-go-live]]) mit einer Testbestellung geübt, danach einmal im Quartal. Die erste Übung ist vom Pilot getrennt, denn der läuft in [[DN-004-testumgebung]] ([[ISS-016-in-welcher-umgebung-lauft-der-pilot]]).
 
 ## Offene Punkte
 

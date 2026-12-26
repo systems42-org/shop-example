@@ -4,9 +4,9 @@ type: deployment-node
 title: Payperback-Testdienst
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[EIF-001-payperback]]", "[[BB-003-zahlungsanbindung]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]"]
+related: ["[[EIF-001-payperback]]", "[[BB-003-zahlungsanbindung]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]"]
 tags: [deployment-node]
 stereotype: container
 parent: "[[DN-004-testumgebung]]"
@@ -28,4 +28,4 @@ Kleiner, selbst betriebener Dienst, der in Entwicklung und Pilot die Rolle von [
 
 ## Offene Punkte
 
-In welcher Umgebung läuft der Pilot? [[ISS-016-in-welcher-umgebung-lauft-der-pilot]]
+Läuft der Pilot über diesen Dienst oder über den Testbetrieb von Payperback? [[ISS-020-womit-lauft-die-zahlung-im-pilot]]

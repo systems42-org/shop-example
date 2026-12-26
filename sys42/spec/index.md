@@ -152,7 +152,7 @@
 - [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: gelöst, „Titel“ ist nur das Attribut
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: gelöst, beide Personen befragt
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: gelöst, nur Fehlversuche in Folge
-- [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet
+- [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: teilweise entschieden, neue Prüfung vor dem Go-live, offen ist das Ergebnis
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: gelöst, Land fest auf Österreich, Postleitzahl mit vier Ziffern
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: teilweise entschieden, im MVP keine, offen ist der Go-live
 - [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live

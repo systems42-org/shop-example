@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]", "[[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]"]
+related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]", "[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[RDM-001-mvp]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[RDM-003-go-live]]", "[[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]", "[[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -27,7 +27,7 @@ diagram: generated
 - Pflege und Freigabe des Sortiments ([[DT-006-sortiment]]) im Shop. Ein Release dafür ist nicht festgelegt.
 
 **Nicht im Umfang.**
-- Versand in andere Länder.
+- Versand in andere Länder. Das wird vor [[RDM-003-go-live]] neu geprüft.
 - Persönliche Beratung und Stöbern. Beides bleibt im Laden.
 
 **Externe Schnittstellen.** [[EIF-001-payperback]] für die Bezahlung. Diese Nachbarn liegen außerhalb des Shops und sind nicht angebunden:
@@ -44,4 +44,4 @@ diagram: generated
 **Erläuterung.** Im Pilot notiert [[STK-002-inhaber-in]], welche Angaben die Buchhandlung zwischen Shop, E-Mail und Kasse von Hand übertragen muss ([[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]). Erst danach wird entschieden, ob ein Nachbar angebunden wird.
 
 > [!note] Offene Punkte
-> Wie lange gilt der Versand nur nach Österreich? [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]
+> Versendet der Shop ab dem Go-live auch in andere Länder? [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]

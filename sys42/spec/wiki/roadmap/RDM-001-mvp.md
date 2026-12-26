@@ -25,7 +25,7 @@ uses: []
 **Rahmen.**
 - Der Pilot läuft in [[DN-004-testumgebung]] auf dem Server in Wien. Die Testumgebung hat eine eigene Adresse mit einem gemeinsamen Zugangsschutz. Die Testpersonen bekommen die Zugangsdaten vor dem Test ([[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]).
 - [[STK-002-inhaber-in]] legt vor dem Test fest, welche Bücher der Pilot anbietet. [[STK-004-technische-ansprechperson]] spielt sie mit Preisen ein.
-- Alle Bestellungen sind erfunden, und niemand gibt echte Zahlungsdaten ein ([[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]). [[EIF-001-payperback]] läuft im Testbetrieb ([[ISS-020-womit-lauft-die-zahlung-im-pilot]]).
+- Alle Bestellungen sind erfunden, und niemand gibt echte Zahlungsdaten ein ([[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]). [[EIF-001-payperback]] läuft im Testbetrieb ([[ISS-020-womit-lauft-die-zahlung-im-pilot]]). [[STK-004-technische-ansprechperson]] klärt vorher, was er voraussetzt. Ein nötiges Konto wird vor dem Pilot auf die Buchhandlung eröffnet ([[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]).
 
 **Abnahme.** Der Pilot ist abgenommen, wenn alle drei Punkte erfüllt sind:
 1. Ingrid Moser und Paul Adler aus der Stammkundschaft und die neu zugezogene Fiona Ashworth bestehen den Test aus [[QR-001-bekanntes-buch-allein-am-handy-bestellen]].

@@ -32,4 +32,4 @@ resolved: 2026-12-26
 - **Pilot:** Die Zahlung läuft über den Testbetrieb von [[EIF-001-payperback]].
 - **Entwicklung:** [[DN-006-payperback-testdienst]] ist nur für die Entwicklung da. Er läuft auf [[DN-009-entwicklungsrechner]], nicht mehr auf dem Server. Das ersetzt die Angabe aus [[SRC-004-technisches-konzept-fur-shop-example]].
 
-Welches Konto der Pilot bei Payperback braucht, ist offen: [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]
+Ob der Pilot ein Konto bei Payperback braucht, ist offen: [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]

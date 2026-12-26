@@ -4,9 +4,9 @@ type: issue
 title: Wie lange bleiben Bezahlvorgänge ohne Bestellung gespeichert?
 status: in-progress
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-008-bezahlvorgang]]", "[[CON-003-kundendaten-nach-dsgvo-verarbeiten]]", "[[CC-005-sicherung-und-wiederherstellung]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RDM-003-go-live]]"]
+related: ["[[DT-008-bezahlvorgang]]", "[[CON-003-kundendaten-nach-dsgvo-verarbeiten]]", "[[CC-005-sicherung-und-wiederherstellung]]", "[[BB-002-warenkorb-und-bestellung]]", "[[RDM-003-go-live]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]"]
 tags: [issue]
 severity: major
 kind: gap
@@ -21,7 +21,7 @@ resolved: null
 **Was offen ist.** Nach welcher Frist löscht der Shop echte Bezahlvorgänge, aus denen keine Bestellung entstanden ist? Dazu gehört:
 - Ab wann zählt die Frist, zum Beispiel ab dem letzten Zahlungsversuch?
 - Dürfen die Daten in den täglichen Kopien bis zu 30 Tage länger bleiben, und wie werden abgelaufene Vorgänge nach einer Wiederherstellung wieder gelöscht?
-- Bleiben bezahlte Vorgänge ohne Bestellung gespeichert, bis die Zahlung geklärt ist ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]])?
+- Bleiben bezahlte Vorgänge ohne Bestellung gespeichert, bis die Zahlung geklärt ist ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]])?
 
 **Betrifft.** [[DT-008-bezahlvorgang]], [[CON-003-kundendaten-nach-dsgvo-verarbeiten]], [[CC-005-sicherung-und-wiederherstellung]], [[BB-002-warenkorb-und-bestellung]], [[RDM-003-go-live]]
 

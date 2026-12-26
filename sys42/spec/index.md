@@ -143,7 +143,7 @@
 - [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: teilweise entschieden, offen ist die Löschfrist für echte Vorgänge
 - [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: gelöst, 5 Fehlversuche, 15 Minuten, je Konto
 - [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: gelöst, Testbetrieb von Payperback
-- [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: bezahlt, aber keine Bestellung
+- [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: gelöst, Behandlung erst ab dem Go-live
 - [[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]: teilweise entschieden, Angebot vor Beginn, offen sind die Kosten
 - [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]: Zuständigkeit und Erreichbarkeit für QR-002
 - [[ISS-024-woran-erkennen-wir-eine-gelungene-ubergabe-der-betreuung]]: Prüfung und Zeitpunkt für QR-003
@@ -161,6 +161,7 @@
 - [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot
 - [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: Voraussetzungen für den Testbetrieb im Pilot
 - [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]: Rückmeldung und Rückleitung, auch im Testbetrieb
+- [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]: nachträglich anlegen oder zurückzahlen, ab dem Go-live
 
 ## Sources
 

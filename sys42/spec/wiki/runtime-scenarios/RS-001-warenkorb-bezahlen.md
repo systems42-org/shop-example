@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-009-eingangsbestatigung]]", "[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]"]
+related: ["[[DT-009-eingangsbestatigung]]", "[[DT-008-bezahlvorgang]]", "[[DT-003-bestellung]]", "[[DN-006-payperback-testdienst]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]", "[[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]", "[[RDM-003-go-live]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]"]
 tags: [runtime-scenario]
 steps:
   - {from: "[[STK-001-kaufer-in]]", to: "[[BB-002-warenkorb-und-bestellung]]", message: "Zahlung starten", note: "Der Baustein berechnet den Gesamtbetrag auf dem Server und speichert den Bezahlvorgang"}
@@ -38,6 +38,8 @@ superseded-by:
 **Änderung nach einer Ablehnung.** Ändert [[STK-001-kaufer-in]] den Warenkorb oder die Lieferanschrift, wird der alte Bezahlvorgang geschlossen. Der Ablauf beginnt von vorne mit einem neuen Bezahlvorgang ([[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]).
 
 **Neu geladene Seite.** Lädt [[STK-001-kaufer-in]] die Seite neu, bleibt es bei einer Bestellung.
+
+**Keine Rückkehr zum Shop.** Kehrt [[STK-001-kaufer-in]] nach der Zahlung nicht zurück, fragt der Shop das Ergebnis nicht ab. Er behandelt den Fall erst ab [[RDM-003-go-live]] ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]).
 
 **Testbetrieb.** Der Pilot läuft über den Testbetrieb von Payperback. In der Entwicklung antwortet [[DN-006-payperback-testdienst]] anstelle von Payperback.
 

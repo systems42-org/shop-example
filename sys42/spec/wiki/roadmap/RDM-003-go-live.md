@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[ISS-013-welcher-start-ist-gemeint]]"]
+related: ["[[RDM-001-mvp]]", "[[EIF-001-payperback]]", "[[CON-007-offentlicher-start-nur-nach-freigabe-des-inhabers]]", "[[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]", "[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]"]
 tags: [roadmap-entry]
 kind: deliverable
 release-key:
@@ -20,7 +20,7 @@ uses: []
 # Go-live
 
 **Lieferumfang.** Der Shop öffnet für echte Kundschaft. Dazu kommen:
-- Echtbetrieb der Zahlung, einschließlich ausbleibender Rückmeldungen von [[EIF-001-payperback]]
+- Echtbetrieb der Zahlung, einschließlich ausbleibender Rückmeldungen von [[EIF-001-payperback]] und erfolgreicher Zahlungen ohne Rückkehr zum Shop ([[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]). Wie der Shop damit umgeht, ist offen ([[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]).
 - Bestellbestätigung per E-Mail
 - Storno
 - nötige Rechtstexte

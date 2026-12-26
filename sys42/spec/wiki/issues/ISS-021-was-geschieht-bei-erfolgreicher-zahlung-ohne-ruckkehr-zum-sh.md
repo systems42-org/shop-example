@@ -2,18 +2,18 @@
 id: ISS-021
 type: issue
 title: Was geschieht bei erfolgreicher Zahlung ohne Rückkehr zum Shop?
-status: open
+status: resolved
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[RS-001-warenkorb-bezahlen]]", "[[DT-008-bezahlvorgang]]", "[[BB-003-zahlungsanbindung]]", "[[RDM-003-go-live]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]"]
+related: ["[[FR-002-buch-zur-lieferung-bestellen]]", "[[RS-001-warenkorb-bezahlen]]", "[[DT-008-bezahlvorgang]]", "[[BB-003-zahlungsanbindung]]", "[[RDM-003-go-live]]", "[[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]", "[[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]", "[[EIF-001-payperback]]"]
 tags: [issue]
 severity: major
 kind: gap
 category: requirements
 raised-by: agent
 owner: "[[STK-002-inhaber-in]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Was geschieht bei erfolgreicher Zahlung ohne Rückkehr zum Shop?
@@ -28,4 +28,6 @@ resolved: null
 1. Der Fall zählt als ausbleibende Rückmeldung: Der Shop behandelt ihn ab [[RDM-003-go-live]], zum Beispiel mit einer regelmäßigen Abfrage offener Zahlungen. Im Pilot fließt kein Geld. Das ist die Empfehlung.
 2. Der Shop behandelt ihn schon im MVP: [[FR-002-buch-zur-lieferung-bestellen]] bekommt eine Erweiterung, und der Umfang des MVP wächst.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: Der Shop behandelt den Fall erst ab [[RDM-003-go-live]], wie eine ausbleibende Rückmeldung.
+
+Was der Shop dann tut, ist offen: [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]

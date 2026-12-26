@@ -4,7 +4,7 @@ type: domain-term
 title: Bestellposition
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-002-warenkorb]]", "[[DT-008-bezahlvorgang]]"]
 tags: [domain-term]
@@ -23,7 +23,7 @@ relationships:
 
 # Bestellposition
 
-**Definition.** Ein Titel in einer [[DT-003-bestellung]] mit Menge und Einzelpreis.
+**Definition.** Ein Buch ([[DT-001-buch]]) in einer [[DT-003-bestellung]] mit Menge und Einzelpreis.
 
 **Abzugrenzen von.** Der [[DT-002-warenkorb]] enthält Bücher und Mengen vor der Bestellung.
 

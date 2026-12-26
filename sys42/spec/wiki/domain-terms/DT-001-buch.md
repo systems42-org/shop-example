@@ -4,9 +4,9 @@ type: domain-term
 title: Buch
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-002-haben-sie-mich-richtig-verstanden]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[DT-006-sortiment]]"]
+related: ["[[DT-006-sortiment]]", "[[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]"]
 tags: [domain-term]
 aliases: [Produkt]
 translations: {}
@@ -29,4 +29,4 @@ source-of-truth:
 
 **Identität.** Die ISBN identifiziert ein Buch.
 
-**Attribute.** Der Preis enthält die Mehrwertsteuer.
+**Attribute.** „Titel“ bezeichnet nur den Namen des Buchs, nicht das Buch selbst ([[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]). Der Preis enthält die Mehrwertsteuer.

@@ -2,18 +2,18 @@
 id: ISS-027
 type: issue
 title: Ist mit Titel immer ein Buch gemeint?
-status: open
+status: resolved
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[DT-001-buch]]", "[[DT-005-bestellposition]]", "[[DT-006-sortiment]]", "[[BB-001-titelliste]]"]
+related: ["[[DT-001-buch]]", "[[DT-005-bestellposition]]", "[[DT-006-sortiment]]", "[[BB-001-titelliste]]", "[[STK-002-inhaber-in]]"]
 tags: [issue]
 severity: minor
 kind: ambiguity
 category: requirements
 raised-by: agent
 owner: "[[STK-002-inhaber-in]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Ist mit Titel immer ein Buch gemeint?
@@ -28,4 +28,4 @@ resolved: null
 1. „Titel“ ist nur das Attribut: Die Seiten sagen sonst „Buch“. Der Name des Bausteins [[BB-001-titelliste]] kann bleiben. Das ist die Empfehlung.
 2. „Titel“ wird Alias von [[DT-001-buch]]: Die Texte bleiben, das Wort hat dann zwei Bedeutungen.
 
-**Entscheidung.** Offen.
+**Entscheidung.** Option 1, entschieden von [[STK-002-inhaber-in]]: „Titel“ ist nur das Attribut von [[DT-001-buch]]. Sonst schreiben die Seiten „Buch“. Der Name [[BB-001-titelliste]] bleibt.

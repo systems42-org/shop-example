@@ -24,7 +24,7 @@ uses: []
 
 **Rahmen.**
 - Der Pilot läuft in [[DN-004-testumgebung]] auf dem Server in Wien.
-- [[STK-002-inhaber-in]] legt vor dem Test fest, welche Titel der Pilot anbietet. [[STK-004-technische-ansprechperson]] spielt sie mit Preisen ein.
+- [[STK-002-inhaber-in]] legt vor dem Test fest, welche Bücher der Pilot anbietet. [[STK-004-technische-ansprechperson]] spielt sie mit Preisen ein.
 - Alle Bestellungen sind erfunden, und niemand gibt echte Zahlungsdaten ein ([[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]). [[EIF-001-payperback]] läuft im Testbetrieb ([[ISS-020-womit-lauft-die-zahlung-im-pilot]]).
 
 **Abnahme.** Der Pilot ist abgenommen, wenn alle drei Punkte erfüllt sind:

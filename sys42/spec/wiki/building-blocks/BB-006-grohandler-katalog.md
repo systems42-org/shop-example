@@ -4,7 +4,7 @@ type: building-block
 title: Großhändler-Katalog
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[RDM-002-grohandler]]", "[[DT-006-sortiment]]"]
 tags: [building-block]
@@ -23,9 +23,9 @@ superseded-by:
 
 ## Zweck und Verantwortung
 
-Liefert Titel und Verfügbarkeit vom Buchgroßhändler. Der Baustein kommt mit [[RDM-002-grohandler]] und ersetzt [[BB-001-titelliste]].
+Liefert die Angaben zu Büchern und ihre Verfügbarkeit vom Buchgroßhändler. Der Baustein kommt mit [[RDM-002-grohandler]] und ersetzt [[BB-001-titelliste]].
 
 ## Schnittstellen
 
-- **Angebot:** dieselbe Schnittstelle für Titel wie [[BB-001-titelliste]], ergänzt um die Verfügbarkeit.
+- **Angebot:** dieselbe Schnittstelle für Bücher wie [[BB-001-titelliste]], ergänzt um die Verfügbarkeit.
 - **Bedarf:** die Anbindung an den Großhändler. Sie ist noch nicht beschrieben.

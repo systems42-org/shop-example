@@ -55,7 +55,7 @@ Die Buchhandlung kann ein Buch nur ohne Rückfrage verschicken, wenn die Bestell
 2. [[STK-002-inhaber-in]] öffnet die Bestellübersicht.
 3. Der Shop zeigt die eingegangenen Bestellungen.
 4. [[STK-002-inhaber-in]] sieht die gesuchte Bestellung ein.
-5. Der Shop zeigt Bestellnummer, Zeitpunkt, Titel mit Menge und Einzelpreis, Versandpauschale, Gesamtbetrag und [[DT-004-lieferanschrift]].
+5. Der Shop zeigt Bestellnummer, Zeitpunkt, je Buch Titel, Menge und Einzelpreis, dazu Versandpauschale, Gesamtbetrag und [[DT-004-lieferanschrift]].
 
 ## Extensions
 

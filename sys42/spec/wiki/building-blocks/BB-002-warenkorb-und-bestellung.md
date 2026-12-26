@@ -4,7 +4,7 @@ type: building-block
 title: Warenkorb und Bestellung
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-005-bestellposition]]", "[[DT-008-bezahlvorgang]]"]
 tags: [building-block]
@@ -27,6 +27,6 @@ Verwaltet Warenkorb, Lieferanschrift und Gesamtbetrag und erzeugt die [[DT-003-b
 
 ## Schnittstellen
 
-- **Bedarf:** Titel und Preise aus der Titelliste, Zahlungen über die Zahlungsanbindung (siehe `uses:`).
+- **Bedarf:** Bücher und Preise aus der Titelliste, Zahlungen über die Zahlungsanbindung (siehe `uses:`).
 - **Angebot:** [[BB-004-bestellubersicht]] liest hier die Bestellungen.
 - **Ablauf der Zahlung:** [[RS-001-warenkorb-bezahlen]]

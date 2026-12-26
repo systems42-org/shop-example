@@ -4,7 +4,7 @@ type: decision-record
 title: SQLite als Datenbank
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]", "[[RES-002-monatsbudget-fur-hosting-und-software]]", "[[CC-005-sicherung-und-wiederherstellung]]"]
 tags: [decision-record]
@@ -25,7 +25,7 @@ superseded-by: []
 
 ## Kontext und Problemstellung
 
-Der Shop muss Titel, Bezahlvorgänge und Bestellungen speichern. Bei etwa zehn Bestellungen pro Woche ist die Datenmenge klein.
+Der Shop muss Bücher, Bezahlvorgänge und Bestellungen speichern. Bei etwa zehn Bestellungen pro Woche ist die Datenmenge klein.
 
 ## Betrachtete Optionen
 

@@ -4,7 +4,7 @@ type: stakeholder
 title: Verkaufsmitarbeiter:in
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
 related: ["[[STK-002-inhaber-in]]", "[[FR-003-eingegangene-bestellung-einsehen]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]"]
 tags: [stakeholder]
@@ -21,7 +21,7 @@ context-role:
 
 # Verkaufsmitarbeiter:in
 
-**Kurzbild.** Emre Aksoy hilft an drei Tagen pro Woche im Verkauf der Buchhandlung Wiederkehr, beantwortet am Laptop Anfragen, sucht Titel im Buchhandel und bedient die Kasse.
+**Kurzbild.** Emre Aksoy hilft an drei Tagen pro Woche im Verkauf der Buchhandlung Wiederkehr, beantwortet am Laptop Anfragen, sucht Bücher im Buchhandel und bedient die Kasse.
 
 **Ziele.**
 - [[GOAL-003-weniger-ruckfragen-vor-einer-bestellung]]

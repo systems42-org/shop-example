@@ -30,7 +30,7 @@ uses: []
 - Die Wiederherstellung einer Testbestellung aus einer Sicherung ist [[STK-002-inhaber-in]] vorgeführt ([[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]).
 - Der Ablauf der [[DT-010-bestellannahme]] ist geklärt, auch rechtlich ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
 - Für die Bezahlseite von [[EIF-001-payperback]] liegt ein Nachweis der Barrierefreiheit vor ([[QR-005-barrierefreier-bestellablauf]]). Fehlt er, ist das ein Grund, den Dienst zu wechseln.
-- Über eine Höchstmenge je Titel ist neu entschieden ([[ISS-032-gibt-es-eine-hochstmenge-je-titel]]).
+- Über eine Höchstmenge je Buch ist neu entschieden ([[ISS-032-gibt-es-eine-hochstmenge-je-titel]]).
 - Die erfundenen Daten aus dem Pilot sind gelöscht ([[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]).
 
 Das ist ein Ausblick. Die Anforderungen kommen aus einer eigenen Quelle.

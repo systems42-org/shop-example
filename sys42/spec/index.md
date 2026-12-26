@@ -6,7 +6,7 @@
 - [[DT-002-warenkorb]]: vor der Bestellung ausgewählte Bücher und Mengen
 - [[DT-003-bestellung]]: bezahlter und eingegangener Kauf von Büchern
 - [[DT-004-lieferanschrift]]: Pflichtangaben für den Versand
-- [[DT-005-bestellposition]]: Titel in einer Bestellung mit Menge und Einzelpreis
+- [[DT-005-bestellposition]]: Buch in einer Bestellung mit Menge und Einzelpreis
 - [[DT-006-sortiment]]: alle Bücher, die der Shop anbietet
 - [[DT-007-bestellubersicht]]: Ansicht der Buchhandlung auf eingegangene Bestellungen
 - [[DT-008-bezahlvorgang]]: Versuch, einen Warenkorb zu bezahlen, führt zu höchstens einer Bestellung
@@ -149,7 +149,7 @@
 - [[ISS-024-woran-erkennen-wir-eine-gelungene-ubergabe-der-betreuung]]: Prüfung und Zeitpunkt für QR-003
 - [[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]: gelöst, eigene Seiten im MVP, Nachweis für die Bezahlseite vor dem Go-live
 - [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: gelöst, Beobachtung ohne Einfluss auf die Abnahme
-- [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: ein Wort mit zwei Bedeutungen
+- [[ISS-027-ist-mit-titel-immer-ein-buch-gemeint]]: gelöst, „Titel“ ist nur das Attribut
 - [[ISS-028-welche-ziele-und-anliegen-haben-verkauf-und-technische-betre]]: Profile von STK-003 und STK-004 sind unvollständig
 - [[ISS-029-welche-fehlversuche-zahlen-fur-die-sperre]]: gelöst, nur Fehlversuche in Folge
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: dauerhaft oder befristet

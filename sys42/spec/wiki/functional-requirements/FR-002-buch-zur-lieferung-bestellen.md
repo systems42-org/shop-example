@@ -41,7 +41,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 
 ## Vorbedingungen
 
-- Das [[DT-006-sortiment]] ist mit Preisen eingespielt. Alle angebotenen Titel gelten als lieferbar.
+- Das [[DT-006-sortiment]] ist mit Preisen eingespielt. Alle angebotenen Bücher gelten als lieferbar.
 
 ## Auslöser
 
@@ -49,9 +49,9 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 
 ## Main flow
 
-1. [[STK-001-kaufer-in]] öffnet das Sortiment und findet den gesuchten Titel.
+1. [[STK-001-kaufer-in]] öffnet das Sortiment und findet das gesuchte Buch.
 2. Der Shop zeigt Titel, Autor und Preis.
-3. [[STK-001-kaufer-in]] legt das Buch in den [[DT-002-warenkorb]] und prüft dort Titel und Mengen.
+3. [[STK-001-kaufer-in]] legt das Buch in den [[DT-002-warenkorb]] und prüft dort Bücher und Mengen.
 4. [[STK-001-kaufer-in]] bestellt als Gast und gibt die [[DT-004-lieferanschrift]] ein. Der Shop zeigt dort fest „Land: Österreich“ ([[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]).
 5. Der Shop zeigt den Gesamtbetrag aus den Buchpreisen und der Versandpauschale von 5 EUR je Bestellung.
 6. [[STK-001-kaufer-in]] startet die Zahlung.
@@ -61,7 +61,7 @@ Die Bestellung ersetzt Anruf, E-Mail und Kontaktformular. Vollständige Pflichta
 
 ## Extensions
 
-- *1a.* Der Titel fehlt im Sortiment → Der Shop weist darauf hin, dass der Titel im Pilot nicht angeboten wird. Der Warenkorb bleibt unverändert. Weiter mit Schritt 1, oder der Ablauf endet ohne Bestellung.
+- *1a.* Das Buch fehlt im Sortiment → Der Shop weist darauf hin, dass das Buch im Pilot nicht angeboten wird. Der Warenkorb bleibt unverändert. Weiter mit Schritt 1, oder der Ablauf endet ohne Bestellung.
 - *3a.* Menge oder Buch im Warenkorb stimmt nicht → [[STK-001-kaufer-in]] ändert die Menge oder entfernt das Buch ([[ISS-010-lasst-sich-der-warenkorb-andern]]). Weiter mit Schritt 3.
 - *4a.* Der Warenkorb ist leer → Der Shop lässt keine Bestellung zu und weist darauf hin. Weiter mit Schritt 1.
 - *4b.* Die Lieferanschrift ist unvollständig → Der Shop nennt die fehlenden Angaben und lässt die Zahlung erst zu, wenn sie ergänzt sind. Weiter mit Schritt 4.
@@ -85,7 +85,7 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebro
 - [[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]
 - Der Shop liefert nur an Anschriften in Österreich ([[ISS-007-wohin-versendet-der-shop]]).
 - Der Shop prüft nicht, ob es die Lieferanschrift wirklich gibt.
-- Im MVP gibt es keine Höchstmenge je Titel ([[ISS-032-gibt-es-eine-hochstmenge-je-titel]]).
+- Im MVP gibt es keine Höchstmenge je Buch ([[ISS-032-gibt-es-eine-hochstmenge-je-titel]]).
 
 ## Hierarchie
 
@@ -93,5 +93,5 @@ Es gibt genau eine Bestellung, auch wenn vorher Zahlungen abgelehnt oder abgebro
 
 > [!note] Offene Punkte
 > Meldet Payperback einen Abbruch der Zahlung (Schritt 8b)? [[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]
-> Gibt es ab dem Go-live eine Höchstmenge je Titel (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
+> Gibt es ab dem Go-live eine Höchstmenge je Buch (Schritt 3)? [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]
 > Was tut der Shop ab dem Go-live mit einer bezahlten, aber fehlenden Bestellung (Schritt 8d)? [[ISS-039-was-tut-der-shop-mit-einer-bezahlten-aber-fehlenden-bestellu]]

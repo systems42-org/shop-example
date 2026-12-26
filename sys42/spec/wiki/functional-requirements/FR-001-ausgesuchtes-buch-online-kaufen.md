@@ -4,7 +4,7 @@ type: functional-requirement
 title: Ausgesuchtes Buch online kaufen
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
 related: ["[[GOAL-001-vision-shop-example]]", "[[EIF-001-payperback]]"]
 tags: [functional-requirement]
@@ -48,7 +48,7 @@ Wer den Titel schon kennt, soll auch abends bestellen können und gleich Beschei
 
 ## Extensions
 
-- *1a.* Der gesuchte Titel wird nicht angeboten → Der Shop weist darauf hin. Zu diesem Titel entsteht keine Bestellung.
+- *1a.* Das gesuchte Buch wird nicht angeboten → Der Shop weist darauf hin. Zu diesem Buch entsteht keine Bestellung.
 - *2a.* Die Zahlung gelingt auch nach erneuten Versuchen nicht → Es entsteht keine Bestellung, und in der Buchhandlung kommt nichts an.
 
 ## Mindestgarantie

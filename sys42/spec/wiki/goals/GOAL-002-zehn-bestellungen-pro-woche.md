@@ -6,12 +6,12 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [STK-002]
+related: ["[[STK-002-inhaber-der-buchhandlung]]"]
 tags: [goal]
 stereotype: objective
-beneficiary: [STK-002]
+beneficiary: ["[[STK-002-inhaber-der-buchhandlung]]"]
 short-title:
-parent: [GOAL-001]
+parent: ["[[GOAL-001-shop-example]]"]
 metric: Bestellungen pro Woche direkt über die Website des Online-Shops
 baseline: 0 (über die Website gehen aktuell nur vereinzelte Anfragen ein, keine Bestellungen)
 target: 10

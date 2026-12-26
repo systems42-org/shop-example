@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
-related: [STK-001, CTX-001]
+related: ["[[STK-001-kaufer-in]]", "[[CTX-001-online-shop-der-buchhandlung]]"]
 tags: [quality-requirement]
 dimensions: [usable]
 priority: must

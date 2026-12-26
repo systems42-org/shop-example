@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [FR-001, CTX-001]
+related: ["[[FR-001-bestellung-aufgeben]]", "[[CTX-001-online-shop-der-buchhandlung]]"]
 tags: [quality-requirement]
 dimensions: [usable]
 priority: must

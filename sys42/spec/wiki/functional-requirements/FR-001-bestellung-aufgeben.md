@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [STK-001, EIF-001, DT-003, DT-008, DT-009, QR-003, QR-004, QR-005]
+related: ["[[STK-001-kaufer-in]]", "[[EIF-001-zahlungsdienst-payperback]]", "[[DT-003-bestellung]]", "[[DT-008-eingangsbestatigung]]", "[[DT-009-bestellannahme]]", "[[QR-003-bestellung-am-handy-ohne-hilfe]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea

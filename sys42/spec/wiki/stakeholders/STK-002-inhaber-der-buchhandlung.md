@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [STK-003, STK-004, FR-002]
+related: ["[[STK-003-verkaufskraft-im-laden]]", "[[STK-004-technische-betreuung]]", "[[FR-002-bestellung-im-laden-einsehen]]"]
 tags: [stakeholder]
 aliases: [Georg Navratil, Betreiber]
 translations: {}

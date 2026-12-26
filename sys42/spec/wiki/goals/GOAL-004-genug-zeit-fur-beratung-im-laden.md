@@ -6,12 +6,12 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
-related: [STK-002, STK-003]
+related: ["[[STK-002-inhaber-der-buchhandlung]]", "[[STK-003-verkaufskraft-im-laden]]"]
 tags: [goal]
 stereotype: objective
-beneficiary: [STK-003, STK-002]
+beneficiary: ["[[STK-003-verkaufskraft-im-laden]]", "[[STK-002-inhaber-der-buchhandlung]]"]
 short-title:
-parent: [GOAL-001]
+parent: ["[[GOAL-001-shop-example]]"]
 metric:
 baseline:
 target:

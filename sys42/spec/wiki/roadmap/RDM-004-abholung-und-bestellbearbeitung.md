@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [RDM-001]
+related: ["[[RDM-001-mvp]]"]
 tags: [roadmap-entry]
 kind: deliverable
 target-date:

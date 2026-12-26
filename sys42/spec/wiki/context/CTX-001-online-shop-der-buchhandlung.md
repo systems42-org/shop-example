@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [STK-001, STK-002, STK-003, STK-004, EIF-001, FR-001, FR-002]
+related: ["[[STK-001-kaufer-in]]", "[[STK-002-inhaber-der-buchhandlung]]", "[[STK-003-verkaufskraft-im-laden]]", "[[STK-004-technische-betreuung]]", "[[EIF-001-zahlungsdienst-payperback]]", "[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einsehen]]"]
 tags: [context]
 kind: business
 diagram: generated

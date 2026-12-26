@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DN-001, CON-003, QR-001, ISS-003]
+related: ["[[DN-001-virtueller-server-in-wien]]", "[[CON-003-datenstandort-inland-und-dsgvo]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]", "[[ISS-003-datenstandort-sicherungsspeicher-finnland-vs-inland]]"]
 tags: [deployment-node]
 stereotype: service
 parent:
@@ -14,7 +14,7 @@ hosts: []
 connects:
   - {to: "[[DN-001-virtueller-server-in-wien]]", protocol: "Litestream", note: "empfängt laufend Datenbankänderungen; zusätzlich 30 Tage tägliche Kopien"}
 technology: Objektspeicher
-decisions: [DR-003]
+decisions: ["[[DR-003-sqlite-statt-postgresql]]"]
 state: current
 superseded-by:
 ---

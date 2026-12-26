@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [FR-001, FR-002, EIF-001, QR-004, QR-005]
+related: ["[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[EIF-001-zahlungsdienst-payperback]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]"]
 tags: [roadmap-entry]
 kind: release
 release-key: mvp

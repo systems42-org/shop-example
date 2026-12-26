@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [DT-003, DT-009, FR-001, ISS-001, ISS-004]
+related: ["[[DT-003-bestellung]]", "[[DT-009-bestellannahme]]", "[[FR-001-bestellung-aufgeben]]", "[[ISS-001-ist-die-eingangsbestatigung-bereits-kaufabschluss]]", "[[ISS-004-restrisiko-verlust-der-letzten-bestellung-bei-ausfall-in-der]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

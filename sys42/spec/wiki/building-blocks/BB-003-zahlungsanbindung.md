@@ -6,12 +6,12 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [EIF-001, RS-001]
+related: ["[[EIF-001-zahlungsdienst-payperback]]", "[[RS-001-zahlung-uber-payperback]]"]
 tags: [building-block]
-parent: CTX-001
-drivers: [FR-001]
-decisions: [DR-001]
-uses: [EIF-001]
+parent: "[[CTX-001-online-shop-der-buchhandlung]]"
+drivers: ["[[FR-001-bestellung-aufgeben]]"]
+decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
+uses: ["[[EIF-001-zahlungsdienst-payperback]]"]
 location:
 state: current
 superseded-by:

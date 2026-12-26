@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [STK-002, STK-003, DT-003, CTX-001]
+related: ["[[STK-002-inhaber-der-buchhandlung]]", "[[STK-003-verkaufskraft-im-laden]]", "[[DT-003-bestellung]]", "[[CTX-001-online-shop-der-buchhandlung]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea

@@ -6,13 +6,13 @@ status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [QR-001, DN-001, DN-003]
+related: ["[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]", "[[DN-001-virtueller-server-in-wien]]", "[[DN-003-sicherungsspeicher-in-oesterreich]]"]
 tags: [issue]
 severity: major
 kind: risk
 category: reliability
-raised-by: Capture (SRC-004)
-owner: STK-002
+raised-by: agent
+owner: "[[STK-002-inhaber-der-buchhandlung]]"
 resolved: 2026-12-25
 ---
 

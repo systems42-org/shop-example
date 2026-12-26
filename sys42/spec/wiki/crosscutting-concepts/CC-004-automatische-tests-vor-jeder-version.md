@@ -6,11 +6,11 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [FR-001, FR-002, RDM-001]
+related: ["[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[RDM-001-mvp]]"]
 tags: [crosscutting-concept]
 category: testing
 applies-to: []
-drivers: [FR-001, FR-002, QR-002]
+drivers: ["[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[QR-002-abnahme-durch-den-betreiber-vor-start]]"]
 decisions: []
 state: current
 superseded-by:

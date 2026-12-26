@@ -6,11 +6,11 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [BB-002, DT-003]
+related: ["[[BB-002-warenkorb-und-bestellung]]", "[[DT-003-bestellung]]"]
 tags: [crosscutting-concept]
 category: data
-applies-to: [BB-001, BB-002, BB-003]
-drivers: [FR-001]
+applies-to: ["[[BB-001-titelliste]]", "[[BB-002-warenkorb-und-bestellung]]", "[[BB-003-zahlungsanbindung]]"]
+drivers: ["[[FR-001-bestellung-aufgeben]]"]
 decisions: []
 state: current
 superseded-by:

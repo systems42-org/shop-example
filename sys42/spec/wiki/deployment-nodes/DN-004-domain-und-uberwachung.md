@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DN-001, CON-004, STK-004]
+related: ["[[DN-001-virtueller-server-in-wien]]", "[[CON-004-domain-und-konten-auf-die-buchhandlung]]", "[[STK-004-technische-betreuung]]"]
 tags: [deployment-node]
 stereotype: service
 parent:
@@ -14,7 +14,7 @@ hosts: []
 connects:
   - {to: "[[DN-001-virtueller-server-in-wien]]", protocol: "HTTPS", note: "Domain zeigt auf den Webserver"}
 technology:
-decisions: [DR-001]
+decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 state: current
 superseded-by:
 ---

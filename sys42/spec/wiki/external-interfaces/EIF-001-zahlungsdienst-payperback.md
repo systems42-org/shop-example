@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [CTX-001, FR-001]
+related: ["[[CTX-001-online-shop-der-buchhandlung]]", "[[FR-001-bestellung-aufgeben]]"]
 tags: [external-interface]
 partner: Payperback
 tier:

@@ -6,12 +6,12 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DT-003, ISS-002]
+related: ["[[DT-003-bestellung]]", "[[ISS-002-zugriffsschutz-auf-bestelldaten-ungeklart]]"]
 tags: [building-block]
-parent: CTX-001
-drivers: [FR-002]
-decisions: [DR-001]
-uses: [BB-002, BB-005]
+parent: "[[CTX-001-online-shop-der-buchhandlung]]"
+drivers: ["[[FR-002-bestellung-im-laden-einsehen]]"]
+decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
+uses: ["[[BB-002-warenkorb-und-bestellung]]", "[[BB-005-anmeldung]]"]
 location:
 state: current
 superseded-by:

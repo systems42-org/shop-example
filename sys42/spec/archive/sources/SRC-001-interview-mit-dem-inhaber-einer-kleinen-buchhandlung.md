@@ -10,7 +10,7 @@ source-type: document
 origin: sys42/spec/archive/captured/01-bookseller-interview.md
 captured: 2026-12-24
 sha256: 9132910a555d381d9a22512f985d52075cfe58efa11cce9f48745b3c1388ab0b
-captured-pages: [GOAL-001, GOAL-002, GOAL-003, STK-001, STK-002, STK-003, STK-004, DT-001, DT-003, DT-004, DT-005, DT-006, CTX-001, CON-002, CON-003, CON-004, CON-005, CON-006, QR-001, QR-002, RES-001, ISS-001, ISS-002]
+captured-pages: ["[[GOAL-001-shop-example]]", "[[GOAL-002-zehn-bestellungen-pro-woche]]", "[[GOAL-003-weniger-ruckfragen-pro-bestellung]]", "[[STK-001-kaufer-in]]", "[[STK-002-inhaber-der-buchhandlung]]", "[[STK-003-verkaufskraft-im-laden]]", "[[STK-004-technische-betreuung]]", "[[DT-001-produkt]]", "[[DT-003-bestellung]]", "[[DT-004-anfrage]]", "[[DT-005-zurucklage]]", "[[DT-006-versand]]", "[[CTX-001-online-shop-der-buchhandlung]]", "[[CON-002-budgetrahmen]]", "[[CON-003-datenstandort-inland-und-dsgvo]]", "[[CON-004-domain-und-konten-auf-die-buchhandlung]]", "[[CON-005-nachweis-uber-dienstleister-mit-kundendaten]]", "[[CON-006-wechselbarkeit]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]", "[[QR-002-abnahme-durch-den-betreiber-vor-start]]", "[[RES-001-zeitbudget-betreiber]]", "[[ISS-001-ist-die-eingangsbestatigung-bereits-kaufabschluss]]", "[[ISS-002-zugriffsschutz-auf-bestelldaten-ungeklart]]"]
 ---
 
 # Interview mit dem Inhaber einer kleinen Buchhandlung

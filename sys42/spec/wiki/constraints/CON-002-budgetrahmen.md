@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [STK-002, RES-001]
+related: ["[[STK-002-inhaber-der-buchhandlung]]", "[[RES-001-zeitbudget-betreiber]]"]
 tags: [constraint]
 category: organizational
 ---

@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]', '[[SRC-003-mvp-briefing-fur-shop-example]]', '[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DT-003, DT-009, CON-003, EIF-001, FR-002, DN-003, ISS-004]
+related: ["[[DT-003-bestellung]]", "[[DT-009-bestellannahme]]", "[[CON-003-datenstandort-inland-und-dsgvo]]", "[[EIF-001-zahlungsdienst-payperback]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[DN-003-sicherungsspeicher-in-oesterreich]]", "[[ISS-004-restrisiko-verlust-der-letzten-bestellung-bei-ausfall-in-der]]"]
 tags: [quality-requirement]
 dimensions: [reliable]
 priority: must

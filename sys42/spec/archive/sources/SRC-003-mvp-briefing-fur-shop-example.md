@@ -10,7 +10,7 @@ source-type: document
 origin: sys42/spec/archive/captured/02-mvp-brief.md
 captured: 2026-12-24
 sha256: 75998a6645483422fe3f1c33a6c9702f7ea7f70cb4acc995f62ad6474f647180
-captured-pages: [EIF-001, FR-001, FR-002, QR-001, QR-004, QR-005, RDM-001, RDM-002, RDM-003, RDM-004, DT-001, DT-003, DT-007, DT-008, CTX-001, STK-001, STK-002, STK-003, STK-004]
+captured-pages: ["[[EIF-001-zahlungsdienst-payperback]]", "[[FR-001-bestellung-aufgeben]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]", "[[RDM-001-mvp]]", "[[RDM-002-grohandler]]", "[[RDM-003-go-live]]", "[[RDM-004-abholung-und-bestellbearbeitung]]", "[[DT-001-produkt]]", "[[DT-003-bestellung]]", "[[DT-007-lieferanschrift]]", "[[DT-008-eingangsbestatigung]]", "[[CTX-001-online-shop-der-buchhandlung]]", "[[STK-001-kaufer-in]]", "[[STK-002-inhaber-der-buchhandlung]]", "[[STK-003-verkaufskraft-im-laden]]", "[[STK-004-technische-betreuung]]"]
 ---
 
 # MVP-Briefing für Shop Example

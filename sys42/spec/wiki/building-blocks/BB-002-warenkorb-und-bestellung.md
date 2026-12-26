@@ -6,12 +6,12 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DT-002, DT-003, DT-007, DT-008, RS-001]
+related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-007-lieferanschrift]]", "[[DT-008-eingangsbestatigung]]", "[[RS-001-zahlung-uber-payperback]]"]
 tags: [building-block]
-parent: CTX-001
-drivers: [FR-001, QR-001]
-decisions: [DR-001, DR-003]
-uses: [BB-001, BB-003]
+parent: "[[CTX-001-online-shop-der-buchhandlung]]"
+drivers: ["[[FR-001-bestellung-aufgeben]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]"]
+decisions: ["[[DR-001-eine-einzige-webanwendung]]", "[[DR-003-sqlite-statt-postgresql]]"]
+uses: ["[[BB-001-titelliste]]", "[[BB-003-zahlungsanbindung]]"]
 location:
 state: current
 superseded-by:

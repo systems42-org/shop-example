@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DR-001, SOL-001]
+related: ["[[DR-001-eine-einzige-webanwendung]]", "[[SOL-001-shop-example-als-eine-server-gerenderte-webanwendung]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -14,7 +14,7 @@ decided: 2026-12
 decision-makers: [Amina Hodžić (STK-004)]
 consulted: []
 informed: []
-drivers: [QR-003, QR-004, QR-005]
+drivers: ["[[QR-003-bestellung-am-handy-ohne-hilfe]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]"]
 amends: []
 superseded-by: []
 ---

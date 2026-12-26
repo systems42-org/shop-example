@@ -6,7 +6,7 @@ status: open
 created: 2026-12-25
 updated: 2026-12-25
 sources: []
-related: [CON-001]
+related: ["[[CON-001-projektsprache-deutsch]]"]
 tags: [issue]
 severity: minor
 kind: gap

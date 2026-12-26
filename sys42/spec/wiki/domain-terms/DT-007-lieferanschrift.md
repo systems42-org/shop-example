@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [DT-003, FR-001]
+related: ["[[DT-003-bestellung]]", "[[FR-001-bestellung-aufgeben]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

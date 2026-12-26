@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [DT-003]
+related: ["[[DT-003-bestellung]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

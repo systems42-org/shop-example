@@ -6,7 +6,7 @@ status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: []
-related: [DT-002]
+related: ["[[DT-002-warenkorb]]"]
 tags: [issue]
 severity: minor
 kind: gap

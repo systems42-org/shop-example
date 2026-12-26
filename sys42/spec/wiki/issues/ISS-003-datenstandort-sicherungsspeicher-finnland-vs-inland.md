@@ -6,13 +6,13 @@ status: resolved
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DN-003, CON-003, QR-001]
+related: ["[[DN-003-sicherungsspeicher-in-oesterreich]]", "[[CON-003-datenstandort-inland-und-dsgvo]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]"]
 tags: [issue]
 severity: major
 kind: question
 category: compliance
-raised-by: Capture (SRC-004)
-owner: STK-002
+raised-by: agent
+owner: "[[STK-002-inhaber-der-buchhandlung]]"
 resolved: 2026-12-25
 ---
 

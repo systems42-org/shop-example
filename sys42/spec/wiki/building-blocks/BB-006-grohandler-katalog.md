@@ -6,11 +6,11 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DT-001, BB-001, RDM-002]
+related: ["[[DT-001-produkt]]", "[[BB-001-titelliste]]", "[[RDM-002-grohandler]]"]
 tags: [building-block]
-parent: CTX-001
-drivers: [RDM-002]
-decisions: [DR-001]
+parent: "[[CTX-001-online-shop-der-buchhandlung]]"
+drivers: ["[[RDM-002-grohandler]]"]
+decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 uses: []
 location:
 state: planned

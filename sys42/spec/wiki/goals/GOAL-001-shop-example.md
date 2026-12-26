@@ -6,10 +6,10 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
-related: [STK-002]
+related: ["[[STK-002-inhaber-der-buchhandlung]]"]
 tags: [goal]
 stereotype: vision
-beneficiary: [STK-001]
+beneficiary: ["[[STK-001-kaufer-in]]"]
 short-title:
 ---
 

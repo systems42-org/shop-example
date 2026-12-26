@@ -6,14 +6,14 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DN-001, RS-001]
+related: ["[[DN-001-virtueller-server-in-wien]]", "[[RS-001-zahlung-uber-payperback]]"]
 tags: [deployment-node]
 stereotype: environment
-parent: DN-001
+parent: "[[DN-001-virtueller-server-in-wien]]"
 hosts: []
 connects: []
 technology:
-decisions: [DR-001]
+decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 state: current
 superseded-by:
 ---

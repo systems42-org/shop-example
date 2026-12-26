@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [RDM-001, EIF-001]
+related: ["[[RDM-001-mvp]]", "[[EIF-001-zahlungsdienst-payperback]]"]
 tags: [roadmap-entry]
 kind: deliverable
 target-date:

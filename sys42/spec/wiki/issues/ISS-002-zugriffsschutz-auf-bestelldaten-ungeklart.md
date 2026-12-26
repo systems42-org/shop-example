@@ -6,7 +6,7 @@ status: resolved
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]', '[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [CON-003, QR-001, FR-002, BB-005]
+related: ["[[CON-003-datenstandort-inland-und-dsgvo]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]", "[[FR-002-bestellung-im-laden-einsehen]]", "[[BB-005-anmeldung]]"]
 tags: [issue]
 severity: major
 kind: gap

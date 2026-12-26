@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
-related: [CTX-001, STK-002, STK-003]
+related: ["[[CTX-001-online-shop-der-buchhandlung]]", "[[STK-002-inhaber-der-buchhandlung]]", "[[STK-003-verkaufskraft-im-laden]]"]
 tags: [diagram]
 diagram-type: activity
 syntax: plantuml

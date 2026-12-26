@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [STK-002, CON-006]
+related: ["[[STK-002-inhaber-der-buchhandlung]]", "[[CON-006-wechselbarkeit]]"]
 tags: [constraint]
 category: organizational
 ---

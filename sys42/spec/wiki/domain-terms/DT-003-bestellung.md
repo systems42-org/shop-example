@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [DT-004, DT-007, DT-008, EIF-001, FR-001]
+related: ["[[DT-004-anfrage]]", "[[DT-007-lieferanschrift]]", "[[DT-008-eingangsbestatigung]]", "[[EIF-001-zahlungsdienst-payperback]]", "[[FR-001-bestellung-aufgeben]]"]
 tags: [domain-term]
 aliases: []
 translations: {}

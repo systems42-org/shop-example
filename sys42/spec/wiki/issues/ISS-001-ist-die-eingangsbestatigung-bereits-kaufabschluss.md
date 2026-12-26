@@ -6,7 +6,7 @@ status: open
 created: 2026-12-24
 updated: 2026-12-25
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]']
-related: [DT-003, DT-004, DT-008, DT-009]
+related: ["[[DT-003-bestellung]]", "[[DT-004-anfrage]]", "[[DT-008-eingangsbestatigung]]", "[[DT-009-bestellannahme]]"]
 tags: [issue]
 severity: major
 kind: question

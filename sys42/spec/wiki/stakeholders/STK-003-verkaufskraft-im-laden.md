@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-003-mvp-briefing-fur-shop-example]]']
-related: [STK-002, FR-002]
+related: ["[[STK-002-inhaber-der-buchhandlung]]", "[[FR-002-bestellung-im-laden-einsehen]]"]
 tags: [stakeholder]
 aliases: [Emre Aksoy]
 translations: {}

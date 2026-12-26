@@ -10,7 +10,7 @@ source-type: document
 origin: sys42/spec/archive/captured/01b-bookseller-feedback.md
 captured: 2026-12-24
 sha256: 2a453a4d345d0331bcc1cbb08c25994231dc920aefadfa652bbc829358293f17
-captured-pages: [GOAL-001, GOAL-003, GOAL-004, CTX-001, STK-001, DT-001, CON-003, CON-005, CON-006, QR-001, QR-003, RES-001, DIA-001]
+captured-pages: ["[[GOAL-001-shop-example]]", "[[GOAL-003-weniger-ruckfragen-pro-bestellung]]", "[[GOAL-004-genug-zeit-fur-beratung-im-laden]]", "[[CTX-001-online-shop-der-buchhandlung]]", "[[STK-001-kaufer-in]]", "[[DT-001-produkt]]", "[[CON-003-datenstandort-inland-und-dsgvo]]", "[[CON-005-nachweis-uber-dienstleister-mit-kundendaten]]", "[[CON-006-wechselbarkeit]]", "[[QR-001-wiederherstellbarkeit-bestatigter-bestellungen]]", "[[QR-003-bestellung-am-handy-ohne-hilfe]]", "[[RES-001-zeitbudget-betreiber]]", "[[DIA-001-anfrage-und-bestellung-im-ist-zustand-laden]]"]
 ---
 
 # Feedback des Buchhändlers per E-Mail

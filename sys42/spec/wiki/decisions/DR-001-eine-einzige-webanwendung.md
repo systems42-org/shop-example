@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-25
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
-related: [DR-002, DR-003, SOL-001]
+related: ["[[DR-002-typescript-auf-dem-server-gerendert]]", "[[DR-003-sqlite-statt-postgresql]]", "[[SOL-001-shop-example-als-eine-server-gerenderte-webanwendung]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -14,7 +14,7 @@ decided: 2026-12
 decision-makers: [Amina Hodžić (STK-004)]
 consulted: []
 informed: []
-drivers: [CON-002, RES-001, GOAL-004]
+drivers: ["[[CON-002-budgetrahmen]]", "[[RES-001-zeitbudget-betreiber]]", "[[GOAL-004-genug-zeit-fur-beratung-im-laden]]"]
 amends: []
 superseded-by: []
 ---

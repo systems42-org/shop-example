@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-24
 updated: 2026-12-24
 sources: ['[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]', '[[SRC-002-feedback-des-buchhandlers-per-e-mail]]']
-related: [STK-002, CON-005]
+related: ["[[STK-002-inhaber-der-buchhandlung]]", "[[CON-005-nachweis-uber-dienstleister-mit-kundendaten]]"]
 tags: [constraint]
 category: legal
 ---

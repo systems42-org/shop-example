@@ -2,23 +2,23 @@
 id: ISS-012
 type: issue
 title: Unter welchen Bedingungen messen wir die Ladezeit?
-status: in-progress
+status: resolved
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[DT-006-sortiment]]", "[[STK-004-technische-ansprechperson]]"]
+related: ["[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[DT-006-sortiment]]", "[[STK-004-technische-ansprechperson]]", "[[STK-002-inhaber-in]]"]
 tags: [issue]
 severity: minor
 kind: gap
 category: requirements
 raised-by: agent
 owner: "[[STK-002-inhaber-in]]"
-resolved: null
+resolved: 2026-12-26
 ---
 
 # Unter welchen Bedingungen messen wir die Ladezeit?
 
-**Was offen ist.** Wie oft wird die Ladezeit gemessen, und wie viele Titel enthält das [[DT-006-sortiment]] dabei? Gerät, Netz und Zwischenspeicher sind entschieden.
+**Was offen ist.** Mit welchem Gerät, Netz und Zwischenspeicher und wie oft wird die Ladezeit gemessen, und wie viele Titel enthält das [[DT-006-sortiment]] dabei?
 
 **Betrifft.** [[QR-004-sortiment-am-handy-schnell-sichtbar]]
 
@@ -28,4 +28,6 @@ resolved: null
 1. Mittelklasse-Handy, erster Aufruf ohne Zwischenspeicher, zehn Messungen, alle innerhalb der Grenze: streng und wiederholbar.
 2. Handys der drei Testpersonen aus [[QR-001-bekanntes-buch-allein-am-handy-bestellen]]: näher am Alltag, schwerer zu wiederholen.
 
-**Entscheidung.** Teilweise entschieden von [[STK-004-technische-ansprechperson]]: Option 1 ohne die Zahl der Messungen. Gemessen wird der erste Aufruf ohne Zwischenspeicher, mit einem Mittelklasse-Handy und einem festen 4G-Profil im Browser. [[STK-004-technische-ansprechperson]] hält Gerät und Profil vor dem Test fest. Die Zahl der Messungen und der Umfang des Sortiments sind offen.
+**Entscheidung.** Option 1, ergänzt um den Umfang des Sortiments.
+- **Gerät, Netz und Zwischenspeicher**, entschieden von [[STK-004-technische-ansprechperson]]: Gemessen wird der erste Aufruf ohne Zwischenspeicher, mit einem Mittelklasse-Handy und einem festen 4G-Profil im Browser. [[STK-004-technische-ansprechperson]] hält Gerät und Profil vor dem Test fest.
+- **Zahl der Messungen und Umfang**, entschieden von [[STK-002-inhaber-in]]: Es gibt zehn Messungen mit dem Sortiment des Piloten. Jede dauert höchstens 2 Sekunden.

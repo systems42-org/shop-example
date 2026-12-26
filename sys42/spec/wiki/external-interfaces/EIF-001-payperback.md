@@ -4,9 +4,9 @@ type: external-interface
 title: Payperback
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[CTX-001-kontext-shop-example]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-003-bestellung]]", "[[CON-004-dienstleister-mit-kundendaten-offenlegen]]", "[[BB-003-zahlungsanbindung]]", "[[DN-006-payperback-testdienst]]", "[[RS-001-warenkorb-bezahlen]]"]
+related: ["[[CTX-001-kontext-shop-example]]", "[[FR-001-ausgesuchtes-buch-online-kaufen]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[DT-003-bestellung]]", "[[CON-004-dienstleister-mit-kundendaten-offenlegen]]", "[[BB-003-zahlungsanbindung]]", "[[DN-006-payperback-testdienst]]", "[[RS-001-warenkorb-bezahlen]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]", "[[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]", "[[DN-005-testanwendung]]"]
 tags: [external-interface]
 partner: Zahlungsdienst Payperback
 tier:
@@ -24,7 +24,7 @@ flows:
 **Datenflüsse.** Der Shop übergibt den angezeigten Gesamtbetrag und erhält die Adresse der Bezahlseite. Auf Abfrage meldet Payperback zurück, ob die Zahlung erfolgreich war oder abgelehnt wurde.
 
 **Betriebsarten.**
-- **Testbetrieb:** bucht kein Geld ab und meldet das Ergebnis wie im Echtbetrieb. Das MVP verwendet nur diese Betriebsart ([[RDM-001-mvp]]). In Entwicklung und Pilot antwortet dafür [[DN-006-payperback-testdienst]].
+- **Testbetrieb:** bucht kein Geld ab und meldet das Ergebnis wie im Echtbetrieb. Das MVP verwendet nur diese Betriebsart ([[RDM-001-mvp]], [[ISS-020-womit-lauft-die-zahlung-im-pilot]]). In der Entwicklung antwortet stattdessen [[DN-006-payperback-testdienst]].
 - **Echtbetrieb:** kommt mit [[RDM-003-go-live]]. Ab dann behandelt der Shop auch ausbleibende Rückmeldungen.
 
 **Gehört zu.** [[CTX-001-kontext-shop-example]]
@@ -32,4 +32,4 @@ flows:
 > [!note] Offene Punkte
 > Wo darf Payperback Kundendaten verarbeiten? [[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]
 > Was geschieht bei einem Abbruch der Zahlung? [[ISS-009-was-geschieht-bei-einem-abbruch-der-zahlung]]
-> Läuft der Pilot über den Testbetrieb oder den Testdienst? [[ISS-020-womit-lauft-die-zahlung-im-pilot]]
+> Welches Konto braucht der Pilot bei Payperback? [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]

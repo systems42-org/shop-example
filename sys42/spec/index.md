@@ -101,9 +101,10 @@
 - [[DN-003-shop-anwendung]]: Shop mit allen Bausteinen und SQLite-Datei
 - [[DN-004-testumgebung]]: getrennt vom Shop, mit eigener Datenbank, Ort des Piloten
 - [[DN-005-testanwendung]]: dieselben Bausteine in der Testumgebung
-- [[DN-006-payperback-testdienst]]: ersetzt Payperback in Entwicklung und Pilot
+- [[DN-006-payperback-testdienst]]: ersetzt Payperback in der Entwicklung
 - [[DN-007-sicherungsspeicher]]: Objektspeicher in Österreich
 - [[DN-008-uberwachung]]: Nachricht bei einem Ausfall
+- [[DN-009-entwicklungsrechner]]: Entwicklung und automatische Tests
 
 ## Crosscutting concepts
 
@@ -141,7 +142,7 @@
 - [[ISS-017-was-geschieht-bei-anderungen-nach-einer-abgelehnten-zahlung]]: neuer oder angepasster Bezahlvorgang
 - [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]: teilweise entschieden, offen ist die Löschfrist für echte Vorgänge
 - [[ISS-019-wann-und-wie-lange-sperrt-die-anmeldung]]: gelöst, 5 Fehlversuche, 15 Minuten, je Konto
-- [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: Testbetrieb von Payperback oder eigener Testdienst
+- [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: gelöst, Testbetrieb von Payperback
 - [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: bezahlt, aber keine Bestellung
 - [[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]: Entwicklungskosten sind nicht beziffert
 - [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]: Zuständigkeit und Erreichbarkeit für QR-002
@@ -158,6 +159,7 @@
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: Obergrenze in Sekunden für QR-002
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: Zuständigkeit und Frist für Abgleich und Rückzahlung
 - [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot
+- [[ISS-037-welches-konto-braucht-der-pilot-bei-payperback]]: Voraussetzungen für den Testbetrieb im Pilot
 
 ## Sources
 

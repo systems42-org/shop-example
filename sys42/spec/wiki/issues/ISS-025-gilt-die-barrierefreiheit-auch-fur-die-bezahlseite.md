@@ -4,9 +4,9 @@ type: issue
 title: Gilt die Barrierefreiheit auch für die Bezahlseite?
 status: open
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-26
 sources: ["[[SRC-003-mvp-briefing-fur-shop-example]]", "[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[QR-005-barrierefreier-bestellablauf]]", "[[EIF-001-payperback]]", "[[DN-006-payperback-testdienst]]", "[[FR-002-buch-zur-lieferung-bestellen]]"]
+related: ["[[QR-005-barrierefreier-bestellablauf]]", "[[EIF-001-payperback]]", "[[DN-006-payperback-testdienst]]", "[[FR-002-buch-zur-lieferung-bestellen]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]"]
 tags: [issue]
 severity: minor
 kind: ambiguity
@@ -22,7 +22,7 @@ resolved: null
 
 **Betrifft.** [[QR-005-barrierefreier-bestellablauf]], [[EIF-001-payperback]], [[DN-006-payperback-testdienst]], [[FR-002-buch-zur-lieferung-bestellen]]
 
-**Kontext / Belege.** [[QR-005-barrierefreier-bestellablauf]] gilt laut [[SRC-003-mvp-briefing-fur-shop-example]] für den gesamten Bestellablauf. Laut [[SRC-004-technisches-konzept-fur-shop-example]] führt der Ablauf über die Bezahlseite von [[EIF-001-payperback]]. Auf diese Seite hat der Shop keinen Einfluss. Im Pilot kann sie vom selbst betriebenen [[DN-006-payperback-testdienst]] stammen.
+**Kontext / Belege.** [[QR-005-barrierefreier-bestellablauf]] gilt laut [[SRC-003-mvp-briefing-fur-shop-example]] für den gesamten Bestellablauf. Laut [[SRC-004-technisches-konzept-fur-shop-example]] führt der Ablauf über die Bezahlseite von [[EIF-001-payperback]]. Auf diese Seite hat der Shop keinen Einfluss. Auch im Pilot stammt sie von Payperback ([[ISS-020-womit-lauft-die-zahlung-im-pilot]]).
 
 **Optionen.**
 1. Ja: Ein Nachweis von Payperback gehört zur Auswahl des Dienstes. Der ganze Ablauf ist abgedeckt.

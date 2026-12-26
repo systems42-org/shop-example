@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[EIF-001-payperback]]", "[[BB-003-zahlungsanbindung]]", "[[CON-005-nur-erfundene-bestellungen-in-entwicklung-und-test]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[ISS-020-womit-lauft-die-zahlung-im-pilot]]"]
 tags: [deployment-node]
 stereotype: container
-parent: "[[DN-004-testumgebung]]"
+parent: "[[DN-009-entwicklungsrechner]]"
 hosts: []
 connects: []
 technology:
@@ -24,8 +24,4 @@ superseded-by:
 
 ## Zweck
 
-Kleiner, selbst betriebener Dienst, der in Entwicklung und Pilot die Rolle von [[EIF-001-payperback]] übernimmt. Er ist kein Teil des Shops. Auf seiner Bezahlseite wählt man „erfolgreich“ oder „abgelehnt“ und gibt keine Zahlungsdaten ein.
-
-## Offene Punkte
-
-Läuft der Pilot über diesen Dienst oder über den Testbetrieb von Payperback? [[ISS-020-womit-lauft-die-zahlung-im-pilot]]
+Kleiner, selbst betriebener Dienst, der in der Entwicklung die Rolle von [[EIF-001-payperback]] übernimmt. Er läuft auf dem Entwicklungsrechner, nicht auf dem Server. Er ist kein Teil des Shops. Auf seiner Bezahlseite wählt man „erfolgreich“ oder „abgelehnt“ und gibt keine Zahlungsdaten ein. Der Pilot verwendet den Testbetrieb von Payperback ([[ISS-020-womit-lauft-die-zahlung-im-pilot]]).

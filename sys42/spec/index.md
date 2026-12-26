@@ -155,7 +155,7 @@
 - [[ISS-030-wie-lange-gilt-der-versand-nur-nach-osterreich]]: teilweise entschieden, neue Prüfung vor dem Go-live, offen ist das Ergebnis
 - [[ISS-031-wie-erfahrt-die-kundschaft-vom-versandgebiet]]: gelöst, Land fest auf Österreich, Postleitzahl mit vier Ziffern
 - [[ISS-032-gibt-es-eine-hochstmenge-je-titel]]: teilweise entschieden, im MVP keine, offen ist der Go-live
-- [[ISS-033-wie-lauft-die-bestellannahme-ab]]: Ablauf und Rechtsfrage vor dem Go-live
+- [[ISS-033-wie-lauft-die-bestellannahme-ab]]: teilweise entschieden, Annahme von Hand, zuerst die offene Rechtsfrage
 - [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]: teilweise entschieden, erst messen, offen ist der Wert
 - [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]: teilweise entschieden, Amina Hodžić gleicht ab, Georg Navratil gibt frei, offen sind die Fristen
 - [[ISS-036-wie-erreichen-die-testpersonen-die-testumgebung]]: Adresse und Schutz für den Pilot

@@ -6,7 +6,7 @@ status: open
 created: 2026-12-26
 updated: 2026-12-26
 sources: ["[[SRC-001-interview-mit-dem-inhaber-einer-kleinen-buchhandlung]]", "[[SRC-003-mvp-briefing-fur-shop-example]]"]
-related: ["[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]", "[[CON-004-dienstleister-mit-kundendaten-offenlegen]]", "[[EIF-001-payperback]]", "[[RDM-003-go-live]]", "[[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]"]
+related: ["[[CON-002-bestelldaten-und-sicherungen-nur-in-osterreich]]", "[[CON-004-dienstleister-mit-kundendaten-offenlegen]]", "[[EIF-001-payperback]]", "[[RDM-003-go-live]]", "[[ISS-033-wie-lauft-die-bestellannahme-ab]]", "[[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]"]
 tags: [issue]
 severity: major
 kind: question
@@ -25,6 +25,7 @@ resolved: null
 **Kontext / Belege.** Dienstleister dürfen Kundendaten unter Bedingungen außerhalb Österreichs verarbeiten, Bestelldaten bleiben ausschließlich in Österreich ([[ISS-002-durfen-dienstleister-kundendaten-auerhalb-osterreichs-verarb]]). Manche Daten sind beides:
 - [[EIF-001-payperback]] erhält den Gesamtbetrag der Bestellung. Wo der Dienst Daten verarbeitet, ist nicht bekannt.
 - Ab [[RDM-003-go-live]] verschickt der Shop Bestellbestätigungen per E-Mail. Ein Maildienst würde deren Inhalt erhalten.
+- [[STK-002-inhaber-in]] nimmt Bestellungen bis [[RDM-004-abholung-und-bestellbearbeitung]] per E-Mail an ([[ISS-033-wie-lauft-die-bestellannahme-ab]]). Auch diese Nachrichten können Bestelldaten enthalten.
 
 Die Antwort wird vor dem Echtbetrieb der Zahlung und vor der Auswahl eines Maildienstes gebraucht.
 

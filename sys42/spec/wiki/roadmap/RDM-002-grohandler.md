@@ -21,7 +21,7 @@ uses: []
 
 **Lieferumfang.** Der Shop bezieht Katalog und Verfügbarkeit von einem Buchgroßhändler. Die Buchhandlung kann dort fehlende Bücher bestellen. [[BB-006-grohandler-katalog]] ersetzt die Titelliste.
 
-**Zu klären.** Die [[DT-010-bestellannahme]] setzt eine bestätigte Lieferbarkeit voraus. Ob die Verfügbarkeit vom Großhändler dafür genügt, ist offen ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
+**Zu klären.** [[STK-002-inhaber-in]] nimmt jede Bestellung von Hand an. Die [[DT-010-bestellannahme]] setzt eine bestätigte Lieferbarkeit voraus. Ob die Verfügbarkeit vom Großhändler dafür genügt, ist offen ([[ISS-033-wie-lauft-die-bestellannahme-ab]]).
 
 Das ist ein Ausblick. Die Anforderungen kommen aus einer eigenen Quelle.
 

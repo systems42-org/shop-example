@@ -64,4 +64,4 @@ Die bestellende Person hat eine [[DT-009-eingangsbestatigung]]. Die Buchhandlung
 - **Untergeordnet:** [[FR-002-buch-zur-lieferung-bestellen]], [[FR-003-eingegangene-bestellung-einsehen]]
 
 > [!note] Offene Punkte
-> Wie läuft die Bestellannahme nach dem MVP ab? [[ISS-033-wie-lauft-die-bestellannahme-ab]]
+> Welche Einzelheiten der Bestellannahme gelten ab dem Go-live, und gilt eine sofort eingezogene Zahlung rechtlich schon als Annahme? [[ISS-033-wie-lauft-die-bestellannahme-ab]]

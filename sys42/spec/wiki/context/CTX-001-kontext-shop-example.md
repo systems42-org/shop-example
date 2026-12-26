@@ -22,7 +22,7 @@ diagram: generated
 - Katalog, Verfügbarkeit und Nachbestellung über einen Großhändler: [[RDM-002-grohandler]]
 - Echtbetrieb der Zahlung, Bestellbestätigung per E-Mail, Storno, Rechtstexte und ausbleibende Rückmeldungen von Payperback: [[RDM-003-go-live]]
 - Wiederherstellung nach einem Ausfall ([[QR-002-bestellungen-nach-einem-ausfall-wiederfinden]]). Sie wird vor [[RDM-003-go-live]] gezeigt.
-- [[DT-010-bestellannahme]]. Ihr Ablauf ist vor [[RDM-003-go-live]] zu klären.
+- [[DT-010-bestellannahme]]. Sie beginnt mit [[RDM-003-go-live]].
 - Abholung im Laden und Bearbeitung von Bestellungen: [[RDM-004-abholung-und-bestellbearbeitung]]
 - Pflege und Freigabe des Sortiments ([[DT-006-sortiment]]) im Shop. Ein Release dafür ist nicht festgelegt.
 
@@ -38,7 +38,7 @@ diagram: generated
 
 **Benutzerrollen.**
 - [[STK-001-kaufer-in]]: bestellt und erhält eine Rückmeldung.
-- [[STK-002-inhaber-in]]: sieht Onlinebestellungen am Ladencomputer ein und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
+- [[STK-002-inhaber-in]]: sieht Onlinebestellungen am Ladencomputer ein, nimmt sie ab [[RDM-003-go-live]] von Hand an ([[DT-010-bestellannahme]]) und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
 - [[STK-003-verkaufsmitarbeiter-in]]: sieht Onlinebestellungen mit denselben Rechten ein und bearbeitet sie ab [[RDM-004-abholung-und-bestellbearbeitung]].
 
 **Erläuterung.** Im Pilot notiert [[STK-002-inhaber-in]], welche Angaben die Buchhandlung zwischen Shop, E-Mail und Kasse von Hand übertragen muss ([[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]). Erst danach wird entschieden, ob ein Nachbar angebunden wird.

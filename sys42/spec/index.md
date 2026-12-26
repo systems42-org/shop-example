@@ -145,7 +145,7 @@
 - [[ISS-020-womit-lauft-die-zahlung-im-pilot]]: gelöst, Testbetrieb von Payperback
 - [[ISS-021-was-geschieht-bei-erfolgreicher-zahlung-ohne-ruckkehr-zum-sh]]: gelöst, Behandlung erst ab dem Go-live
 - [[ISS-022-reicht-das-einfuhrungsbudget-fur-die-eigene-anwendung]]: teilweise entschieden, Angebot vor Beginn, offen sind die Kosten
-- [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]: Zuständigkeit und Erreichbarkeit für QR-002
+- [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]: teilweise entschieden, Amina Hodžić, offen sind Reaktionszeit und Vertretung
 - [[ISS-024-woran-erkennen-wir-eine-gelungene-ubergabe-der-betreuung]]: Prüfung und Zeitpunkt für QR-003
 - [[ISS-025-gilt-die-barrierefreiheit-auch-fur-die-bezahlseite]]: gelöst, eigene Seiten im MVP, Nachweis für die Bezahlseite vor dem Go-live
 - [[ISS-026-pruft-der-pilot-die-ubertragung-von-hand]]: gelöst, Beobachtung ohne Einfluss auf die Abnahme

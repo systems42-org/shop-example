@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-25
 updated: 2026-12-26
 sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
-related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[RDM-003-go-live]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[DT-008-bezahlvorgang]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]"]
+related: ["[[ISS-013-welcher-start-ist-gemeint]]", "[[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]", "[[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]", "[[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]", "[[EIF-001-payperback]]", "[[STK-004-technische-ansprechperson]]", "[[RDM-003-go-live]]", "[[DN-004-testumgebung]]", "[[ISS-016-in-welcher-umgebung-lauft-der-pilot]]", "[[DT-008-bezahlvorgang]]", "[[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]", "[[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]"]
 tags: [crosscutting-concept]
 category: operations
 applies-to: ["[[DN-003-shop-anwendung]]", "[[DN-007-sicherungsspeicher]]"]
@@ -26,7 +26,7 @@ superseded-by:
 - Litestream überträgt Änderungen an der Datenbank laufend in [[DN-007-sicherungsspeicher]], mit wenigen Sekunden Verzögerung.
 - Zusätzlich bleibt 30 Tage lang eine tägliche Kopie erhalten. Gelöschte Bezahlvorgänge dürfen darin so lange bleiben ([[DT-008-bezahlvorgang]]).
 
-**Wiederherstellung.** Fällt der Server aus, wird ein neuer eingerichtet und der letzte Stand zurückgespielt.
+**Wiederherstellung.** Fällt der Server aus, richtet [[STK-004-technische-ansprechperson]] einen neuen ein und spielt den letzten Stand zurück. Reaktionszeit und Vertretung werden vereinbart.
 
 **Abgleich.** Nach der Wiederherstellung werden die Zahlungen bei [[EIF-001-payperback]] mit den Bestellungen verglichen. Fehlt zu einer Zahlung die Bestellung, wird die Zahlung zurückgezahlt ([[ISS-015-darf-nach-einem-ausfall-die-letzte-bestellung-fehlen]]).
 
@@ -36,4 +36,5 @@ superseded-by:
 
 - Wie löscht der Shop abgelaufene Bezahlvorgänge nach einer Wiederherstellung wieder? [[ISS-018-wie-lange-bleiben-bezahlvorgange-ohne-bestellung-gespeichert]]
 - Wie viele Sekunden darf die Verzögerung höchstens betragen? [[ISS-034-wie-gro-darf-die-lucke-nach-einem-ausfall-hochstens-sein]]
+- Welche Reaktionszeit und Erreichbarkeit gelten, und wer vertritt? [[ISS-023-wer-stellt-den-shop-nach-einem-ausfall-wieder-her]]
 - Wer gleicht die Zahlungen ab und zahlt zurück, und bis wann? [[ISS-035-wer-gleicht-nach-einem-ausfall-die-zahlungen-ab]]

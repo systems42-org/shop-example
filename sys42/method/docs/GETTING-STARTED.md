@@ -218,7 +218,9 @@ Sync refuses a project whose files are older than the metamodel. At 0.8 it
 still has `sys42/spec/raw/`, which metamodel 9 replaced with the inbox
 `sys42/spec/inbox/` and the archive `sys42/spec/archive/`. At 9 its use cases
 may still name their scope in `scope-building-block:`, which metamodel 10 calls
-`use-case-scope:`. Migrate the project from this checkout:
+`use-case-scope:`. At 10 its requirements may still have `building-blocks:`, and its
+building blocks may name requirements and goals in `drivers:`. Metamodel 11 keeps one
+link for both, `implemented-by:` on the requirement. Migrate the project from this checkout:
 
 ```
 python3 sys42/method/scripts/install.py migrate --target ../foo-shop
@@ -226,9 +228,12 @@ python3 sys42/method/scripts/install.py migrate --target ../foo-shop
 
 It runs the steps the project still needs. It needs a clean working tree,
 commits the moves and then the rewritten links and fields, and lists what it
-leaves to you, such as an old name in running text or in `sys42/custom/`. If anything fails, it resets the project to where it started.
+leaves to you, such as an old name in running text or in `sys42/custom/`, or a goal
+that only a building block names. It stops before any change and names the pages where
+a link could get lost, such as one that has a field twice: correct them, commit, and
+run it again. If anything fails, it resets the project to where it started.
 Set `dashboard_version:` in `sys42/sys42.yaml` to a dashboard release that
-supports metamodel 10, such as the one in this checkout's `sys42/sys42.yaml`,
+supports metamodel 11, such as the one in this checkout's `sys42/sys42.yaml`,
 work through the list, commit, and sync.
 
 **Bringing method changes back.** Sometimes the method has to grow inside a

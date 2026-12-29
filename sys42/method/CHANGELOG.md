@@ -12,6 +12,8 @@ Unreleased changes sit at the top until the next Starter Kit release.
 
 ## [Unreleased]
 
+## [0.9.0] - 2026-12-29
+
 ### Added
 - **Use cases name all their actors in fields.** The optional
   `supporting-actors:` lists the actors that take part besides the primary
@@ -40,8 +42,33 @@ Unreleased changes sit at the top until the next Starter Kit release.
   **Breaking:** `update` renames the field in every use case with the step
   `9-to-10` and lists what it leaves to you. In a project without an installed
   kit, run `install.py migrate` before you sync; `sync` refuses a project that
-  still has the old field. The new name counts as a content change, so
-  `delivery.py` marks an implemented use case as outdated until you confirm it.
+  still has the old field. An implemented use case keeps its delivery status.
+- **One link connects a requirement and a building block (metamodel 11).**
+  **Breaking:** `building-blocks:` on a functional requirement is now
+  `implemented-by:`. It names the building blocks that implement the
+  requirement or are to implement it. `drivers:` on a building block takes only
+  quality requirements and constraints; the lint reports a requirement or goal
+  there. The page of the building block lists its requirements as a projection
+  (DR-057). `update` merges both links with the step `10-to-11`, removes goals
+  that a requirement of the same building block names, and lists what it leaves
+  to you. In a project without an installed kit, run `install.py migrate`
+  before you sync.
+- **The story map is now the requirements map (metamodel 11).** **Breaking** for
+  tools that read `projection.story-map`: `projection.requirements-map` shows
+  all functional requirements in one map, whatever their stereotype. Columns
+  follow from `parent:`, rows from the roadmap entries of kind `release`. A
+  requirement with nothing below it stays visible as "not broken down yet".
+  `update` rewrites links to the old name.
+- **A rename by a migration no longer makes a requirement outdated.**
+  `delivery.py` compares renamed fields and links to renamed metamodel files
+  under their new names. Where a step adds a building block to an implemented
+  requirement, you confirm it once.
+- **Implement starts from `implemented-by:` and `use-case-scope:`.** From a
+  building block, `candidates.py` no longer reads `drivers:`.
+- **A released migration step can be corrected when a later step cannot help**
+  (DR-053): it stops your update, or it destroys content that a later step
+  cannot restore. A patch release can then fix it. A later step fixes every
+  other mistake.
 - **The writing guide says which scope a Kite takes:** normally the whole
   system, a building block only if it has several user goals of its own.
 - **The method is under CC BY-SA 4.0, and your content is yours.** What
@@ -80,11 +107,13 @@ Unreleased changes sit at the top until the next Starter Kit release.
 - **After installing, start a new agent session.** The installer, the
   `sys42-install` and `sys42-new-project` skills and Getting Started say so,
   so that the agent finds the new skills.
-- **New projects start on dashboard 0.33.0.** It reads metamodel 10 and draws
-  the use case diagrams. Its Roadmap page shows a card per entry with how many
-  of its requirements are implemented and what is left. The launcher names the
-  dashboard that already uses the port. In an existing project, run
-  `./sys42/dashboard.sh update` and commit.
+- **New projects start on dashboard 0.35.0.** It reads metamodel 11, draws the
+  use case diagrams and shows all requirements in one map. The page of a
+  building block lists the requirements it implements. Its Roadmap page shows a
+  card per entry with how many of its requirements are implemented and what is
+  left. The launcher names the dashboard that already uses the port, and reads
+  its settings from an optional `.env` in the repository's root. In an existing
+  project, run `./sys42/dashboard.sh update` and commit.
 
 ### Removed
 - **The six bundled Obsidian themes are gone.** The Starter Kit ships none

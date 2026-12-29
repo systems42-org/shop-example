@@ -18,5 +18,5 @@ The other actors of a Cockburn use-case requirement, also called secondary
 actors. Each acts in a step of the main flow or an extension. Someone who only
 has an interest is no actor, nor is a group of the primary actor. Supporting
 actors stand outside the use case's [[relation.use-case-scope|scope]], as the
-[[relation.primary-actor|primary actor]] does. A block that only realises the
-use case is a [[relation.concerns|concerns]] link, not an actor.
+[[relation.primary-actor|primary actor]] does. A block that only implements the
+use case is an [[relation.implemented-by|implemented-by]] link, not an actor.

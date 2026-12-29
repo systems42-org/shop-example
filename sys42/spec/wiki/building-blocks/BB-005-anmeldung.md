@@ -9,7 +9,7 @@ sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
 related: ["[[ISS-002-zugriffsschutz-auf-bestelldaten-ungeklart]]", "[[BB-004-bestellubersicht]]"]
 tags: [building-block]
 parent: "[[CTX-001-online-shop-der-buchhandlung]]"
-drivers: ["[[FR-002-bestellung-im-laden-einsehen]]"]
+drivers: []
 decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 uses: []
 location:

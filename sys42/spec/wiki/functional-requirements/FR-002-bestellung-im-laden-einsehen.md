@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: []
-building-blocks: []
+implemented-by: ["[[BB-004-bestellubersicht]]", "[[BB-005-anmeldung]]"]
 priority: Must
 lane: backbone
 order:

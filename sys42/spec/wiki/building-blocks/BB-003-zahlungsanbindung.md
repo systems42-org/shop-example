@@ -9,7 +9,7 @@ sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
 related: ["[[EIF-001-zahlungsdienst-payperback]]", "[[RS-001-zahlung-uber-payperback]]"]
 tags: [building-block]
 parent: "[[CTX-001-online-shop-der-buchhandlung]]"
-drivers: ["[[FR-001-bestellung-aufgeben]]"]
+drivers: []
 decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 uses: ["[[EIF-001-zahlungsdienst-payperback]]"]
 location:

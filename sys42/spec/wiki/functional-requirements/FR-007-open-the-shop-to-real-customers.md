@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: []
-building-blocks: []
+implemented-by: []
 priority: Could
 lane: backbone
 order:

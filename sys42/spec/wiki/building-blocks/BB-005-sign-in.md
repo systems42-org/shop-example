@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[STK-002-shop-owner]]", "[[STK-004-shop-colleague]]", "[[CON-007-order-overview-restricted-to-shop-owner-and-shop-colleague]]", "[[FR-008-sign-in-to-open-the-order-list]]"]
 tags: [building-block]
 parent: "[[CTX-001-shop-example-online-shop]]"
-drivers: ["[[FR-004-process-confirmed-online-orders-in-the-shop]]", "[[FR-008-sign-in-to-open-the-order-list]]", "[[CON-007-order-overview-restricted-to-shop-owner-and-shop-colleague]]"]
+drivers: ["[[CON-007-order-overview-restricted-to-shop-owner-and-shop-colleague]]"]
 decisions: ["[[DR-001-single-web-application-for-shop-and-order-list]]"]
 uses: []
 location:

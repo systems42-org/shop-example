@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-002-order-a-chosen-book-online]]"]
-building-blocks: []
+implemented-by: []
 priority: Should
 lane: backbone
 order:

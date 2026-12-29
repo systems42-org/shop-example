@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[DT-002-basket]]", "[[DT-003-order]]", "[[DT-006-checkout]]"]
 tags: [building-block]
 parent: "[[CTX-001-shop-example-online-shop]]"
-drivers: ["[[FR-002-order-a-chosen-book-online]]", "[[FR-005-check-out-as-guest-and-pay-via-payperback]]"]
+drivers: []
 decisions: ["[[DR-001-single-web-application-for-shop-and-order-list]]", "[[DR-003-sqlite-instead-of-postgresql]]"]
 uses: ["[[BB-001-title-list]]", "[[BB-003-payment-integration]]"]
 location:

@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[DT-001-book]]", "[[FR-006-get-catalogue-and-availability-from-the-book-wholesaler]]", "[[ISS-003-stock-availability-source-for-the-online-shop]]"]
 tags: [building-block]
 parent: "[[CTX-001-shop-example-online-shop]]"
-drivers: ["[[FR-006-get-catalogue-and-availability-from-the-book-wholesaler]]"]
+drivers: []
 decisions: ["[[DR-001-single-web-application-for-shop-and-order-list]]"]
 uses: []
 location:

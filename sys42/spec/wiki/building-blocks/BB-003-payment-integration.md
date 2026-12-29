@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[EIF-001-payperback-payment-service]]", "[[DT-006-checkout]]", "[[RS-001-payment-via-payperback]]"]
 tags: [building-block]
 parent: "[[CTX-001-shop-example-online-shop]]"
-drivers: ["[[FR-005-check-out-as-guest-and-pay-via-payperback]]"]
+drivers: []
 decisions: ["[[DR-001-single-web-application-for-shop-and-order-list]]"]
 uses: ["[[EIF-001-payperback-payment-service]]"]
 location:

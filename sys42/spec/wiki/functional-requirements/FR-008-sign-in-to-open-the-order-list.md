@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-004-process-confirmed-online-orders-in-the-shop]]"]
-building-blocks: ["[[BB-005-sign-in]]"]
+implemented-by: ["[[BB-005-sign-in]]"]
 priority: Must
 lane: backbone
 order:

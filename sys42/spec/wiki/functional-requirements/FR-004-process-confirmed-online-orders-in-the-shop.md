@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: kite
 parent: []
-building-blocks: []
+implemented-by: ["[[BB-004-order-list]]", "[[BB-005-sign-in]]"]
 priority: Must
 lane: backbone
 order:

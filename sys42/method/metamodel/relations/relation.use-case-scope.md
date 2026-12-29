@@ -21,4 +21,4 @@ is required and carries exactly one link in total; the two target types are
 alternatives, not two separate scopes. No whole-system building-block page
 is needed merely to provide a scope target.
 
-Blocks that only realise the use case are [[relation.concerns|concerns]] links.
+Blocks that only implement the use case are [[relation.implemented-by|implemented-by]] links.

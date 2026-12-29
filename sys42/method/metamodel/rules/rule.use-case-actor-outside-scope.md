@@ -15,4 +15,4 @@ An actor stands outside the system boundary that `use-case-scope:` draws. A
 building block is therefore no actor of a use case whose scope is that block,
 a block above it or a block below it. A use case of the whole system has no
 building block as an actor at all. A block that takes part inside the boundary
-belongs in `building-blocks:`.
+belongs in `implemented-by:`.

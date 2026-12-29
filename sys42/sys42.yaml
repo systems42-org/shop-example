@@ -3,5 +3,5 @@ tagline: "The online shop of Buchhandlung Wiederkehr, specified with Mistral Lar
 language: "en"
 default_stereotypes:
   functional-requirement: use-case
-dashboard_version: "0.33.0"
+dashboard_version: "0.35.0"
 brand: custom/brand/

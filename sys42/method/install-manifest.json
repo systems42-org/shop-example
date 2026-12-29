@@ -1,7 +1,7 @@
 {
   "dashboard": {
-    "launcher_sha256": "71d0acb4be7904f6c017bef9884b94beca46592f50b87c8b8f5b8cc26471339d",
-    "version": "0.33.0"
+    "launcher_sha256": "786a81cf01d6d4fea6b124aee09f6841827211c58dc983e0b3698825e1d620ba",
+    "version": "0.35.0"
   },
   "files": {
     ".agents/skills/sys42-bootstrap/SKILL.md": {
@@ -12,7 +12,7 @@
     ".agents/skills/sys42-capture/SKILL.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "27fd45a3c048748e8af1402b809b1367007bebb91a837007fc9c2ebe406958f5"
+      "sha256": "e20c78b76ab30e9c9765e90f2ed5988678c78242dcd555cf52224ce1901acd7c"
     },
     ".agents/skills/sys42-capture/opening-round.md": {
       "mode": 420,
@@ -42,12 +42,12 @@
     ".agents/skills/sys42-inspect/relations.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "431160ecd46d2f32e9d03a8936f052a7c4ff339d9e85cc98d94a059eba8cd7f1"
+      "sha256": "46dc3c8ba0824799f94b8fe0fd6a333b77c217b0ba354f02992059f5a08d7bd5"
     },
     ".agents/skills/sys42-new-project/SKILL.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "ab4c2710e2e35d221e02c2e10e71a650cdc5dcd25115d0fea3985c6cc05d2526"
+      "sha256": "76e9ccc2f8bdcd46dc83f14b796286e3e2036b4a598611568ddb73b993e080a2"
     },
     ".agents/skills/sys42-recover/SKILL.md": {
       "mode": 420,
@@ -72,7 +72,7 @@
     ".claude/skills/sys42-capture/SKILL.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "27fd45a3c048748e8af1402b809b1367007bebb91a837007fc9c2ebe406958f5"
+      "sha256": "e20c78b76ab30e9c9765e90f2ed5988678c78242dcd555cf52224ce1901acd7c"
     },
     ".claude/skills/sys42-capture/opening-round.md": {
       "mode": 420,
@@ -102,12 +102,12 @@
     ".claude/skills/sys42-inspect/relations.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "431160ecd46d2f32e9d03a8936f052a7c4ff339d9e85cc98d94a059eba8cd7f1"
+      "sha256": "46dc3c8ba0824799f94b8fe0fd6a333b77c217b0ba354f02992059f5a08d7bd5"
     },
     ".claude/skills/sys42-new-project/SKILL.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "ab4c2710e2e35d221e02c2e10e71a650cdc5dcd25115d0fea3985c6cc05d2526"
+      "sha256": "76e9ccc2f8bdcd46dc83f14b796286e3e2036b4a598611568ddb73b993e080a2"
     },
     ".claude/skills/sys42-recover/SKILL.md": {
       "mode": 420,
@@ -197,7 +197,7 @@
     "sys42/dashboard.sh": {
       "mode": 493,
       "owner": "systems42",
-      "sha256": "71d0acb4be7904f6c017bef9884b94beca46592f50b87c8b8f5b8cc26471339d"
+      "sha256": "786a81cf01d6d4fea6b124aee09f6841827211c58dc983e0b3698825e1d620ba"
     },
     "sys42/method/ABOUT-SYSTEMS42.md": {
       "mode": 420,
@@ -207,12 +207,12 @@
     "sys42/method/AGENTS.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "9135bfcf927c26da25f9f84f45bcd4894004f61917c8e831e2911f36a3cb0c16"
+      "sha256": "137c23d339a1642c58242d2b8a5ec8adaf5fdf51f6b74ab097457ad519295b5e"
     },
     "sys42/method/CHANGELOG.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "acbcee81434160fe26c38d517f68468b84bf1dff91daa9f14a8fb2bc1a2128b4"
+      "sha256": "a0816c4fb7482542e85fdb9be8a5fdfa318f63b0851b2a374e170543a662c92e"
     },
     "sys42/method/LICENSE": {
       "mode": 420,
@@ -237,7 +237,7 @@
     "sys42/method/anchors/arc42.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "509b4eb7ebea2b1582a57ee9c22ee4f25914e8101a6a9c25b21452cd90e5db4e"
+      "sha256": "4b6ab319b574ba31010d585762b972962aa2a059177f2733e5ba7bc578e4af65"
     },
     "sys42/method/anchors/invest.md": {
       "mode": 420,
@@ -267,7 +267,7 @@
     "sys42/method/anchors/req42.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "15f347e77eab38949d27d3cde2e0b27b596f61c8026cec89222ae308215b7200"
+      "sha256": "064e2385494841582f9cb429468fb0f02bfc08df00960d9716f4689e58af7304"
     },
     "sys42/method/anchors/smart.md": {
       "mode": 420,
@@ -277,7 +277,7 @@
     "sys42/method/anchors/story-mapping.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "c5dc0a0fad1d9f0bbdfdfb8411dd72d03b99030d98d2f1abf0cd74ca42eee17d"
+      "sha256": "05caccbb992aa45ead827365b15e6e9f143e248b6e95690e1299b9b7fbfa9f86"
     },
     "sys42/method/anchors/user-story-format.md": {
       "mode": 420,
@@ -307,7 +307,7 @@
     "sys42/method/dashboard-release.json": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "c48c004ec2d023e03477980d34c9cae36adbf36da7f19e9d768a1067b192a024"
+      "sha256": "6bfca5b15ced2d91e00b25e695a29db7fab0378c288914c9ca8188aaa7848e9d"
     },
     "sys42/method/docs/FIRST-STEPS.md": {
       "mode": 420,
@@ -317,7 +317,7 @@
     "sys42/method/docs/GETTING-STARTED.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "b03d3fa0778f46d4106b086365a65c869c2e0044c4641442114f81fe893c533d"
+      "sha256": "82dadbb743ad1ebcd51dbae48b14a2b94f3f6f5fa98c5da440afb90a15584666"
     },
     "sys42/method/docs/STARTER-README.md": {
       "mode": 420,
@@ -327,7 +327,7 @@
     "sys42/method/docs/methods/story-mapping.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "925a9e07bd47d0ab5f0cef047a11e0bb4a2fc2584345d677482e23fab273d99c"
+      "sha256": "65a282d2900c134e5f3c075140e1aa6cddbaad2ffba478b424250068e559dc91"
     },
     "sys42/method/docs/patterns/README.md": {
       "mode": 420,
@@ -417,17 +417,17 @@
     "sys42/method/metamodel/meta-metamodel.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "df114ad0a26ace6ad28dff31183dbcfeb7d0a3742b47e5d770c57e9e89536045"
+      "sha256": "7e43fcc7304a2cf9ff538706b105f549e14d66ceba0e094941128ca2ef530be5"
     },
     "sys42/method/metamodel/metamodel-version.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "4be2fe2ccf6a91506428042eaf718de838c727a23010fafa11337319a3d9cfd5"
+      "sha256": "8f74183dac68bcb3785dc3681ea4535912664f95dd5369ce501b6dbc028a4b2a"
     },
     "sys42/method/metamodel/projections/projection.addressed-by.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "544dafbd55c77124b225337511a0f1df9d8d105ebd3f0284fc62bd925a5345b4"
+      "sha256": "6f6b7d6580dff35f10ba456e662f1c46b8ef865c83680073a0874ddd5de854f4"
     },
     "sys42/method/metamodel/projections/projection.backlog-ranking.md": {
       "mode": 420,
@@ -467,17 +467,22 @@
     "sys42/method/metamodel/projections/projection.goal-tree.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "35b65e36c85d5455f6e0a26f9011167218d2d769e5e2b293bff58aa193d7167c"
+      "sha256": "e1d9253dae9120a1073ae6a5061d96e3e678fbc719e76e8e8024021cdadb03e1"
+    },
+    "sys42/method/metamodel/projections/projection.implements.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "cf52da0042350d7768e2fd3e949acab645bc2d976f32a597bb453fc64cda3e7e"
+    },
+    "sys42/method/metamodel/projections/projection.requirements-map.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "0bbfcfb64af570b7e4671c1af789b9c2528f1f4748a1b5e4f30bfc87222f1554"
     },
     "sys42/method/metamodel/projections/projection.sequence-diagram.md": {
       "mode": 420,
       "owner": "systems42",
       "sha256": "43021134c6e5b8ee41486dbbb80831e49b3aeb69d9462300056c719e38d65265"
-    },
-    "sys42/method/metamodel/projections/projection.story-map.md": {
-      "mode": 420,
-      "owner": "systems42",
-      "sha256": "3257c6441ba7de706f249d76e9919170577a6790b3e351a28031acf829774eb6"
     },
     "sys42/method/metamodel/projections/projection.terminology-graph.md": {
       "mode": 420,
@@ -514,11 +519,6 @@
       "owner": "systems42",
       "sha256": "8c82a6cdd28e3661dccde4b802c7ab8c14494f984401e94fde89c6c99ec9aa91"
     },
-    "sys42/method/metamodel/relations/relation.concerns.md": {
-      "mode": 420,
-      "owner": "systems42",
-      "sha256": "01a235f35ba353fcad3eee2e568dcc68c329769b8ee86901814b99f4ad9086a5"
-    },
     "sys42/method/metamodel/relations/relation.connects.md": {
       "mode": 420,
       "owner": "systems42",
@@ -527,7 +527,7 @@
     "sys42/method/metamodel/relations/relation.drivers.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "c21989a6d36d3df9b9f2b3acb11072d64e95ed0454432594b9768ac8fcf0bfa7"
+      "sha256": "545379e465f803e688eff008478efc48bd9c801488db16cec7ae70faf1fef1ea"
     },
     "sys42/method/metamodel/relations/relation.goal.md": {
       "mode": 420,
@@ -538,6 +538,11 @@
       "mode": 420,
       "owner": "systems42",
       "sha256": "2944e4087bd656fd64dc75e3d87439a45a23b1615a0e50fe7e252427e04896d8"
+    },
+    "sys42/method/metamodel/relations/relation.implemented-by.md": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "2ed24b5f6b80bd7ce0fe44653233b6bd7ea9e6fd1082da396981bc32f0433c26"
     },
     "sys42/method/metamodel/relations/relation.members.md": {
       "mode": 420,
@@ -552,7 +557,7 @@
     "sys42/method/metamodel/relations/relation.parent.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "c128b7745a82cd4582b93d8643ac950f333d2429154caf76f9daeadfe9573d5f"
+      "sha256": "5e8474d43677de0ea84119ffe6b42ad3bc5e68df269fb44ec6cf01e46a9762eb"
     },
     "sys42/method/metamodel/relations/relation.primary-actor.md": {
       "mode": 420,
@@ -617,12 +622,12 @@
     "sys42/method/metamodel/relations/relation.supporting-actors.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "0280f2ce5b1947251c3bc9b729b3fe69893461f6298177ed89e90028a7f1f44a"
+      "sha256": "339cb65afe04aeb6d11b1cc5fb3ac0ef783db58aa38ec4d59217c43956420160"
     },
     "sys42/method/metamodel/relations/relation.use-case-scope.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "cbeb1cfa2622f345d77be20220668741f2606279bae97c097885fde7caa50475"
+      "sha256": "ceeaae901e9d4b5cd2f2846fbae551cfa38b29fe640f45f17762b852879bd1f4"
     },
     "sys42/method/metamodel/relations/relation.uses.md": {
       "mode": 420,
@@ -657,7 +662,7 @@
     "sys42/method/metamodel/rules/rule.use-case-actor-outside-scope.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "9c18858d1030ceaf9b04da3839fb6e52ec329f9dfa2aaf2f944937b34d626fe7"
+      "sha256": "76fcb206afc3788185eb27019898b7ce78e8140d96d4b4fb95c3b3bffb77bb28"
     },
     "sys42/method/metamodel/rules/rule.use-case-child-below-parent.md": {
       "mode": 420,
@@ -687,7 +692,7 @@
     "sys42/method/metamodel/stereotypes/stereotype.functional-requirement.agile.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "6966ccbc4b30286888211e42f24ca768deed7b63c3f2c7471c252fde12090ea3"
+      "sha256": "5fbaa812981774b5d5dd2c28d11fb2fd9733e32d24a41ac85762d75229fdf2d6"
     },
     "sys42/method/metamodel/stereotypes/stereotype.functional-requirement.ears.md": {
       "mode": 420,
@@ -717,7 +722,7 @@
     "sys42/method/metamodel/types/type.building-block.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "1a519885f7d68e8cc27d7de505ba7b00b639cf0702f0ce3fb598b5020c530fda"
+      "sha256": "6ae5994b87d5adf7b8334153424a6d956dae28fb7c4c740ce3017caf86c750f9"
     },
     "sys42/method/metamodel/types/type.constraint.md": {
       "mode": 420,
@@ -762,12 +767,12 @@
     "sys42/method/metamodel/types/type.functional-requirement.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "f7fe13779af1f18d6ecb11b4bf5127a2b1dbff91024d946e990667e942cd595f"
+      "sha256": "b255fba50963eabb8f9282e33a20d17ae80073596fcd1328143e675738410e5e"
     },
     "sys42/method/metamodel/types/type.goal.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "570a4edd80bf89a31b0d4bdfaceb05bf7dec38217c30db6a649d9378ea4edfd4"
+      "sha256": "1d52c76c14c2a9e43fc5f5b404358916acec667785b99b3fec4514fafa51e842"
     },
     "sys42/method/metamodel/types/type.issue.md": {
       "mode": 420,
@@ -814,20 +819,25 @@
       "owner": "systems42",
       "sha256": "e5d601357e605bf9620515b3dae7bbea4fa0c96fa5900aaf81761896f2431a6a"
     },
+    "sys42/method/migrations/10-to-11.py": {
+      "mode": 420,
+      "owner": "systems42",
+      "sha256": "cfb254f496b1a64c95035df1de17b5e779b15d5d1441a8afc8f9dbafe924808f"
+    },
     "sys42/method/migrations/9-to-10.py": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "5468332929b11112b7827ca1a6866ff38a61cda645884cd83456fa4b5930d6b9"
+      "sha256": "d17ec5d5041ef81b030dcf6d869ab0e2fcc3321b14cc936a08431b0d5554bf87"
     },
     "sys42/method/migrations/README.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "a16a1776fa45f2e60449819f12776a3a704d377f406a02ac30df6247ad8a1b53"
+      "sha256": "746ca2d8924c10c6d738da4986269b3258e59a77fe6dc732bdcd5ca1f9a61b05"
     },
     "sys42/method/scripts/candidates.py": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "59d3830ce726cdaf65e89104a178c06a5f216a037b0f92cfb3e61ee2d49d9ee5"
+      "sha256": "f02e648f2c550e74a3f6524851a537304ba6fe149a59e487243d7a9dbe580ce0"
     },
     "sys42/method/scripts/concept-cluster-audit.py": {
       "mode": 420,
@@ -837,17 +847,17 @@
     "sys42/method/scripts/delivery.py": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "1cdcf94074ec911c12b03ea19e5574f914c7f9c7b529594d20eb88bb9c59a906"
+      "sha256": "91a41a366dfe530439e0a5227067e6870e129d746cce4cfac68d5c9f4cd07a83"
     },
     "sys42/method/scripts/fr_hierarchy.py": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "80346eb4a26da34eb294b71d9f716c7554d07cbcc0dd8484540e887e01e2fb8a"
+      "sha256": "07bf9699327c70f01599f77713fd2c66330768990f67ed3b7d4202066f5feecd"
     },
     "sys42/method/scripts/install.py": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "f4f71937d46f90c71535ffd163212cf3f29a0068b803178f7ed1fde793e7352d"
+      "sha256": "a893872a20bd028ea40f8da2c8add104ae646cf0263f30571582d8e87aa9b83b"
     },
     "sys42/method/scripts/layout.py": {
       "mode": 420,
@@ -862,7 +872,7 @@
     "sys42/method/scripts/metamodel.py": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "f6fd2868cbdfab5831709909e30165d972c46fc29bdd58f77f32b23c6d10efbc"
+      "sha256": "98d099eb256b4435b56f679dd638af0168f40aec4ec8bd6b40a1ae6bc2fe442c"
     },
     "sys42/method/scripts/migrate-layout.py": {
       "mode": 420,
@@ -877,7 +887,7 @@
     "sys42/method/scripts/new-project.sh": {
       "mode": 493,
       "owner": "systems42",
-      "sha256": "b88e83c7e3b1c6750085ceb2848becfcf47c4b5583b77078a85c2900db60e423"
+      "sha256": "104c82af2d580ee4d13291c63097a896f3f34368aee444acb51bed3d5db69c40"
     },
     "sys42/method/scripts/roadmap.py": {
       "mode": 420,
@@ -962,7 +972,7 @@
     "sys42/method/templates/en/template.functional-requirement.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "4bb80bf9f957e0f60917e934fed3362cc1fa6aa895847bcc23d9b991d2c5b6be"
+      "sha256": "1b9ccfc245323038575fff91b48108be521e6cbebe264633868698118c7a249d"
     },
     "sys42/method/templates/en/template.functional-requirement.prose.md": {
       "mode": 420,
@@ -1032,7 +1042,7 @@
     "sys42/method/writing-style.md": {
       "mode": 420,
       "owner": "systems42",
-      "sha256": "51b2d469b6ec3057ecee1d22f323852eb6bc01e3ddb4cf90a6c11fbd1c48be3c"
+      "sha256": "ea2a74319100091cca3ec10bd5aa7436f8f0a625e6eaf8a113b0ed4a6730267d"
     },
     "sys42/spec/archive/captured/.gitkeep": {
       "mode": 420,
@@ -1147,9 +1157,9 @@
     "sys42/sys42.yaml": {
       "mode": 420,
       "owner": "project",
-      "sha256": "d119999f8c9cc6c83bf8f1c958a963fa097ea00fe109f06dd22cc746a41c5b01"
+      "sha256": "5aa59176b3622c1ae1b6f38a8abda0763524cefcd662ef601c16f5665aad0315"
     }
   },
   "format": 1,
-  "release": "dev-b6051d6a94f63fa0dcba0a820303ede4112435c5"
+  "release": "v0.9.0"
 }

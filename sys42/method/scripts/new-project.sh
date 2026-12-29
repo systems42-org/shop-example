@@ -160,6 +160,21 @@ for name in sum(install.old_scope_fields(Path(sys.argv[2])), []):
 PY
 }
 
+old_links() {  # old_links <target>: why the links between requirements and building blocks need migrating
+  python3 - "$HERE" "$1" "$SRC_ROOT" <<'PY'
+import sys
+from pathlib import Path
+sys.path.insert(0, sys.argv[1])
+import install
+try:
+    links = install.assignment_links(Path(sys.argv[2]), Path(sys.argv[3]))
+except ValueError as exc:
+    sys.exit(f"ERROR: {exc}")
+for line in links["repair"] or ["building-blocks: or drivers: still hold them"] * links["pending"]:
+    print("  " + line)
+PY
+}
+
 language_problem() {  # language_problem <code> | language_problem --file <sys42.yaml>
   # Prints why the code (or sys42.yaml's language:) is no ISO 639-1 code; empty if it is one.
   # Apply the same language check as metamodel-lint.py.
@@ -610,6 +625,14 @@ cmd_sync() {  # sync <target-dir> [--force]
     die "sync: these use cases still name their scope in scope-building-block:. Rename it to use-case-scope: first, then sync again:
   python3 $HERE/install.py migrate --target \"$target\"
 $old_scope"
+  fi
+  # Metamodel 11 keeps one link between a requirement and a building block.
+  local old_links
+  old_links="$(old_links "$target")" || return 1
+  if [ -n "$old_links" ]; then
+    die "sync: the links between requirements and building blocks must move to implemented-by: first. Then sync again:
+  python3 $HERE/install.py migrate --target \"$target\"
+$old_links"
   fi
   local problem
   problem="$(language_problem --file "$target/$CONFIG")" || return 1

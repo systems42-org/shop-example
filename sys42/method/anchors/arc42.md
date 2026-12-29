@@ -23,7 +23,8 @@ Where it differs from the original arc42, Systems42 applies.
 
 - Every block has a purpose sentence; every level-1 block has a `parent:` (or
   deliberately none).
-- A block's `drivers:` name the requirements it answers; `decisions:` the records
-  that shaped it.
+- A block's `drivers:` name the quality requirements and constraints it answers;
+  `decisions:` the records that shaped it. The functional requirements it
+  implements name it in `implemented-by:`.
 - White boxes are not drawn by hand — they are projected from `parent:` and
   `uses:`.

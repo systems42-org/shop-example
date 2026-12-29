@@ -93,6 +93,9 @@ OLD_NAMES: dict[str, str] = {
 OLD_NAMES["rel-ingested-pages"] = "relation.captured-pages"
 # Metamodel 10 calls scope-building-block use-case-scope.
 OLD_NAMES["rel-scope-building-block"] = "relation.use-case-scope"
+# Metamodel 11 calls concerns implemented-by and story-map requirements-map.
+OLD_NAMES["rel-concerns"] = "relation.implemented-by"
+OLD_NAMES["proj-story-map"] = "projection.requirements-map"
 OLD_FOLDERS = {"notations": "stereotypes"}  # _system/metamodel/notations/ → stereotypes/
 
 

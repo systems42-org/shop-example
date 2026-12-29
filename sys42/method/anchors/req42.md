@@ -19,7 +19,7 @@ Guiding stance (Hruschka): a **"Schrank" (cabinet) of ordered knowledge, not a
 document** — drawers are always open; put what you learn in the right one. Key
 principles: **"Ziele sind Anforderungen"** (goals are the requirements that shouldn't
 keep changing within their period); functional requirements form a **hierarchy
-(Epic → Feature → Story)**, *not* a flat backlog, maintained as a [[story-mapping|story map]] — the *backlog* is a ranked projection over that hierarchy, not a drawer;
+(Epic → Feature → Story)**, *not* a flat backlog, shown as a map ([[story-mapping]]) — the *backlog* is a ranked projection over that hierarchy, not a drawer;
 *"Never work without explicit goals or visions."*
 
 ## Sections

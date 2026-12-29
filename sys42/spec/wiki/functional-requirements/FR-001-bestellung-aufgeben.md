@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: []
-building-blocks: ["[[BB-001-titelliste]]", "[[BB-002-zahlungsanbindung]]", "[[BB-003-warenkorb-und-bestellung]]"]
+implemented-by: ["[[BB-001-titelliste]]", "[[BB-002-zahlungsanbindung]]", "[[BB-003-warenkorb-und-bestellung]]"]
 priority: Should
 lane: backbone
 order:

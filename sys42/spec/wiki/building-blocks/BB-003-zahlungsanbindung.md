@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-008-bezahlvorgang]]", "[[DN-006-payperback-testdienst]]", "[[STK-004-technische-ansprechperson]]", "[[ISS-038-meldet-payperback-einen-abbruch-der-zahlung]]"]
 tags: [building-block]
 parent: "[[CTX-001-kontext-shop-example]]"
-drivers: ["[[FR-002-buch-zur-lieferung-bestellen]]"]
+drivers: []
 decisions: ["[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]"]
 uses: ["[[EIF-001-payperback]]"]
 location:

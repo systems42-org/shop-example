@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-007-bestellubersicht]]", "[[DT-003-bestellung]]", "[[STK-002-inhaber-in]]", "[[STK-003-verkaufsmitarbeiter-in]]"]
 tags: [building-block]
 parent: "[[CTX-001-kontext-shop-example]]"
-drivers: ["[[FR-003-eingegangene-bestellung-einsehen]]", "[[QR-006-bestellubersicht-nur-fur-berechtigte]]"]
+drivers: ["[[QR-006-bestellubersicht-nur-fur-berechtigte]]"]
 decisions: ["[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]"]
 uses: ["[[BB-002-warenkorb-und-bestellung]]", "[[BB-005-anmeldung]]"]
 location:

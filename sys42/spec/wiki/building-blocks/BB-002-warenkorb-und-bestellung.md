@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technisches-konzept-fur-shop-example]]"]
 related: ["[[DT-002-warenkorb]]", "[[DT-003-bestellung]]", "[[DT-004-lieferanschrift]]", "[[DT-005-bestellposition]]", "[[DT-008-bezahlvorgang]]"]
 tags: [building-block]
 parent: "[[CTX-001-kontext-shop-example]]"
-drivers: ["[[FR-002-buch-zur-lieferung-bestellen]]"]
+drivers: []
 decisions: ["[[DR-002-eine-einzige-webanwendung-mit-internen-bausteinen]]"]
 uses: ["[[BB-001-titelliste]]", "[[BB-003-zahlungsanbindung]]"]
 location:

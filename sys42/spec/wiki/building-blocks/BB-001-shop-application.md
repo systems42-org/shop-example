@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: []
 tags: [building-block]
 parent:
-drivers: ["[[FR-001-place-an-order]]", "[[FR-002-view-an-order-for-shipping]]"]
+drivers: []
 decisions: []
 uses: []
 location:

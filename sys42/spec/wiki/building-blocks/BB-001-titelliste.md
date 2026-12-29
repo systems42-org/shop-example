@@ -4,12 +4,12 @@ type: building-block
 title: Titelliste
 status: draft
 created: 2026-12-25
-updated: 2026-12-25
+updated: 2026-12-29
 sources: ['[[SRC-004-technisches-konzept-fur-shop-example]]']
 related: ["[[DT-001-produkt]]", "[[BB-006-grohandler-katalog]]"]
 tags: [building-block]
 parent: "[[CTX-001-online-shop-der-buchhandlung]]"
-drivers: ["[[GOAL-002-zehn-bestellungen-pro-woche]]"]
+drivers: []
 decisions: ["[[DR-001-eine-einzige-webanwendung]]"]
 uses: []
 location:

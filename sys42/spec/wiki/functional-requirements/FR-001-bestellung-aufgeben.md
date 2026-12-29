@@ -4,7 +4,7 @@ type: functional-requirement
 title: Bestellung aufgeben
 status: draft
 created: 2026-12-24
-updated: 2026-12-25
+updated: 2026-12-29
 sources: ['[[SRC-003-mvp-briefing-fur-shop-example]]']
 related: ["[[STK-001-kaufer-in]]", "[[EIF-001-zahlungsdienst-payperback]]", "[[DT-003-bestellung]]", "[[DT-008-eingangsbestatigung]]", "[[DT-009-bestellannahme]]", "[[QR-003-bestellung-am-handy-ohne-hilfe]]", "[[QR-004-sortiment-am-handy-schnell-sichtbar]]", "[[QR-005-barrierefreier-bestellablauf]]"]
 tags: [functional-requirement]
@@ -15,7 +15,7 @@ implemented-by: ["[[BB-001-titelliste]]", "[[BB-002-warenkorb-und-bestellung]]",
 priority: Must
 lane: backbone
 order:
-goal: []
+goal: ["[[GOAL-002-zehn-bestellungen-pro-woche]]"]
 delivery:
 delivery-checked:
 primary-actor: '[[STK-001-kaufer-in]]'

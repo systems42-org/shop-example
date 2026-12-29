@@ -152,7 +152,9 @@ between tool calls. Every page you write below is captured **in the project lang
    use case sits strictly below each use-case parent and may skip a level.
    The stereotype lands in `stereotype:`, and you never change it later
    without asking. Set
-   `building-blocks:` to the blocks the requirement concerns (FR-005).
+   `implemented-by:` to the building blocks that implement the requirement or are
+   to implement it (FR-005). When you create a building block, add it to
+   `implemented-by:` on the requirements it implements.
    Before changing an FR with `delivery: implemented` or `partial`, follow the
    **Delivery drift** convention in `AGENTS.md`.
    **Mark your own additions.** A statement that neither the source nor an
@@ -220,9 +222,9 @@ between tool calls. Every page you write below is captured **in the project lang
    guessing.
 7. **Update index.** Add/adjust entries in `sys42/spec/index.md` under the right type heading.
    A decision record the session produced goes under **Decisions** like any other type.
-   When a source gives the *reason* for a decision or a building block, fill its
+   When a source gives the *reason* for a decision, fill its
    `drivers:` with the goals, use cases, FRs, QRs or constraints named — linked,
-   not restated. Building blocks follow [[arc42]] section 5: one page per block,
+   not restated. On a building block, `drivers:` takes only QRs and constraints. Building blocks follow [[arc42]] section 5: one page per block,
    `parent:` for the level, `uses:` for dependencies.
 8. **Archive the source.** Move the captured original from the inbox `sys42/spec/inbox/`
    to **`sys42/spec/archive/captured/`** and update the `SRC-NNN` `origin:` to its new path. This keeps

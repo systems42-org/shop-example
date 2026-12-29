@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[DT-002-basket]]", "[[DT-003-order]]", "[[DT-005-order-item]]", "[[DT-006-delivery-address]]", "[[DT-007-checkout]]", "[[ISS-015-what-happens-when-a-customer-abandons-the-payment]]", "[[RS-001-pay-for-an-order]]"]
 tags: [building-block]
 parent:
-drivers: ["[[FR-002-order-a-book]]", "[[QR-002-immediate-feedback-after-ordering]]", "[[QR-006-accessible-ordering-process]]"]
+drivers: ["[[QR-002-immediate-feedback-after-ordering]]", "[[QR-006-accessible-ordering-process]]"]
 decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]", "[[DR-002-typescript-with-pages-rendered-on-the-server]]", "[[DR-003-sqlite-stores-all-data]]"]
 uses: ["[[BB-001-title-list]]", "[[BB-003-payment-integration]]", "[[BB-006-wholesaler-catalogue]]"]
 location:

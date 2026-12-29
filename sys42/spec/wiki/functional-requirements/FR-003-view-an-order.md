@@ -11,7 +11,7 @@ tags: [functional-requirement]
 stereotype: use-case
 level: sea
 parent: ["[[FR-001-buy-a-chosen-book]]"]
-building-blocks: ["[[BB-002-basket-and-order]]", "[[BB-004-order-overview]]", "[[BB-005-sign-in]]"]
+implemented-by: ["[[BB-002-basket-and-order]]", "[[BB-004-order-overview]]", "[[BB-005-sign-in]]"]
 priority: Must
 lane: backbone
 order: 2

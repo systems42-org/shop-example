@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[RS-001-pay-for-an-order]]", "[[ISS-019-what-does-the-pilot-use-for-test-payments]]", "[[RDM-003-go-live]]"]
 tags: [building-block]
 parent:
-drivers: ["[[FR-002-order-a-book]]", "[[CON-004-development-and-testing-use-made-up-orders]]"]
+drivers: ["[[CON-004-development-and-testing-use-made-up-orders]]"]
 decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]"]
 uses: ["[[EIF-001-payperback]]"]
 location:

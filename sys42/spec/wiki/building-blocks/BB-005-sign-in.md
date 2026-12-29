@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[STK-002-bookshop-owner]]", "[[STK-003-sales-assistant]]", "[[ISS-016-what-messages-does-the-order-overview-show]]", "[[ISS-020-when-does-the-online-shop-lock-sign-in-and-for-how-long]]", "[[ISS-027-when-are-failed-sign-in-attempts-counted-and-reset]]"]
 tags: [building-block]
 parent:
-drivers: ["[[FR-003-view-an-order]]", "[[QR-007-orders-visible-only-to-the-bookshop-team]]"]
+drivers: ["[[QR-007-orders-visible-only-to-the-bookshop-team]]"]
 decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]"]
 uses: []
 location:

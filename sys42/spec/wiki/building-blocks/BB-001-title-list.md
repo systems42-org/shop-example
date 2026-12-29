@@ -9,7 +9,7 @@ sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[DT-001-book]]", "[[RDM-001-mvp]]", "[[RDM-002-wholesaler]]", "[[STK-004-technical-contact-person]]"]
 tags: [building-block]
 parent:
-drivers: ["[[FR-002-order-a-book]]", "[[QR-005-range-usable-quickly-on-a-phone]]"]
+drivers: ["[[QR-005-range-usable-quickly-on-a-phone]]"]
 decisions: ["[[DR-001-one-web-application-for-the-whole-online-shop]]", "[[DR-003-sqlite-stores-all-data]]"]
 uses: []
 location:

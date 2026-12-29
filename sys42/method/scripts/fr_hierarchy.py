@@ -17,7 +17,7 @@ def stem_of(ref: object) -> str:
     """Page stem of a `parent:` entry: `[[FR-1-x]]`, `[[wiki/…/FR-1-x|alias]]` or a bare stem."""
     s = str(ref or "").strip()
     m = _LINK.match(s)
-    return (m.group(1) if m else s).split("/")[-1].strip()
+    return (m.group(1) if m else s).split("/")[-1].strip().removesuffix(".md")
 
 
 def parent_stems(meta: dict) -> list[str]:

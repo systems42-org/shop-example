@@ -825,6 +825,7 @@ INBOX_ASIDE = (", or move uncommitted files in sys42/spec/raw/ to a folder outsi
                " project until the migration is done")
 LAYOUT_STEP = ("0.8", "9", MIGRATIONS + "0.8-to-9.py")
 SCOPE_STEP = ("9", "10", MIGRATIONS + "9-to-10.py")
+LINK_STEP = ("10", "11", MIGRATIONS + "10-to-11.py")
 FRONTMATTER = re.compile(rb"\A---[ \t]*\r?\n.*?^---[ \t]*\r?$", re.S | re.M)
 USE_CASE = re.compile(rb"^[\"']?stereotype[\"']?[ \t]*:[ \t]*[\"']?use-case(?![\w-])", re.M)
 OLD_SCOPE = re.compile(rb"^([\"']?)scope-building-block\1[ \t]*:", re.M)
@@ -844,6 +845,21 @@ def old_scope_fields(root):
             clear = len(old) == 1 and not NEW_SCOPE.search(match[0])
             (rename if clear else repair).append(path.relative_to(root).as_posix())
     return rename, repair
+
+
+def assignment_links(root, source):
+    """What LINK_STEP finds: {"pending": it would change a page, "repair": pages a human must
+    correct first, "decide": the rest of its report}. Changes nothing."""
+    script = source / LINK_STEP[2]
+    if not script.is_file():
+        raise ValueError(f"{LINK_STEP[2]} not found in {source}; run migrate from a Systems42 checkout")
+    output = run_step(script, "plan", root)
+    _, decide, blocked = read_plan(output)
+    if blocked:
+        raise MigrationFailed("step 10 to 11 cannot run: " + "; ".join(blocked))
+    plan = json.loads(output)
+    repair = [str(r) for r in plan["repair"]]
+    return {"pending": bool(plan["pending"]), "repair": repair, "decide": [d for d in decide if d not in repair]}
 
 
 def spec_layout(root):
@@ -868,11 +884,16 @@ def migrate(root, source):
         raise ValueError("this project has an installed Starter Kit; run update, which migrates it too")
     layout = spec_layout(root)
     rename, repair = old_scope_fields(root)
+    links = assignment_links(root, source)
     if repair:
         raise ValueError("these use cases have scope-building-block: twice or beside use-case-scope:; "
                          "keep one use-case-scope: and commit first: " + ", ".join(repair))
-    if layout == "9" and not rename:
-        return "This project already has the layout and fields of metamodel 10; nothing to migrate. Run make sync next.", []
+    if links["repair"]:
+        raise ValueError("a human must correct these pages and commit first:"
+                         + "".join(f"\n- {r}" for r in links["repair"]))
+    if layout == "9" and not rename and not links["pending"]:
+        return ("This project already has the layout and fields of metamodel 11; nothing to migrate. "
+                "Run make sync next."), [f"  To decide: {d}" for d in links["decide"]]
     if layout == "old":
         raise ValueError("This project has the layout from before sys42/ (metamodel 0.7). Run "
                          "migrate-layout.py, then sync from a Systems42 checkout at metamodel 0.8, "
@@ -881,7 +902,8 @@ def migrate(root, source):
         raise ValueError("sys42/spec/ has raw/ and also inbox/ or archive/; merge them by hand into one layout first")
     if layout is None:
         raise ValueError("No sys42/spec/raw/ found: this is not a Systems42 project at metamodel 0.8")
-    steps = [LAYOUT_STEP, SCOPE_STEP] if layout == "0.8" else [SCOPE_STEP]
+    steps = ([LAYOUT_STEP] if layout == "0.8" else []) + ([SCOPE_STEP] if layout == "0.8" or rename else [])
+    steps += [LINK_STEP] if links["pending"] or links["decide"] else []
     for _, _, name in steps:
         if not (source / name).is_file():
             raise ValueError(f"{name} not found in {source}; run migrate from a Systems42 checkout")
@@ -902,7 +924,7 @@ def migrate(root, source):
         reason = exc.stderr.decode("utf-8", "replace").strip() if isinstance(
             exc, subprocess.CalledProcessError) and exc.stderr else str(exc)
         raise MigrationFailed(f"Migration failed and was undone (reset to commit {start[:12]}): {reason}") from None
-    return "The project has the layout and fields of metamodel 10. Next: make sync, from a Systems42 checkout.", report
+    return "The project has the layout and fields of metamodel 11. Next: make sync, from a Systems42 checkout.", report
 
 
 def assemble(root, output, tag):

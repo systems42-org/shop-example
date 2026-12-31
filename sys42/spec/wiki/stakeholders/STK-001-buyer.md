@@ -5,7 +5,7 @@ title: Buyer
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: []
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
 related: []
 tags: [stakeholder]
 aliases: []
@@ -23,8 +23,11 @@ context-role:
 
 **Snapshot.** A person who looks at products and would like to order online.
 
-**Goals.** None stated yet.
+**Goals.**
+- Order a title they have already chosen, also in the evening.
+- See straight away that the order has been received and what happens next.
+- Younger customers in particular want to order a known title on their own on a phone.
 
 **Concerns / pains.** None stated yet.
 
-**Interactions.** None yet.
+**Interactions.** [[FR-001-place-an-order-online|Place an order online]].

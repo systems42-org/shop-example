@@ -5,7 +5,7 @@ title: Order
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: []
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
 related: []
 tags: [domain-term]
 aliases: []

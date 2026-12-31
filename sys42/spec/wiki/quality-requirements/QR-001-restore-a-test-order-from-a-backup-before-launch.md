@@ -5,12 +5,12 @@ title: Restore a test order from a backup before launch
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
 related: ["[[CON-002-order-data-stays-in-austria]]"]
 tags: [quality-requirement]
 dimensions: [reliable]
 priority: should
-testable: false
+testable: true
 ---
 
 # Restore a test order from a backup before launch
@@ -25,7 +25,7 @@ testable: false
 - **Stimulus.** Before the launch, a test order is restored from a backup.
 - **Environment.** Before the public launch of the online shop.
 - **Response.** The test order can be brought back from the backup and checked.
-- **Measure.** Open: no quantified threshold was given ([[ISS-004-measures-for-the-recoverability-quality-requirements|ISS-004]]).
+- **Measure.** The restore is shown once with a test order from a backup before the launch.
 
 **Applies to.** [[CTX-001-shop-example-context|Shop Example]]
 **Tensions.** [[CON-002-order-data-stays-in-austria|Order data stays in Austria]]: backups stay within Austria.

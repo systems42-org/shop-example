@@ -8,6 +8,7 @@
 - [[DT-004-enquiry]]
 - [[DT-005-acknowledgement-of-receipt]]
 - [[DT-006-order-acceptance]]
+- [[DT-007-range]]
 
 ## Goals
 

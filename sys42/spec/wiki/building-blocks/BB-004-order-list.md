@@ -8,6 +8,7 @@ updated: 2026-12-31
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
 related: ["[[DT-003-order]]", "[[FR-002-process-an-online-order]]"]
 tags: [building-block]
+aliases: ["Order overview"]
 parent: "[[CTX-001-shop-example-context]]"
 drivers: ["[[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre]]"]
 decisions: ["[[DR-002-single-web-application]]"]

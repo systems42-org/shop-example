@@ -2,18 +2,18 @@
 id: ISS-010
 type: issue
 title: Duplicate words for the same concept
-status: open
+status: resolved
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[DT-002-basket]]", "[[BB-001-title-list]]", "[[BB-002-cart-and-order]]", "[[BB-004-order-list]]", "[[FR-001-place-an-order-online]]", "[[FR-002-process-an-online-order]]", "[[RS-001-payment-flow]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre]]", "[[CTX-001-shop-example-context]]", "[[RDM-003-mvp-pilot]]", "[[DR-002-single-web-application]]"]
+related: ["[[DT-002-basket]]", "[[DT-007-range]]", "[[BB-001-title-list]]", "[[BB-002-cart-and-order]]", "[[BB-004-order-list]]", "[[FR-001-place-an-order-online]]", "[[FR-002-process-an-online-order]]", "[[RS-001-payment-flow]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre]]", "[[CTX-001-shop-example-context]]", "[[RDM-003-mvp-pilot]]", "[[DR-002-single-web-application]]"]
 tags: [issue]
 severity: minor
 kind: gap
 category: content
 raised-by: agent
 owner: "[[STK-002-georg-navratil]]"
-resolved: null
+resolved: 2026-12-31
 ---
 
 # Duplicate words for the same concept
@@ -32,4 +32,8 @@ resolved: null
 1. Record the words as aliases: DT-002 gets the alias "Cart", BB-004 gets the alias "Order overview"; decide whether a domain term "Range" (the offered books) is needed or BB-001 gets the alias "Range".
 2. Rename the pages to one word each: more disruptive, because filenames and links change.
 
-**Resolution.** Open. Raised by Inspect on 2026-12-31. Changing a term's classification or aliases is the human's call.
+**Resolution.** Resolved on 2026-12-31. Option 1 chosen, as recommended. Decided by the human:
+
+- [[DT-002-basket|Basket]] is the leading word; DT-002 gets the alias "Cart". [[BB-002-cart-and-order|Cart and Order]] keeps its name as a building block.
+- "Order overview" is the leading word; [[BB-004-order-list|Order List]] gets the alias "Order overview". BB-004 keeps its name as a building block. This aligns with [[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre|CON-006]], whose title already uses "order overview".
+- New domain term [[DT-007-range|Range]] created for the offered books. [[BB-001-title-list|Title List]] keeps its name as a building block.

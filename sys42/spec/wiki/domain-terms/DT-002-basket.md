@@ -8,7 +8,7 @@ updated: 2026-12-31
 sources: ["[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [domain-term]
-aliases: []
+aliases: ["Cart"]
 translations: {}
 bounded-context:
 agreed: false

@@ -72,15 +72,38 @@
 
 ## Building blocks
 
+- [[BB-001-title-list]]
+- [[BB-002-cart-and-order]]
+- [[BB-003-payment-integration]]
+- [[BB-004-order-list]]
+- [[BB-005-sign-in]]
+- [[BB-006-wholesaler-catalogue]]
+
 ## Solution strategy
 
 ## Runtime scenarios
 
+- [[RS-001-payment-flow]]
+
 ## Deployment nodes
+
+- [[DN-001-vienna-server]]
+- [[DN-002-test-environment]]
+- [[DN-003-backup-storage]]
+- [[DN-004-domain-and-monitoring]]
 
 ## Crosscutting concepts
 
+- [[CC-001-money-in-whole-cents]]
+- [[CC-002-logs-without-personal-data]]
+- [[CC-003-plain-language-error-messages]]
+- [[CC-004-automated-tests-before-every-version]]
+
 ## Decisions
+
+- [[DR-001-sqlite-instead-of-postgresql]]
+- [[DR-002-single-web-application]]
+- [[DR-003-server-side-rendering-with-node-js-and-fastify]]
 
 ## Issues
 
@@ -89,9 +112,12 @@
 - [[ISS-003-failure-paths-of-the-online-order-use-cases]]
 - [[ISS-004-measures-for-the-recoverability-quality-requirements]]
 - [[ISS-005-priorities-of-the-new-quality-requirements]]
+- [[ISS-006-backup-storage-location-contradicts-austria-constraint]]
+- [[ISS-007-possible-loss-of-last-order-during-backup-delay]]
 
 ## Sources
 
 - [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]
 - [[SRC-002-have-you-understood-me-correctly]]
 - [[SRC-003-mvp-brief-for-shop-example]]
+- [[SRC-004-technical-concept-for-shop-example]]

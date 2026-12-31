@@ -1,4 +1,4 @@
-system_name: "Shop Example (Nano)"
+system_name: "Shop Example (Mistral Nano)"
 tagline: "The online shop of Buchhandlung Wiederkehr, specified with Mistral 5 Nano"
 language: "en"
 dashboard_version: "0.35.0"

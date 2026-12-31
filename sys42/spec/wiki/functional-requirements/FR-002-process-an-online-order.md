@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre]]"]
+related: ["[[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre]]", "[[DT-005-acknowledgement-of-receipt]]", "[[DT-006-order-acceptance]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -60,7 +60,7 @@ An online order arrives and needs to be viewed in the shop.
 
 ## Minimal guarantee
 
-An order whose receipt was confirmed stays findable even if the online shop goes down ([[QR-002-find-confirmed-orders-after-an-outage|QR-002]]).
+An order whose [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] was shown stays findable even if the online shop goes down, back by the next trading day at the latest; an [[DT-006-order-acceptance|accepted order]] is never lost ([[QR-002-find-confirmed-orders-after-an-outage|QR-002]]).
 
 ## Success guarantee
 
@@ -68,7 +68,7 @@ The viewer finds the order with all the details needed for shipping. No changes 
 
 ## Special requirements
 
-- [[QR-002-find-confirmed-orders-after-an-outage|QR-002]] — confirmed orders stay findable after an outage.
+- [[QR-002-find-confirmed-orders-after-an-outage|QR-002]] — orders received stay findable after an outage, back by the next trading day at the latest; an accepted order is never lost.
 - [[CON-002-order-data-stays-in-austria|CON-002]] — order data and backups stay within Austria.
 - [[CON-006-order-overview-access-restricted-to-georg-navratil-and-emre|CON-006]] — only Georg Navratil and Emre Aksoy may open the order overview, after signing in.
 

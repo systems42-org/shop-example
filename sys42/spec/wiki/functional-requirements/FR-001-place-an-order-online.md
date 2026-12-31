@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[QR-004-ordering-process-meets-wcag-2-2-level-aa]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[EIF-001-payperback]]"]
+related: ["[[QR-004-ordering-process-meets-wcag-2-2-level-aa]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[EIF-001-payperback]]", "[[DT-005-acknowledgement-of-receipt]]", "[[DT-006-order-acceptance]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -32,7 +32,7 @@ use-case-scope: "[[CTX-001-shop-example-context]]"
 
 ## Rationale
 
-Today a buyer who wants a specific title rings, sends an email or uses the contact form, which is an [[DT-004-enquiry|Enquiry]]. The owner wants customers who have already chosen their book to be able to order in the evening too, and wants less back-and-forth about title, address or collection before an ordinary order. The MVP brief defines the concrete flow: the customer browses the range on her phone, adds the item to the basket, checks out as a guest with the full delivery address, sees the total (item prices plus a flat shipping fee of EUR 5), and pays via the external payment service [[EIF-001-payperback|Payperback]] (test mode in the MVP). Only when Payperback reports success is the [[DT-003-order|Order]] created and a confirmation shown.
+Today a buyer who wants a specific title rings, sends an email or uses the contact form, which is an [[DT-004-enquiry|Enquiry]]. The owner wants customers who have already chosen their book to be able to order in the evening too, and wants less back-and-forth about title, address or collection before an ordinary order. The MVP brief defines the concrete flow: the customer browses the range on her phone, adds the item to the basket, checks out as a guest with the full delivery address, sees the total (item prices plus a flat shipping fee of EUR 5), and pays via the external payment service [[EIF-001-payperback|Payperback]] (test mode in the MVP). Only when Payperback reports success is the [[DT-003-order|Order]] created and the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] shown.
 
 ## Stakeholders & interests
 
@@ -57,7 +57,7 @@ The buyer wants to order the chosen title and submits the order in the online sh
 3. She orders as a guest, without a customer account, and enters the full delivery address (recipient's name, street and house number, postcode and town — all required).
 4. The shop shows the total amount: item prices plus a flat shipping fee of EUR 5 per order.
 5. The customer starts the payment. The shop passes the total amount shown to [[EIF-001-payperback|Payperback]].
-6. Payperback reports success. Only now is the [[DT-003-order|Order]] created. The shop immediately shows the customer an order confirmation with the order number and a shipping commitment.
+6. Payperback reports success. Only now is the [[DT-003-order|Order]] created. The shop immediately shows the customer the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] with the order number: "Thank you for your order! It has reached us safely. We will take care of it personally."
 
 ## Extensions
 
@@ -68,15 +68,15 @@ The buyer wants to order the chosen title and submits the order in the online sh
 
 ## Minimal guarantee
 
-An order whose receipt was confirmed stays findable even if the online shop goes down ([[QR-002-find-confirmed-orders-after-an-outage|QR-002]]). After a declined-then-successful payment, exactly one order is created.
+An order whose [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] was shown stays findable even if the online shop goes down, back by the next trading day at the latest; an [[DT-006-order-acceptance|accepted order]] is never lost ([[QR-002-find-confirmed-orders-after-an-outage|QR-002]]). After a declined-then-successful payment, exactly one order is created.
 
 ## Success guarantee
 
-The [[DT-003-order|Order]] is recorded, and the buyer knows immediately that the order has been received, with the order number and a shipping commitment.
+The [[DT-003-order|Order]] is recorded, and the buyer knows immediately that the order has been received, with the order number and the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]].
 
 ## Special requirements
 
-- [[QR-002-find-confirmed-orders-after-an-outage|QR-002]] — confirmed orders stay findable after an outage, back by the next trading day at the latest.
+- [[QR-002-find-confirmed-orders-after-an-outage|QR-002]] — orders received stay findable after an outage, back by the next trading day at the latest; an accepted order is never lost.
 - [[QR-004-ordering-process-meets-wcag-2-2-level-aa|QR-004]] — the entire ordering process meets WCAG 2.2, level AA.
 - [[QR-005-range-visible-in-two-seconds-on-4g|QR-005]] — the range is visible and usable in at most 2 seconds on a phone in the 4G mobile network.
 - [[QR-003-order-a-known-title-on-a-phone-without-help|QR-003]] — test customers order a known title on a phone without help.

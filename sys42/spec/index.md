@@ -6,6 +6,8 @@
 - [[DT-002-basket]]
 - [[DT-003-order]]
 - [[DT-004-enquiry]]
+- [[DT-005-acknowledgement-of-receipt]]
+- [[DT-006-order-acceptance]]
 
 ## Goals
 
@@ -119,6 +121,7 @@
 - [[ISS-010-duplicate-words-for-the-same-concept]]
 - [[ISS-011-orphaned-pages-and-unlinked-mentions]]
 - [[ISS-012-who-keeps-the-provider-overview-up-to-date]]
+- [[ISS-013-order-acceptance-how-it-works-and-legal-classification-befor]]
 
 ## Sources
 

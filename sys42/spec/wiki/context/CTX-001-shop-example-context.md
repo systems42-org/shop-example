@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[STK-001-buyer]]", "[[STK-002-georg-navratil]]", "[[STK-003-emre-aksoy]]", "[[STK-004-amina-hodzic]]", "[[EIF-001-payperback]]"]
+related: ["[[STK-001-buyer]]", "[[STK-002-georg-navratil]]", "[[STK-003-emre-aksoy]]", "[[STK-004-amina-hodzic]]", "[[EIF-001-payperback]]", "[[DT-005-acknowledgement-of-receipt]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -17,13 +17,13 @@ diagram: generated
 **Diagram.** _Projected_ — generated from the external interfaces (`EIF.flows`) and the
 user roles' `provides:`/`receives:` edges; not hand-maintained here.
 
-**In scope.** Customers who have already chosen a title can place an [[DT-003-order|Order]] in the online shop of Buchhandlung Wiederkehr, on their phone as a guest, and receive an immediate confirmation of receipt with an order number and a shipping commitment. Payment runs via the external service [[EIF-001-payperback|Payperback]] (test mode in the MVP). The shop's staff view online orders on the shop computer.
+**In scope.** Customers who have already chosen a title can place an [[DT-003-order|Order]] in the online shop of Buchhandlung Wiederkehr, on their phone as a guest, and receive an immediate [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] with an order number. Payment runs via the external service [[EIF-001-payperback|Payperback]] (test mode in the MVP). The shop's staff view online orders on the shop computer.
 
 **Out of scope.**
 - Personal advice and browsing: recommendations and leafing through books stay in the physical shop.
 - Releases 2 to 4 (Wholesaler, Go-live, Collection and order processing) — outlook only, requirements in separate sources ([[RDM-004-wholesaler-release]], [[RDM-005-go-live-release]], [[RDM-006-collection-and-order-processing-release]]).
 - Maintenance and approval of the range in the shop.
-- Order confirmation by email: the confirmation appears only in the shop.
+- Order confirmation by email: the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] appears only in the shop.
 - Missing responses from Payperback: the shop handles them from the go-live onwards.
 
 **External interfaces.**

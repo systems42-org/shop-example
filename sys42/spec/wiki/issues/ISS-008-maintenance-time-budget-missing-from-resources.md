@@ -2,18 +2,18 @@
 id: ISS-008
 type: issue
 title: Maintenance time budget missing from resources
-status: open
+status: resolved
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[DR-001-sqlite-instead-of-postgresql]]", "[[DR-002-single-web-application]]", "[[RES-002-hosting-and-software-budget]]", "[[RES-003-technical-support-budget]]", "[[STK-002-georg-navratil]]"]
+related: ["[[DR-001-sqlite-instead-of-postgresql]]", "[[DR-002-single-web-application]]", "[[RES-002-hosting-and-software-budget]]", "[[RES-003-technical-support-budget]]", "[[RES-004-technical-maintenance-time]]", "[[STK-002-georg-navratil]]"]
 tags: [issue]
 severity: minor
 kind: gap
 category: orga
 raised-by: agent
 owner: "[[STK-002-georg-navratil]]"
-resolved: null
+resolved: 2026-12-31
 ---
 
 # Maintenance time budget missing from resources
@@ -28,4 +28,4 @@ resolved: null
 1. Create a resource page for the maintenance time (for example RES-004 "Technical maintenance time", 1 hour per week, source [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]) and repoint the DR-001/DR-002 driver entries to it, so the drivers name the right page.
 2. Keep the limit only in [[STK-002-georg-navratil]] and reword the DR drivers, leaving the time window invisible to R4.
 
-**Resolution.** Open. Raised by Inspect on 2026-12-31.
+**Resolution.** Resolved on 2026-12-31. Option 1 chosen. New resource [[RES-004-technical-maintenance-time|Technical maintenance time]] created: at most one hour per week for technical maintenance during day-to-day operation, by [[STK-002-georg-navratil|Georg Navratil]] himself (source [[SRC-001-interview-with-the-owner-of-a-small-bookshop|SRC-001]]). The driver entries in [[DR-001-sqlite-instead-of-postgresql|DR-001]] and [[DR-002-single-web-application|DR-002]] were repointed from [[RES-003-technical-support-budget|RES-003]] (the 200 EUR/month support budget) to [[RES-004-technical-maintenance-time|RES-004]].

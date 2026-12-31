@@ -63,6 +63,7 @@
 - [[RES-001-introduction-budget]]
 - [[RES-002-hosting-and-software-budget]]
 - [[RES-003-technical-support-budget]]
+- [[RES-004-technical-maintenance-time]]
 
 ## Roadmap
 

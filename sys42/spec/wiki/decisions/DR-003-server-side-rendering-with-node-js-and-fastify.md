@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
-related: ["[[QR-004-ordering-process-meets-wcag-2-2-level-aa]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]"]
+related: ["[[QR-004-ordering-process-meets-wcag-2-2-level-aa]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[DT-007-range]]"]
 tags: [decision-record]
 aliases: []
 kind: architecture
@@ -30,7 +30,7 @@ Customers order on their phone. The pages must load quickly on a phone and remai
 ## Decision Drivers
 
 - [[QR-004-ordering-process-meets-wcag-2-2-level-aa]]: WCAG 2.2 level AA accessibility
-- [[QR-005-range-visible-in-two-seconds-on-4g]]: range visible in at most 2 seconds on 4G
+- [[QR-005-range-visible-in-two-seconds-on-4g]]: [[DT-007-range|range]] visible in at most 2 seconds on 4G
 - Simplicity for handover and maintenance
 
 ## Considered Options

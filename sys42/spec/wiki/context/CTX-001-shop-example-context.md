@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[STK-001-buyer]]", "[[STK-002-georg-navratil]]", "[[STK-003-emre-aksoy]]", "[[STK-004-amina-hodzic]]", "[[EIF-001-payperback]]", "[[DT-005-acknowledgement-of-receipt]]"]
+related: ["[[STK-001-buyer]]", "[[STK-002-georg-navratil]]", "[[STK-003-emre-aksoy]]", "[[STK-004-amina-hodzic]]", "[[EIF-001-payperback]]", "[[DT-005-acknowledgement-of-receipt]]", "[[DT-007-range]]"]
 tags: [context]
 kind: business
 diagram: generated
@@ -22,7 +22,7 @@ user roles' `provides:`/`receives:` edges; not hand-maintained here.
 **Out of scope.**
 - Personal advice and browsing: recommendations and leafing through books stay in the physical shop.
 - Releases 2 to 4 (Wholesaler, Go-live, Collection and order processing) — outlook only, requirements in separate sources ([[RDM-004-wholesaler-release]], [[RDM-005-go-live-release]], [[RDM-006-collection-and-order-processing-release]]).
-- Maintenance and approval of the range in the shop.
+- Maintenance and approval of the [[DT-007-range|range]] in the shop.
 - Order confirmation by email: the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] appears only in the shop.
 - Missing responses from Payperback: the shop handles them from the go-live onwards.
 

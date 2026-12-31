@@ -14,7 +14,7 @@ decided: 2026-12
 decision-makers: ["[[STK-004-amina-hodzic]]"]
 consulted: []
 informed: []
-drivers: ["[[RES-002-hosting-and-software-budget]]", "[[RES-003-technical-support-budget]]"]
+drivers: ["[[RES-002-hosting-and-software-budget]]", "[[RES-004-technical-maintenance-time]]"]
 amends: []
 superseded-by: []
 ---
@@ -30,7 +30,7 @@ The bookshop expects about ten orders a week, with at most 50 EUR per month for 
 ## Decision Drivers
 
 - [[RES-002-hosting-and-software-budget]]: 50 EUR per month for hosting and software
-- [[RES-003-technical-support-budget]]: at most one hour per week for technical maintenance
+- [[RES-004-technical-maintenance-time]]: at most one hour per week for technical maintenance
 - The shop should consist of as few parts as possible, which another person can easily take over
 
 ## Considered Options

@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[FR-001-place-an-order-online]]"]
+related: ["[[FR-001-place-an-order-online]]", "[[DT-007-range]]"]
 tags: [quality-requirement]
 dimensions: [efficient]
 priority: should
@@ -22,10 +22,10 @@ testable: true
 > follows [[Q42]]
 
 - **Source.** A customer on a phone.
-- **Stimulus.** The customer opens the range (catalogue) in the online shop.
+- **Stimulus.** The customer opens the [[DT-007-range|range]] (catalogue) in the online shop.
 - **Environment.** On a phone in the mobile network (4G).
-- **Response.** The range is visible and usable.
-- **Measure.** The range is visible and usable in at most 2 seconds.
+- **Response.** The [[DT-007-range|range]] is visible and usable.
+- **Measure.** The [[DT-007-range|range]] is visible and usable in at most 2 seconds.
 
 **Applies to.** [[FR-001-place-an-order-online|Place an order online]]
 **Tensions.** None.

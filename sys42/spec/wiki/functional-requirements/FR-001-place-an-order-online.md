@@ -6,7 +6,7 @@ status: draft
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-003-mvp-brief-for-shop-example]]"]
-related: ["[[QR-004-ordering-process-meets-wcag-2-2-level-aa]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[EIF-001-payperback]]", "[[DT-005-acknowledgement-of-receipt]]", "[[DT-006-order-acceptance]]"]
+related: ["[[QR-004-ordering-process-meets-wcag-2-2-level-aa]]", "[[QR-005-range-visible-in-two-seconds-on-4g]]", "[[EIF-001-payperback]]", "[[DT-005-acknowledgement-of-receipt]]", "[[DT-006-order-acceptance]]", "[[DT-007-range]]"]
 tags: [functional-requirement]
 stereotype: use-case
 level: sea
@@ -32,7 +32,7 @@ use-case-scope: "[[CTX-001-shop-example-context]]"
 
 ## Rationale
 
-Today a buyer who wants a specific title rings, sends an email or uses the contact form, which is an [[DT-004-enquiry|Enquiry]]. The owner wants customers who have already chosen their book to be able to order in the evening too, and wants less back-and-forth about title, address or collection before an ordinary order. The MVP brief defines the concrete flow: the customer browses the range on her phone, adds the item to the basket, checks out as a guest with the full delivery address, sees the total (item prices plus a flat shipping fee of EUR 5), and pays via the external payment service [[EIF-001-payperback|Payperback]] (test mode in the MVP). Only when Payperback reports success is the [[DT-003-order|Order]] created and the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] shown.
+Today a buyer who wants a specific title rings, sends an email or uses the contact form, which is an [[DT-004-enquiry|Enquiry]]. The owner wants customers who have already chosen their book to be able to order in the evening too, and wants less back-and-forth about title, address or collection before an ordinary order. The MVP brief defines the concrete flow: the customer browses the [[DT-007-range|range]] on her phone, adds the item to the basket, checks out as a guest with the full delivery address, sees the total (item prices plus a flat shipping fee of EUR 5), and pays via the external payment service [[EIF-001-payperback|Payperback]] (test mode in the MVP). Only when Payperback reports success is the [[DT-003-order|Order]] created and the [[DT-005-acknowledgement-of-receipt|acknowledgement of receipt]] shown.
 
 ## Stakeholders & interests
 
@@ -52,7 +52,7 @@ The buyer wants to order the chosen title and submits the order in the online sh
 
 ## Main flow
 
-1. The [[STK-001-buyer|Buyer]] opens the range on her phone and finds the item she already knows. The shop shows the title, author and price.
+1. The [[STK-001-buyer|Buyer]] opens the [[DT-007-range|range]] on her phone and finds the item she already knows. The shop shows the title, author and price.
 2. She adds the item to the [[DT-002-basket|Basket]] and checks the items and quantities there.
 3. She orders as a guest, without a customer account, and enters the full delivery address (recipient's name, street and house number, postcode and town — all required).
 4. The shop shows the total amount: item prices plus a flat shipping fee of EUR 5 per order.
@@ -78,7 +78,7 @@ The [[DT-003-order|Order]] is recorded, and the buyer knows immediately that the
 
 - [[QR-002-find-confirmed-orders-after-an-outage|QR-002]] — orders received stay findable after an outage, back by the next trading day at the latest; an accepted order is never lost.
 - [[QR-004-ordering-process-meets-wcag-2-2-level-aa|QR-004]] — the entire ordering process meets WCAG 2.2, level AA.
-- [[QR-005-range-visible-in-two-seconds-on-4g|QR-005]] — the range is visible and usable in at most 2 seconds on a phone in the 4G mobile network.
+- [[QR-005-range-visible-in-two-seconds-on-4g|QR-005]] — the [[DT-007-range|range]] is visible and usable in at most 2 seconds on a phone in the 4G mobile network.
 - [[QR-003-order-a-known-title-on-a-phone-without-help|QR-003]] — test customers order a known title on a phone without help.
 - [[CON-002-order-data-stays-in-austria|CON-002]] — order data and backups stay within Austria.
 - [[CON-003-made-up-orders-for-development-and-testing|CON-003]] — made-up orders only, no real payment details.

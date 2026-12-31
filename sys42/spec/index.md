@@ -114,6 +114,11 @@
 - [[ISS-005-priorities-of-the-new-quality-requirements]]
 - [[ISS-006-backup-storage-location-contradicts-austria-constraint]]
 - [[ISS-007-possible-loss-of-last-order-during-backup-delay]]
+- [[ISS-008-maintenance-time-budget-missing-from-resources]]
+- [[ISS-009-stakeholder-context-edges-incomplete-and-inconsistent]]
+- [[ISS-010-duplicate-words-for-the-same-concept]]
+- [[ISS-011-orphaned-pages-and-unlinked-mentions]]
+- [[ISS-012-who-keeps-the-provider-overview-up-to-date]]
 
 ## Sources
 

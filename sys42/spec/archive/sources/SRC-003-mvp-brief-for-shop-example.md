@@ -26,7 +26,7 @@ Product brief by Miriam Steinbacher defining the MVP for Shop Example: guest che
 - ISS-002 resolved: MVP is release 1 (pilot), go-live is release 3; all four releases become roadmap entries.
 - Emre Aksoy can view the order overview (view-only) in the MVP; ISS-001 narrowed to order processing.
 - Amina Hodžić added as STK-004; Payperback added as EIF-001; test customers named in QR-003, not as separate stakeholders.
-- New QRs: QR-004 (load time ≤ 2s on 4G) and QR-005 (WCAG 2.2 AA).
+- New QRs: QR-004 (WCAG 2.2 AA) and QR-005 (load time ≤ 2s on 4G).
 - Guest checkout noted on FR-001; flat shipping fee (EUR 5) as an attribute on DT-003.
 - Roadmap entries RDM-003 to RDM-006 for the four releases; "Not in MVP" items added as out-of-scope on CTX-001.
 - QR-003 updated with the named test customers (Ingrid Moser, Paul Adler, Fiona Ashworth); sign-off conditions 2–3 handled via RDM-001 and FR-001.

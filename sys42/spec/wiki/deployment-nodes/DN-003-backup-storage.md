@@ -25,7 +25,7 @@ superseded-by:
 
 ## Purpose
 
-Object storage for database backups. Litestream continuously transfers changes in the database to this storage. In addition, a daily copy is kept for 30 days. The location was planned for Finland (4 EUR per month) but this contradicts [[CON-002-order-data-stays-in-austria|CON-002]] — the location is open, the owner decides (see [[ISS-006-backup-storage-location-contradicts-austria-constraint]]).
+Object storage for database backups. Litestream continuously transfers changes in the database to this storage. In addition, a daily copy is kept for 30 days. The storage is in a data centre in Austria for 19 EUR per month, as required by [[CON-002-order-data-stays-in-austria|CON-002]] (decided by [[STK-002-georg-navratil|Georg Navratil]], see [[ISS-006-backup-storage-location-contradicts-austria-constraint|ISS-006]]).
 
 ## Technology
 

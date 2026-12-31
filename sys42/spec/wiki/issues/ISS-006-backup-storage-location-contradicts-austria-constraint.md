@@ -2,7 +2,7 @@
 id: ISS-006
 type: issue
 title: Backup storage location contradicts Austria constraint
-status: open
+status: resolved
 created: 2026-12-31
 updated: 2026-12-31
 sources: ["[[SRC-004-technical-concept-for-shop-example]]"]
@@ -13,7 +13,7 @@ kind: contradiction
 category: architecture
 raised-by: agent
 owner: "[[STK-002-georg-navratil]]"
-resolved: null
+resolved: 2026-12-31
 ---
 
 # Backup storage location contradicts Austria constraint
@@ -29,4 +29,4 @@ resolved: null
 2. Move backups to Austria — pay 19 EUR/month instead of 4 EUR/month, increasing total costs from 22 to 37 EUR/month (still within the 50 EUR budget)
 3. Store only non-order data in Finland — split backup strategy so order data stays in Austria
 
-**Resolution.** Open. The human confirmed that backups contain order data and left the decision to the owner ([[STK-002-georg-navratil|Georg Navratil]]).
+**Resolution.** Resolved on 2026-12-31. **Option 2 chosen:** backups stay in Austria only. [[STK-002-georg-navratil|Georg Navratil]] decided to move backup storage to Austria at 19 EUR/month instead of Finland at 4 EUR/month, bringing total hosting costs from 22 to 37 EUR/month — still within the 50 EUR budget ([[RES-002-hosting-and-software-budget]]). CON-002 remains unchanged; DN-003, DN-001 and QR-001 were updated accordingly.

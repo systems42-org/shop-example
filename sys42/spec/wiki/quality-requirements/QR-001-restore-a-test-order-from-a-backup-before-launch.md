@@ -30,4 +30,4 @@ testable: true
 **Backup strategy.** Litestream continuously transfers changes in the database to the backup storage ([[DN-003-backup-storage]]). In addition, a daily copy is kept for 30 days. If the server goes down, a new one is set up and the latest state is restored.
 
 **Applies to.** [[CTX-001-shop-example-context|Shop Example]]
-**Tensions.** [[CON-002-order-data-stays-in-austria|Order data stays in Austria]]: backups stay within Austria. The planned backup storage location in Finland contradicts this (see [[ISS-006-backup-storage-location-contradicts-austria-constraint|ISS-006]]).
+**Tensions.** None. The backup storage is in Austria, complying with [[CON-002-order-data-stays-in-austria|Order data stays in Austria]] (see [[ISS-006-backup-storage-location-contradicts-austria-constraint|ISS-006]], resolved).

@@ -26,7 +26,7 @@ superseded-by:
 
 ## Purpose
 
-A small virtual server in a data centre in Vienna for 12 EUR per month. A web server for the encrypted connection and the application run on it. Hosts all shop building blocks and the SQLite database file. Together with backup storage (4 EUR), domain and monitoring (6 EUR), the total is 22 EUR per month.
+A small virtual server in a data centre in Vienna for 12 EUR per month. A web server for the encrypted connection and the application run on it. Hosts all shop building blocks and the SQLite database file. Together with backup storage (19 EUR), domain and monitoring (6 EUR), the total is 37 EUR per month.
 
 ## Technology
 

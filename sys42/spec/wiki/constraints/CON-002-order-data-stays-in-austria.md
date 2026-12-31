@@ -5,7 +5,7 @@ title: Order data stays in Austria
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [constraint]
 category: legal

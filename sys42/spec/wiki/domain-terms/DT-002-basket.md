@@ -5,7 +5,7 @@ title: Basket
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: []
+sources: ["[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [domain-term]
 aliases: []
@@ -17,4 +17,4 @@ stereotype:
 
 # Basket
 
-**Definition.** The products and quantities that someone selects before ordering.
+**Definition.** The books and quantities that someone selects before ordering.

@@ -5,7 +5,7 @@ title: Buyer
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: []
 tags: [stakeholder]
 aliases: []
@@ -21,7 +21,7 @@ context-role:
 
 # Buyer
 
-**Snapshot.** A person who looks at products and would like to order online.
+**Snapshot.** A person who looks at books and would like to order online.
 
 **Goals.**
 - Order a title they have already chosen, also in the evening.

@@ -5,7 +5,7 @@ title: Order a known title on a phone without help
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[FR-001-place-an-order-online]]"]
 tags: [quality-requirement]
 dimensions: [usable]

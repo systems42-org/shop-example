@@ -5,7 +5,7 @@ title: Handover package on a switch
 status: draft
 created: 2026-12-31
 updated: 2026-12-31
-sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]"]
+sources: ["[[SRC-001-interview-with-the-owner-of-a-small-bookshop]]", "[[SRC-002-have-you-understood-me-correctly]]"]
 related: ["[[CON-004-domain-and-important-accounts-in-the-shop-s-name]]"]
 tags: [constraint]
 category: organizational

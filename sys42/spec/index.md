@@ -2,7 +2,7 @@
 
 ## Domain terms
 
-- [[DT-001-product]]
+- [[DT-001-book]]
 - [[DT-002-basket]]
 - [[DT-003-order]]
 - [[DT-004-enquiry]]
@@ -11,6 +11,8 @@
 
 - [[GOAL-001-shop-example-vision]]
 - [[GOAL-002-ten-orders-a-week-through-the-website]]
+- [[GOAL-003-less-back-and-forth-before-an-ordinary-order]]
+- [[GOAL-004-enough-time-for-personal-advice-in-the-shop]]
 
 ## Stakeholders
 
@@ -25,6 +27,8 @@
 ## External interfaces
 
 ## Diagrams
+
+- [[DIA-001-the-enquiry-process-today]]
 
 ## Functional requirements
 
@@ -78,3 +82,4 @@
 ## Sources
 
 - [[SRC-001-interview-with-the-owner-of-a-small-bookshop]]
+- [[SRC-002-have-you-understood-me-correctly]]

@@ -4,6 +4,8 @@ The specification for the online shop of the fictional bookshop Buchhandlung Wie
 
 Mistral 5 Nano is the model Systems42 uses as its reference for local use. This run used Mistral's cloud, not local hardware. This line started later than the others, with a newer state of Systems42, so differences do not come from the model alone.
 
+**View it without installing anything:** [dashboard.systems42.org/demo-shop-mistral-nano/](https://dashboard.systems42.org/demo-shop-mistral-nano/)
+
 **Run it locally:** `./sys42/dashboard.sh` (Docker or Podman) or `./sys42/dashboard.sh uv`
 
 ## Structure

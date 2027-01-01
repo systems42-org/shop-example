@@ -10,7 +10,7 @@ Three AI models captured the same four sources. Each result is on a branch of it
 | --- | --- | --- | --- |
 | **Opus**, the reference | Claude Opus 5.6 in Claude Code | [Live demo](https://dashboard.systems42.org/demo-shop/) | [`line/opus-en`](https://github.com/systems42-org/shop-example/tree/line/opus-en) |
 | Terra | GPT-6.1 Terra in Codex | [Live demo](https://dashboard.systems42.org/demo-shop-terra/) | [`line/terra-en`](https://github.com/systems42-org/shop-example/tree/line/terra-en) |
-| Mistral | Mistral Large 4 in Vibe | [Live demo](https://dashboard.systems42.org/demo-shop-mistral/) | [`line/mistral-en`](https://github.com/systems42-org/shop-example/tree/line/mistral-en) |
+| Mistral Large | Mistral Large 4 in Vibe | [Live demo](https://dashboard.systems42.org/demo-shop-mistral-large/) | [`line/mistral-large-en`](https://github.com/systems42-org/shop-example/tree/line/mistral-large-en) |
 
 ## Auf Deutsch
 
@@ -20,7 +20,7 @@ Dieselben drei Modelle haben auch die deutschen Quellen erfasst. Es sind eigene 
 | --- | --- | --- |
 | **Opus**, die Referenz | [Live-Demo](https://dashboard.systems42.org/demo-shop-de/) | [`line/opus`](https://github.com/systems42-org/shop-example/tree/line/opus) |
 | Terra | [Live-Demo](https://dashboard.systems42.org/demo-shop-terra-de/) | [`line/terra`](https://github.com/systems42-org/shop-example/tree/line/terra) |
-| Mistral | [Live-Demo](https://dashboard.systems42.org/demo-shop-mistral-de/) | [`line/mistral`](https://github.com/systems42-org/shop-example/tree/line/mistral) |
+| Mistral Large | [Live-Demo](https://dashboard.systems42.org/demo-shop-mistral-large-de/) | [`line/mistral-large`](https://github.com/systems42-org/shop-example/tree/line/mistral-large) |
 
 ## How the lines were made
 

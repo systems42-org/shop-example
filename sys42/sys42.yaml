@@ -1,4 +1,4 @@
-system_name: "Shop Example (Mistral)"
+system_name: "Shop Example (Mistral Large)"
 tagline: "The online shop of Buchhandlung Wiederkehr, specified with Mistral Large 4"
 language: "en"
 default_stereotypes:

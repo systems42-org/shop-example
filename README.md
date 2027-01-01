@@ -4,17 +4,18 @@
 
 The small bookshop Buchhandlung Wiederkehr gets an online shop. This example for [Systems42](https://github.com/systems42-org/systems42) shows how an interview, an email, a brief and a technical concept become a specification: with goals, use cases, quality requirements, architecture, decisions and a roadmap. The bookshop, the people and the sources are fictional.
 
-Three AI models captured the same four sources. Each result is on a branch of its own:
+Four AI models captured the same four sources. Each result is on a branch of its own:
 
 | Line | Model | View | Branch |
 | --- | --- | --- | --- |
 | **Opus**, the reference | Claude Opus 5.6 in Claude Code | [Live demo](https://dashboard.systems42.org/demo-shop/) | [`line/opus-en`](https://github.com/systems42-org/shop-example/tree/line/opus-en) |
 | Terra | GPT-6.1 Terra in Codex | [Live demo](https://dashboard.systems42.org/demo-shop-terra/) | [`line/terra-en`](https://github.com/systems42-org/shop-example/tree/line/terra-en) |
 | Mistral Large | Mistral Large 4 in Vibe | [Live demo](https://dashboard.systems42.org/demo-shop-mistral-large/) | [`line/mistral-large-en`](https://github.com/systems42-org/shop-example/tree/line/mistral-large-en) |
+| Mistral Nano | Mistral 5 Nano in Vibe | [Live demo](https://dashboard.systems42.org/demo-shop-mistral-nano/) | [`line/mistral-nano-en`](https://github.com/systems42-org/shop-example/tree/line/mistral-nano-en) |
 
 ## Auf Deutsch
 
-Dieselben drei Modelle haben auch die deutschen Quellen erfasst. Es sind eigene Läufe, keine Übersetzungen:
+Opus, Terra und Mistral Large haben auch die deutschen Quellen erfasst. Es sind eigene Läufe, keine Übersetzungen:
 
 | Linie | Ansehen | Branch |
 | --- | --- | --- |
@@ -28,7 +29,7 @@ Dieselben drei Modelle haben auch die deutschen Quellen erfasst. Es sind eigene 
 2. **Inspect:** It checks the wiki and records contradictions and gaps as Issues.
 3. **Resolve:** A human decides, and the model works the decision into the wiki.
 
-All lines start from the same state of Systems42. If a model does not ask about something, the gap stays: it is part of the result.
+All lines start from the same state of Systems42, except Mistral Nano, which was added later and uses a newer one. If a model does not ask about something, the gap stays: it is part of the result.
 
 ## Run it locally
 
